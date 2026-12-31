@@ -1,0 +1,351 @@
+{
+  "id": 16,
+  "slug": "daivasura-sampad-vibhaga-yoga",
+  "title": {
+    "sa": "दैवासुरसम्पद्विभागयोग",
+    "iast": "Daivāsura Sampad Vibhāga Yoga",
+    "en": "The Yoga of the Divine and the Demonic Natures"
+  },
+  "summary": {
+    "en": "Krishna contrasts two temperaments. The divine nature is expressed in fearlessness, purity, generosity, gentleness, and freedom from greed; the demonic nature in arrogance, harshness, and endless craving. This chapter invites honest self-observation rather than the labelling of others. It ends with a clear hierarchy of what binds us: desire, anger and greed are the three gates to ruin, and they can be released."
+  },
+  "verseCount": 24,
+  "verses": [
+    {
+      "id": "16.1",
+      "chapter": 16,
+      "verse": 1,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nअभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः |\nदानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ||१६-१||",
+      "transliteration": "śrībhagavānuvāca |\nabhayaṃ sattvasaṃśuddhirjñānayogavyavasthitiḥ |\ndānaṃ damaśca yajñaśca svādhyāyastapa ārjavam ||16-1||",
+      "translations": {
+        "en": {
+          "text": "\"Lord Shri Krishna continued: Fearlessness, clean living, unceasing concentration on wisdom, readiness to give, self-control, a spirit of sacrifice, regular study of the scriptures, austerities, candour,",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.2",
+      "chapter": 16,
+      "verse": 2,
+      "speaker": "krishna",
+      "sanskrit": "अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम् |\nदया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ||१६-२||",
+      "transliteration": "ahiṃsā satyamakrodhastyāgaḥ śāntirapaiśunam |\ndayā bhūteṣvaloluptvaṃ mārdavaṃ hrīracāpalam ||16-2||",
+      "translations": {
+        "en": {
+          "text": "harmlessness, truth, absence of wrath, renunciation, contentment, straightforwardness, compassion towards all, uncovetousness, courtesy, modesty, constancy,",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.3",
+      "chapter": 16,
+      "verse": 3,
+      "speaker": "krishna",
+      "sanskrit": "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता |\nभवन्ति सम्पदं दैवीमभिजातस्य भारत ||१६-३||",
+      "transliteration": "tejaḥ kṣamā dhṛtiḥ śaucamadroho nātimānitā |\nbhavanti sampadaṃ daivīmabhijātasya bhārata ||16-3||",
+      "translations": {
+        "en": {
+          "text": "Valour, forgiveness, fortitude, purity, freedom from hate and vanity; these are his who possesses the Godly Qualities, O Arjuna!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.4",
+      "chapter": 16,
+      "verse": 4,
+      "speaker": "krishna",
+      "sanskrit": "दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च |\nअज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम् ||१६-४||",
+      "transliteration": "dambho darpo'bhimānaśca krodhaḥ pāruṣyameva ca |\najñānaṃ cābhijātasya pārtha sampadamāsurīm ||16-4||",
+      "translations": {
+        "en": {
+          "text": "Hypocrisy, pride, insolence, cruelty, ignorance belong to him who is born of the godless qualities.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.5",
+      "chapter": 16,
+      "verse": 5,
+      "speaker": "krishna",
+      "sanskrit": "दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता |\nमा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव ||१६-५||",
+      "transliteration": "daivī sampadvimokṣāya nibandhāyāsurī matā |\nmā śucaḥ sampadaṃ daivīmabhijāto'si pāṇḍava ||16-5||",
+      "translations": {
+        "en": {
+          "text": "Godly qualities lead to liberation; godless to bondage. Do not be anxious, Prince! Thou hast the Godly qualities.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.6",
+      "chapter": 16,
+      "verse": 6,
+      "speaker": "krishna",
+      "sanskrit": "द्वौ भूतसर्गौ लोकेऽस्मिन्दैव आसुर एव च |\nदैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु ||१६-६||",
+      "transliteration": "dvau bhūtasargau loke'smindaiva āsura eva ca |\ndaivo vistaraśaḥ prokta āsuraṃ pārtha me śṛṇu ||16-6||",
+      "translations": {
+        "en": {
+          "text": "All beings are of two classes: Godly and godless. The Godly I have described; I will now describe the other.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.7",
+      "chapter": 16,
+      "verse": 7,
+      "speaker": "krishna",
+      "sanskrit": "प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः |\nन शौचं नापि चाचारो न सत्यं तेषु विद्यते ||१६-७||",
+      "transliteration": "pravṛttiṃ ca nivṛttiṃ ca janā na vidurāsurāḥ |\nna śaucaṃ nāpi cācāro na satyaṃ teṣu vidyate ||16-7||",
+      "translations": {
+        "en": {
+          "text": "The godless do not know how to act or how to renounce. They have neither purity nor truth. They do not understand the right principles of conduct.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.8",
+      "chapter": 16,
+      "verse": 8,
+      "speaker": "krishna",
+      "sanskrit": "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् |\nअपरस्परसम्भूतं किमन्यत्कामहैतुकम् ||१६-८||",
+      "transliteration": "asatyamapratiṣṭhaṃ te jagadāhuranīśvaram |\naparasparasambhūtaṃ kimanyatkāmahaitukam ||16-8||",
+      "translations": {
+        "en": {
+          "text": "They say the universe is an accident with no purpose and no God. Life is created by sexual union, a product of lust and nothing else.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.9",
+      "chapter": 16,
+      "verse": 9,
+      "speaker": "krishna",
+      "sanskrit": "एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः |\nप्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः ||१६-९||",
+      "transliteration": "etāṃ dṛṣṭimavaṣṭabhya naṣṭātmāno'lpabuddhayaḥ |\nprabhavantyugrakarmāṇaḥ kṣayāya jagato'hitāḥ ||16-9||",
+      "translations": {
+        "en": {
+          "text": "Thinking thus, these degraded souls, these enemies of mankind - whose intelligence is negligible and whose deeds are monstrous - come into the world only to destroy.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.10",
+      "chapter": 16,
+      "verse": 10,
+      "speaker": "krishna",
+      "sanskrit": "काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः |\nमोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः ||१६-१०||",
+      "transliteration": "kāmamāśritya duṣpūraṃ dambhamānamadānvitāḥ |\nmohādgṛhītvāsadgrāhānpravartante'śucivratāḥ ||16-10||",
+      "translations": {
+        "en": {
+          "text": "Giving themselves up to insatiable passions, hypocritical, self-sufficient and arrogant, cherishing false conception founded on delusion, they work only to carry out their own unholy purposes.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.11",
+      "chapter": 16,
+      "verse": 11,
+      "speaker": "krishna",
+      "sanskrit": "चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः |\nकामोपभोगपरमा एतावदिति निश्चिताः ||१६-११||",
+      "transliteration": "cintāmaparimeyāṃ ca pralayāntāmupāśritāḥ |\nkāmopabhogaparamā etāvaditi niścitāḥ ||16-11||",
+      "translations": {
+        "en": {
+          "text": "Poring anxiously over evil resolutions, which only end in death; seeking only the gratification of desire as the highest goal; seeing nothing beyond;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.12",
+      "chapter": 16,
+      "verse": 12,
+      "speaker": "krishna",
+      "sanskrit": "आशापाशशतैर्बद्धाः कामक्रोधपरायणाः |\nईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान् ||१६-१२||",
+      "transliteration": "āśāpāśaśatairbaddhāḥ kāmakrodhaparāyaṇāḥ |\nīhante kāmabhogārthamanyāyenārthasañcayān ||16-12||",
+      "translations": {
+        "en": {
+          "text": "Caught in the toils of a hundred vain hopes, the slaves of passion and wrath, they accumulate hoards of unjust wealth, only to pander to their sensual desire.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.13",
+      "chapter": 16,
+      "verse": 13,
+      "speaker": "krishna",
+      "sanskrit": "इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम् |\nइदमस्तीदमपि मे भविष्यति पुनर्धनम् ||१६-१३||",
+      "transliteration": "idamadya mayā labdhamimaṃ prāpsye manoratham |\nidamastīdamapi me bhaviṣyati punardhanam ||16-13||",
+      "translations": {
+        "en": {
+          "text": "This I have gained today; tomorrow I will gratify another desire; this wealth is mine now, the rest shall be mine ere long;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.14",
+      "chapter": 16,
+      "verse": 14,
+      "speaker": "krishna",
+      "sanskrit": "असौ मया हतः शत्रुर्हनिष्ये चापरानपि |\nईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी ||१६-१४||",
+      "transliteration": "asau mayā hataḥ śatrurhaniṣye cāparānapi |\nīśvaro'hamahaṃ bhogī siddho'haṃ balavānsukhī ||16-14||",
+      "translations": {
+        "en": {
+          "text": "I have slain one enemy, I will slay the others also; I am worthy to enjoy, I am the Almighty, I am perfect, powerful and happy;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.15",
+      "chapter": 16,
+      "verse": 15,
+      "speaker": "krishna",
+      "sanskrit": "आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया |\nयक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः ||१६-१५||",
+      "transliteration": "āḍhyo'bhijanavānasmi ko'nyo'sti sadṛśo mayā |\nyakṣye dāsyāmi modiṣya ityajñānavimohitāḥ ||16-15||",
+      "translations": {
+        "en": {
+          "text": "I am rich, I am well-bred; who is there to compare with me? I will sacrifice, I will give, I will pay - and I will enjoy. Thus blinded by Ignorance,",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.16",
+      "chapter": 16,
+      "verse": 16,
+      "speaker": "krishna",
+      "sanskrit": "अनेकचित्तविभ्रान्ता मोहजालसमावृताः |\nप्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ ||१६-१६||",
+      "transliteration": "anekacittavibhrāntā mohajālasamāvṛtāḥ |\nprasaktāḥ kāmabhogeṣu patanti narake'śucau ||16-16||",
+      "translations": {
+        "en": {
+          "text": "Perplexed by discordant thoughts, entangled in the snares of desire, infatuated by passion, they sink into the horrors of hell.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.17",
+      "chapter": 16,
+      "verse": 17,
+      "speaker": "krishna",
+      "sanskrit": "आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः |\nयजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ||१६-१७||",
+      "transliteration": "ātmasambhāvitāḥ stabdhā dhanamānamadānvitāḥ |\nyajante nāmayajñaiste dambhenāvidhipūrvakam ||16-17||",
+      "translations": {
+        "en": {
+          "text": "Self-conceited, stubborn, rich, proud and insolent, they make a display of their patronage, disregarding the rules of decency.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.18",
+      "chapter": 16,
+      "verse": 18,
+      "speaker": "krishna",
+      "sanskrit": "अहंकारं बलं दर्पं कामं क्रोधं च संश्रिताः |\nमामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ||१६-१८||",
+      "transliteration": "ahaṃkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ ca saṃśritāḥ |\nmāmātmaparadeheṣu pradviṣanto'bhyasūyakāḥ ||16-18||",
+      "translations": {
+        "en": {
+          "text": "Puffed up by power and inordinate conceit, swayed by lust and wrath, these wicked people hate Me Who am within them, as I am within all.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.19",
+      "chapter": 16,
+      "verse": 19,
+      "speaker": "krishna",
+      "sanskrit": "तानहं द्विषतः क्रुरान्संसारेषु नराधमान् |\nक्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ||१६-१९||",
+      "transliteration": "tānahaṃ dviṣataḥ krurānsaṃsāreṣu narādhamān |\nkṣipāmyajasramaśubhānāsurīṣveva yoniṣu ||16-19||",
+      "translations": {
+        "en": {
+          "text": "Those who thus hate Me, who are cruel, the dregs of mankind, I condemn them to a continuous, miserable and godless rebirth.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.20",
+      "chapter": 16,
+      "verse": 20,
+      "speaker": "krishna",
+      "sanskrit": "आसुरीं योनिमापन्ना मूढा जन्मनि जन्मनि |\nमामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम् ||१६-२०||",
+      "transliteration": "āsurīṃ yonimāpannā mūḍhā janmani janmani |\nmāmaprāpyaiva kaunteya tato yāntyadhamāṃ gatim ||16-20||",
+      "translations": {
+        "en": {
+          "text": "So reborn, they spend life after life, enveloped in delusion. And they never reach Me, O Prince, but degenerate into still lower forms of life.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.21",
+      "chapter": 16,
+      "verse": 21,
+      "speaker": "krishna",
+      "sanskrit": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः |\nकामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ||१६-२१||",
+      "transliteration": "trividhaṃ narakasyedaṃ dvāraṃ nāśanamātmanaḥ |\nkāmaḥ krodhastathā lobhastasmādetattrayaṃ tyajet ||16-21||",
+      "translations": {
+        "en": {
+          "text": "The gates of hell are three: lust, wrath and avarice. They destroy the Self. Avoid them.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.22",
+      "chapter": 16,
+      "verse": 22,
+      "speaker": "krishna",
+      "sanskrit": "एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः |\nआचरत्यात्मनः श्रेयस्ततो याति परां गतिम् ||१६-२२||",
+      "transliteration": "etairvimuktaḥ kaunteya tamodvāraistribhirnaraḥ |\nācaratyātmanaḥ śreyastato yāti parāṃ gatim ||16-22||",
+      "translations": {
+        "en": {
+          "text": "These are the gates which lead to darkness; if a man avoid them he will ensure his own welfare, and in the end will attain his liberation.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.23",
+      "chapter": 16,
+      "verse": 23,
+      "speaker": "krishna",
+      "sanskrit": "यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः |\nन स सिद्धिमवाप्नोति न सुखं न परां गतिम् ||१६-२३||",
+      "transliteration": "yaḥ śāstravidhimutsṛjya vartate kāmakārataḥ |\nna sa siddhimavāpnoti na sukhaṃ na parāṃ gatim ||16-23||",
+      "translations": {
+        "en": {
+          "text": "But he who neglects the commands of the scriptures, and follows the promptings of passion, he does not attain perfection, happiness or the final goal.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "16.24",
+      "chapter": 16,
+      "verse": 24,
+      "speaker": "krishna",
+      "sanskrit": "तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ |\nज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ||१६-२४||",
+      "transliteration": "tasmācchāstraṃ pramāṇaṃ te kāryākāryavyavasthitau |\njñātvā śāstravidhānoktaṃ karma kartumihārhasi ||16-24||",
+      "translations": {
+        "en": {
+          "text": "Therefore whenever there is doubt whether thou shouldst do a thing or not, let the scriptures guide thy conduct. In the light of the scriptures shouldst thou labour the whole of thy life.\"",
+          "sourceId": "purohit"
+        }
+      }
+    }
+  ]
+}

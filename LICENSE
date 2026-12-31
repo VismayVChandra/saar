@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Sāra contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Third-party material is covered by its own terms:
+
+- The Sanskrit (Devanagari) and IAST transliteration data stored in
+  src/data/chapters/*.json and src/data/verse-index.json come from the
+  vedicscriptures/bhagavad-gita dataset (https://github.com/vedicscriptures/bhagavad-gita),
+  which is licensed under GPL-3.0. The underlying Sanskrit text is in the
+  public domain.
+- English translations are public domain: Shri Purohit Swami, The Geeta (1935),
+  and — for verses 4.33, 6.38, 8.1, 10.15, 12.3, 12.18 and 18.45 — K. T. Telang,
+  The Bhagavadgîtâ (Sacred Books of the East, Vol. 8, 1882).
+- Fonts are licensed under the SIL Open Font License 1.1.
+
+See SOURCES.md for full attribution.

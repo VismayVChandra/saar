@@ -1,0 +1,491 @@
+{
+  "id": 9,
+  "slug": "raja-vidya-raja-guhya-yoga",
+  "title": {
+    "sa": "राजविद्याराजगुह्ययोग",
+    "iast": "Rāja Vidyā Rāja Guhya Yoga",
+    "en": "The Yoga of Royal Knowledge and Royal Secret"
+  },
+  "summary": {
+    "en": "Krishna calls this the king of knowledge and the most secret of secrets: the Divine is present in everything, and everything rests in the Divine. This chapter is one of the warmest in the Gita. It speaks of a love that does not depend on ritual or status, of simple offerings accepted with a sincere heart, and of a promise that those who take refuge are never forsaken."
+  },
+  "verseCount": 34,
+  "verses": [
+    {
+      "id": "9.1",
+      "chapter": 9,
+      "verse": 1,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nइदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे |\nज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ||९-१||",
+      "transliteration": "śrībhagavānuvāca |\nidaṃ tu te guhyatamaṃ pravakṣyāmyanasūyave |\njñānaṃ vijñānasahitaṃ yajjñātvā mokṣyase'śubhāt ||9-1||",
+      "translations": {
+        "en": {
+          "text": "\"Lord Shri Krishna said: I will now reveal to thee, since thou doubtest not, that profound mysticism, which when followed by experience, shall liberate thee from sin.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.2",
+      "chapter": 9,
+      "verse": 2,
+      "speaker": "krishna",
+      "sanskrit": "राजविद्या राजगुह्यं पवित्रमिदमुत्तमम् |\nप्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्ययम् ||९-२||",
+      "transliteration": "rājavidyā rājaguhyaṃ pavitramidamuttamam |\npratyakṣāvagamaṃ dharmyaṃ susukhaṃ kartumavyayam ||9-2||",
+      "translations": {
+        "en": {
+          "text": "This is the Premier Science, the Sovereign Secret, the Purest and Best; intuitional, righteous; and to him who practiseth it pleasant beyond measure.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.3",
+      "chapter": 9,
+      "verse": 3,
+      "speaker": "krishna",
+      "sanskrit": "अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप |\nअप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि ||९-३||",
+      "transliteration": "aśraddadhānāḥ puruṣā dharmasyāsya parantapa |\naprāpya māṃ nivartante mṛtyusaṃsāravartmani ||9-3||",
+      "translations": {
+        "en": {
+          "text": "They who have no faith in this teaching cannot find Me, but remain lost in the purlieus of this perishable world.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.4",
+      "chapter": 9,
+      "verse": 4,
+      "speaker": "krishna",
+      "sanskrit": "मया ततमिदं सर्वं जगदव्यक्तमूर्तिना |\nमत्स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः ||९-४||",
+      "transliteration": "mayā tatamidaṃ sarvaṃ jagadavyaktamūrtinā |\nmatsthāni sarvabhūtāni na cāhaṃ teṣvavasthitaḥ ||9-4||",
+      "translations": {
+        "en": {
+          "text": "The whole world is pervaded by Me, yet My form is not seen. All living things have their being in Me, yet I am not limited by them.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.5",
+      "chapter": 9,
+      "verse": 5,
+      "speaker": "krishna",
+      "sanskrit": "न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम् |\nभूतभृन्न च भूतस्थो ममात्मा भूतभावनः ||९-५||",
+      "transliteration": "na ca matsthāni bhūtāni paśya me yogamaiśvaram |\nbhūtabhṛnna ca bhūtastho mamātmā bhūtabhāvanaḥ ||9-5||",
+      "translations": {
+        "en": {
+          "text": "Nevertheless, they do not consciously abide in Me. Such is My Divine Sovereignty that though I, the Supreme Self, am the cause and upholder of all, yet I remain outside.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.6",
+      "chapter": 9,
+      "verse": 6,
+      "speaker": "krishna",
+      "sanskrit": "यथाकाशस्थितो नित्यं वायुः सर्वत्रगो महान् |\nतथा सर्वाणि भूतानि मत्स्थानीत्युपधारय ||९-६||",
+      "transliteration": "yathākāśasthito nityaṃ vāyuḥ sarvatrago mahān |\ntathā sarvāṇi bhūtāni matsthānītyupadhāraya ||9-6||",
+      "translations": {
+        "en": {
+          "text": "As the mighty wind, though moving everywhere, has no resting place but space, so have all these beings no home but Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.7",
+      "chapter": 9,
+      "verse": 7,
+      "speaker": "krishna",
+      "sanskrit": "सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् |\nकल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम् ||९-७||",
+      "transliteration": "sarvabhūtāni kaunteya prakṛtiṃ yānti māmikām |\nkalpakṣaye punastāni kalpādau visṛjāmyaham ||9-7||",
+      "translations": {
+        "en": {
+          "text": "All beings, O Arjuna, return at the close of every cosmic cycle into the realm of Nature, which is a part of Me, and at the beginning of the next I send them forth again.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.8",
+      "chapter": 9,
+      "verse": 8,
+      "speaker": "krishna",
+      "sanskrit": "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः |\nभूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात् ||९-८||",
+      "transliteration": "prakṛtiṃ svāmavaṣṭabhya visṛjāmi punaḥ punaḥ |\nbhūtagrāmamimaṃ kṛtsnamavaśaṃ prakṛtervaśāt ||9-8||",
+      "translations": {
+        "en": {
+          "text": "With the help of Nature, again and again I pour forth the whole multitude of beings, whether they will or no, for they are ruled by My Will.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.9",
+      "chapter": 9,
+      "verse": 9,
+      "speaker": "krishna",
+      "sanskrit": "न च मां तानि कर्माणि निबध्नन्ति धनञ्जय |\nउदासीनवदासीनमसक्तं तेषु कर्मसु ||९-९||",
+      "transliteration": "na ca māṃ tāni karmāṇi nibadhnanti dhanañjaya |\nudāsīnavadāsīnamasaktaṃ teṣu karmasu ||9-9||",
+      "translations": {
+        "en": {
+          "text": "But these acts of mine do not bind Me. I remain outside and unattached.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.10",
+      "chapter": 9,
+      "verse": 10,
+      "speaker": "krishna",
+      "sanskrit": "मयाध्यक्षेण प्रकृतिः सूयते सचराचरम् |\nहेतुनानेन कौन्तेय जगद्विपरिवर्तते ||९-१०||",
+      "transliteration": "mayādhyakṣeṇa prakṛtiḥ sūyate sacarācaram |\nhetunānena kaunteya jagadviparivartate ||9-10||",
+      "translations": {
+        "en": {
+          "text": "Under my guidance, Nature produces all things movable and immovable. Thus it is, O Arjuna, that this universe revolves.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.11",
+      "chapter": 9,
+      "verse": 11,
+      "speaker": "krishna",
+      "sanskrit": "अवजानन्ति मां मूढा मानुषीं तनुमाश्रितम् |\nपरं भावमजानन्तो मम भूतमहेश्वरम् ||९-११||",
+      "transliteration": "avajānanti māṃ mūḍhā mānuṣīṃ tanumāśritam |\nparaṃ bhāvamajānanto mama bhūtamaheśvaram ||9-11||",
+      "translations": {
+        "en": {
+          "text": "Fools disregard Me, seeing Me clad in human form. They know not that in My higher nature I am the Lord-God of all.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.12",
+      "chapter": 9,
+      "verse": 12,
+      "speaker": "krishna",
+      "sanskrit": "मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः |\nराक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः ||९-१२||",
+      "transliteration": "moghāśā moghakarmāṇo moghajñānā vicetasaḥ |\nrākṣasīmāsurīṃ caiva prakṛtiṃ mohinīṃ śritāḥ ||9-12||",
+      "translations": {
+        "en": {
+          "text": "Their hopes are vain, their actions worthless, their knowledge futile; they are without sense, deceitful, barbarous and godless.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.13",
+      "chapter": 9,
+      "verse": 13,
+      "speaker": "krishna",
+      "sanskrit": "महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः |\nभजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्ययम् ||९-१३||",
+      "transliteration": "mahātmānastu māṃ pārtha daivīṃ prakṛtimāśritāḥ |\nbhajantyananyamanaso jñātvā bhūtādimavyayam ||9-13||",
+      "translations": {
+        "en": {
+          "text": "But the Great Souls, O Arjuna! Filled with My Divine Spirit, they worship Me, they fix their minds on Me and on Me alone, for they know that I am the imperishable Source of being.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.14",
+      "chapter": 9,
+      "verse": 14,
+      "speaker": "krishna",
+      "sanskrit": "सततं कीर्तयन्तो मां यतन्तश्च दृढव्रताः |\nनमस्यन्तश्च मां भक्त्या नित्ययुक्ता उपासते ||९-१४||",
+      "transliteration": "satataṃ kīrtayanto māṃ yatantaśca dṛḍhavratāḥ |\nnamasyantaśca māṃ bhaktyā nityayuktā upāsate ||9-14||",
+      "translations": {
+        "en": {
+          "text": "Always extolling Me, strenuous, firm in their vows, prostrating themselves before Me, they worship Me continually with concentrated devotion.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.15",
+      "chapter": 9,
+      "verse": 15,
+      "speaker": "krishna",
+      "sanskrit": "ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते |\nएकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम् ||९-१५||",
+      "transliteration": "jñānayajñena cāpyanye yajanto māmupāsate |\nekatvena pṛthaktvena bahudhā viśvatomukham ||9-15||",
+      "translations": {
+        "en": {
+          "text": "Others worship Me with full consciousness as the One, the Manifold, the Omnipresent, the Universal.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.16",
+      "chapter": 9,
+      "verse": 16,
+      "speaker": "krishna",
+      "sanskrit": "अहं क्रतुरहं यज्ञः स्वधाहमहमौषधम् |\nमन्त्रोऽहमहमेवाज्यमहमग्निरहं हुतम् ||९-१६||",
+      "transliteration": "ahaṃ kraturahaṃ yajñaḥ svadhāhamahamauṣadham |\nmantro'hamahamevājyamahamagnirahaṃ hutam ||9-16||",
+      "translations": {
+        "en": {
+          "text": "I am the Oblation, the Sacrifice and the Worship; I am the Fuel and the Chant, I am the Butter offered to the fire, I am the Fire itself, and I am the Act of offering.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.17",
+      "chapter": 9,
+      "verse": 17,
+      "speaker": "krishna",
+      "sanskrit": "पिताहमस्य जगतो माता धाता पितामहः |\nवेद्यं पवित्रमोंकार ऋक्साम यजुरेव च ||९-१७||",
+      "transliteration": "pitāhamasya jagato mātā dhātā pitāmahaḥ |\nvedyaṃ pavitramoṃkāra ṛksāma yajureva ca ||9-17||",
+      "translations": {
+        "en": {
+          "text": "I am the Father of the universe and its Mother; I am its Nourisher and its Grandfather; I am the Knowable and the Pure; I am Om; and I am the Sacred Scriptures.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.18",
+      "chapter": 9,
+      "verse": 18,
+      "speaker": "krishna",
+      "sanskrit": "गतिर्भर्ता प्रभुः साक्षी निवासः शरणं सुहृत् |\nप्रभवः प्रलयः स्थानं निधानं बीजमव्ययम् ||९-१८||",
+      "transliteration": "gatirbhartā prabhuḥ sākṣī nivāsaḥ śaraṇaṃ suhṛt |\nprabhavaḥ pralayaḥ sthānaṃ nidhānaṃ bījamavyayam ||9-18||",
+      "translations": {
+        "en": {
+          "text": "I am the Goal, the Sustainer, the Lord, the Witness, the Home, the Shelter, the Lover and the Origin; I am Life and Death; I am the Fountain and the Seed Imperishable.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.19",
+      "chapter": 9,
+      "verse": 19,
+      "speaker": "krishna",
+      "sanskrit": "तपाम्यहमहं वर्षं निगृह्णाम्युत्सृजामि च |\nअमृतं चैव मृत्युश्च सदसच्चाहमर्जुन ||९-१९||",
+      "transliteration": "tapāmyahamahaṃ varṣaṃ nigṛhṇāmyutsṛjāmi ca |\namṛtaṃ caiva mṛtyuśca sadasaccāhamarjuna ||9-19||",
+      "translations": {
+        "en": {
+          "text": "I am the Heat of the Sun, I release and hold back the Rains. I am Death and Immortality; I am Being and Not-Being.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.20",
+      "chapter": 9,
+      "verse": 20,
+      "speaker": "krishna",
+      "sanskrit": "त्रैविद्या मां सोमपाः पूतपापा\nयज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते |\nते पुण्यमासाद्य सुरेन्द्रलोक-\nमश्नन्ति दिव्यान्दिवि देवभोगान् ||९-२०||",
+      "transliteration": "traividyā māṃ somapāḥ pūtapāpā\nyajñairiṣṭvā svargatiṃ prārthayante |\nte puṇyamāsādya surendraloka-\nmaśnanti divyāndivi devabhogān ||9-20||",
+      "translations": {
+        "en": {
+          "text": "Those who are versed in the scriptures, who drink the mystic Soma-juice and are purified from sin, but who while worshipping Me with sacrifices pray that I will lead them to heaven; they reach the holy world where lives the Controller of the Powers of Nature, and they enjoy the feasts of Paradise.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.21",
+      "chapter": 9,
+      "verse": 21,
+      "speaker": "krishna",
+      "sanskrit": "ते तं भुक्त्वा स्वर्गलोकं विशालं\nक्षीणे पुण्ये मर्त्यलोकं विशन्ति |\nएवं त्रयीधर्ममनुप्रपन्ना\nगतागतं कामकामा लभन्ते ||९-२१||",
+      "transliteration": "te taṃ bhuktvā svargalokaṃ viśālaṃ\nkṣīṇe puṇye martyalokaṃ viśanti |\nevaṃ trayīdharmamanuprapannā\ngatāgataṃ kāmakāmā labhante ||9-21||",
+      "translations": {
+        "en": {
+          "text": "Yet although they enjoy the spacious glories of Paradise, nevertheless, when their merit is exhausted, they are born again into this world of mortals. They have followed the letter of the scriptures, yet because they have sought but to fulfill their own desires, they must depart and return again and again.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.22",
+      "chapter": 9,
+      "verse": 22,
+      "speaker": "krishna",
+      "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते |\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ||९-२२||",
+      "transliteration": "ananyāścintayanto māṃ ye janāḥ paryupāsate |\nteṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmyaham ||9-22||",
+      "translations": {
+        "en": {
+          "text": "But if a man will meditate on Me and Me alone, and will worship Me always and everywhere, I will take upon Myself the fulfillment of his aspiration, and I will safeguard whatsoever he shall attain.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.23",
+      "chapter": 9,
+      "verse": 23,
+      "speaker": "krishna",
+      "sanskrit": "येऽप्यन्यदेवता भक्ता यजन्ते श्रद्धयान्विताः |\nतेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ||९-२३||",
+      "transliteration": "ye'pyanyadevatā bhaktā yajante śraddhayānvitāḥ |\nte'pi māmeva kaunteya yajantyavidhipūrvakam ||9-23||",
+      "translations": {
+        "en": {
+          "text": "Even those who worship the lesser Powers, if they do so with faith, they thereby worship Me, though not in the right way.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.24",
+      "chapter": 9,
+      "verse": 24,
+      "speaker": "krishna",
+      "sanskrit": "अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च |\nन तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते ||९-२४||",
+      "transliteration": "ahaṃ hi sarvayajñānāṃ bhoktā ca prabhureva ca |\nna tu māmabhijānanti tattvenātaścyavanti te ||9-24||",
+      "translations": {
+        "en": {
+          "text": "I am the willing recipient of sacrifice, and I am its true Lord. But these do not know me in truth, and so they sink back.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.25",
+      "chapter": 9,
+      "verse": 25,
+      "speaker": "krishna",
+      "sanskrit": "यान्ति देवव्रता देवान्पितॄन्यान्ति पितृव्रताः |\nभूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम् ||९-२५||",
+      "transliteration": "yānti devavratā devānpitṝnyānti pitṛvratāḥ |\nbhūtāni yānti bhūtejyā yānti madyājino'pi mām ||9-25||",
+      "translations": {
+        "en": {
+          "text": "The votaries of the lesser Powers go to them; the devotees of spirits go to them; they who worship the Powers of Darkness, to such Powers shall they go; and so, too, those who worship Me shall come to Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.26",
+      "chapter": 9,
+      "verse": 26,
+      "speaker": "krishna",
+      "sanskrit": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति |\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ||९-२६||",
+      "transliteration": "patraṃ puṣpaṃ phalaṃ toyaṃ yo me bhaktyā prayacchati |\ntadahaṃ bhaktyupahṛtamaśnāmi prayatātmanaḥ ||9-26||",
+      "translations": {
+        "en": {
+          "text": "Whatever a man offers to Me, whether it be a leaf, or a flower, or fruit, or water, I accept it, for it is offered with devotion and purity of mind.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.27",
+      "chapter": 9,
+      "verse": 27,
+      "speaker": "krishna",
+      "sanskrit": "यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् |\nयत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम् ||९-२७||",
+      "transliteration": "yatkaroṣi yadaśnāsi yajjuhoṣi dadāsi yat |\nyattapasyasi kaunteya tatkuruṣva madarpaṇam ||9-27||",
+      "translations": {
+        "en": {
+          "text": "Whatever thou doest, whatever thou dost eat, whatever thou dost sacrifice and give, whatever austerities thou practisest, do all as an offering to Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.28",
+      "chapter": 9,
+      "verse": 28,
+      "speaker": "krishna",
+      "sanskrit": "शुभाशुभफलैरेवं मोक्ष्यसे कर्मबन्धनैः |\nसंन्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि ||९-२८||",
+      "transliteration": "śubhāśubhaphalairevaṃ mokṣyase karmabandhanaiḥ |\nsaṃnyāsayogayuktātmā vimukto māmupaiṣyasi ||9-28||",
+      "translations": {
+        "en": {
+          "text": "So shall thy action be attended by no result, either good or bad; but through the spirit of renunciation thou shalt come to Me and be free.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.29",
+      "chapter": 9,
+      "verse": 29,
+      "speaker": "krishna",
+      "sanskrit": "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः |\nये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् ||९-२९||",
+      "transliteration": "samo'haṃ sarvabhūteṣu na me dveṣyo'sti na priyaḥ |\nye bhajanti tu māṃ bhaktyā mayi te teṣu cāpyaham ||9-29||",
+      "translations": {
+        "en": {
+          "text": "I am the same to all beings. I favour none, and I hate none. But those who worship Me devotedly, they live in Me, and I in them.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.30",
+      "chapter": 9,
+      "verse": 30,
+      "speaker": "krishna",
+      "sanskrit": "अपि चेत्सुदुराचारो भजते मामनन्यभाक् |\nसाधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः ||९-३०||",
+      "transliteration": "api cetsudurācāro bhajate māmananyabhāk |\nsādhureva sa mantavyaḥ samyagvyavasito hi saḥ ||9-30||",
+      "translations": {
+        "en": {
+          "text": "Even the most sinful, if he worship Me with his whole heart, shalt be considered righteous, for he is treading the right path.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.31",
+      "chapter": 9,
+      "verse": 31,
+      "speaker": "krishna",
+      "sanskrit": "क्षिप्रं भवति धर्मात्मा शश्वच्छान्तिं निगच्छति |\nकौन्तेय प्रतिजानीहि न मे भक्तः प्रणश्यति ||९-३१||",
+      "transliteration": "kṣipraṃ bhavati dharmātmā śaśvacchāntiṃ nigacchati |\nkaunteya pratijānīhi na me bhaktaḥ praṇaśyati ||9-31||",
+      "translations": {
+        "en": {
+          "text": "He shall attain spirituality ere long, and Eternal Peace shall be his. O Arjuna! Believe me, My devotee is never lost.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.32",
+      "chapter": 9,
+      "verse": 32,
+      "speaker": "krishna",
+      "sanskrit": "मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः |\nस्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम् ||९-३२||",
+      "transliteration": "māṃ hi pārtha vyapāśritya ye'pi syuḥ pāpayonayaḥ |\nstriyo vaiśyāstathā śūdrāste'pi yānti parāṃ gatim ||9-32||",
+      "translations": {
+        "en": {
+          "text": "For even the children of sinful parents, and those miscalled the weaker sex, and merchants, and labourers, if only they will make Me their refuge, they shall attain the Highest.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.33",
+      "chapter": 9,
+      "verse": 33,
+      "speaker": "krishna",
+      "sanskrit": "किं पुनर्ब्राह्मणाः पुण्या भक्ता राजर्षयस्तथा |\nअनित्यमसुखं लोकमिमं प्राप्य भजस्व माम् ||९-३३||",
+      "transliteration": "kiṃ punarbrāhmaṇāḥ puṇyā bhaktā rājarṣayastathā |\nanityamasukhaṃ lokamimaṃ prāpya bhajasva mām ||9-33||",
+      "translations": {
+        "en": {
+          "text": "What need then to mention the holy Ministers of God, the devotees and the saintly rulers? Do thou, therefore, born in this changing and miserable world, do thou too worship Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "9.34",
+      "chapter": 9,
+      "verse": 34,
+      "speaker": "krishna",
+      "sanskrit": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु |\nमामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः ||९-३४||",
+      "transliteration": "manmanā bhava madbhakto madyājī māṃ namaskuru |\nmāmevaiṣyasi yuktvaivamātmānaṃ matparāyaṇaḥ ||9-34||",
+      "translations": {
+        "en": {
+          "text": "Fix thy mind on Me, devote thyself to Me, sacrifice for Me, surrender to Me, make Me the object of thy aspirations, and thou shalt assuredly become one with Me, Who am thine own Self.\"",
+          "sourceId": "purohit"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Sāra — Bhagavad Gita Companion</title>
+    <meta
+      name="description"
+      content="Sāra is a quiet, ad-free companion to the Bhagavad Gita: read all 700 verses, find verses for what weighs on your mind today, discover a verse, and explore by theme. No AI, no accounts."
+    />
+    <meta name="author" content="Sāra" />
+    <meta name="theme-color" content="#f7f1e6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12100d" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="application-name" content="Sāra" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Sāra" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sāra — Bhagavad Gita Companion" />
+    <meta property="og:title" content="Sāra — Bhagavad Gita Companion" />
+    <meta
+      property="og:description"
+      content="Wisdom for the questions within. Read all 700 verses of the Bhagavad Gita, find guidance for what is on your mind, and explore its themes — quietly, without AI or accounts."
+    />
+    <meta property="og:image" content="%BASE_URL%og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sāra — Wisdom for the questions within. A companion to the Bhagavad Gita." />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sāra — Bhagavad Gita Companion" />
+    <meta
+      name="twitter:description"
+      content="Wisdom for the questions within. Read all 700 verses of the Bhagavad Gita, find guidance for what is on your mind, and explore its themes."
+    />
+    <meta name="twitter:image" content="%BASE_URL%og-image.png" />
+
+    <!-- Icons & manifest -->
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="%BASE_URL%icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%BASE_URL%apple-touch-icon.png" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Sāra — Bhagavad Gita Companion",
+        "alternateName": "Sāra",
+        "description": "A quiet, non-AI companion to the Bhagavad Gita: all 700 verses, deterministic guidance by life situation, daily and random verses, and twelve themes.",
+        "inLanguage": "en",
+        "about": {
+          "@type": "Book",
+          "name": "Bhagavad Gita",
+          "inLanguage": "sa",
+          "author": { "@type": "Person", "name": "Vyāsa (traditional attribution)" }
+        }
+      }
+    </script>
+
+    <!-- Apply the saved colour theme before first paint to avoid a flash. -->
+    <script>
+      (function () {
+        try {
+          var prefs = JSON.parse(localStorage.getItem('sara:prefs:v1') || '{}') || {};
+          var theme = prefs.theme || 'system';
+          var dark =
+            theme === 'dark' ||
+            (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', dark);
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!--
+      GitHub Pages SPA hand-off. A hard refresh on a nested URL is served 404.html,
+      which sends the browser here with ?redirect=<route>. Restore the real route
+      before React Router starts.
+    -->
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var redirect = params.get('redirect');
+          if (!redirect) return;
+          // %BASE_URL% is replaced at build time ("/" or "/repo/").
+          var base = '%BASE_URL%';
+          var basePath = base.replace(/^\/+/, '').replace(/\/+$/, '');
+          var raw = redirect.replace(/^\/+/, '');
+          if (basePath && raw.indexOf(basePath) === 0) {
+            var next = raw.charAt(basePath.length);
+            if (next === '' || /^[/?#]/.test(next)) raw = raw.slice(basePath.length);
+          }
+          if (raw.charAt(0) === '/') raw = raw.slice(1);
+          var target = base + raw;
+          if (target.indexOf(base) !== 0) return;
+          window.history.replaceState(null, '', target);
+        } catch (e) {}
+      })();
+    </script>
+
+    <noscript>
+      <div style="max-width: 40rem; margin: 4rem auto; padding: 0 1.5rem; font-family: Georgia, serif; color: #2a2018">
+        <h1>Sāra — Bhagavad Gita Companion</h1>
+        <p>
+          Sāra needs JavaScript to display the 700 verses of the Bhagavad Gita, its themes and reflections.
+          Please enable JavaScript, or read the Bhagavad Gita in a printed edition.
+        </p>
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

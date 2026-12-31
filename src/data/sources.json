@@ -1,0 +1,31 @@
+{
+  "sanskrit": {
+    "id": "sanskrit",
+    "title": "Bhagavad Gītā — Sanskrit (Devanagari) and IAST transliteration",
+    "author": "Vyāsa (traditional attribution)",
+    "editor": "Vedic Scriptures dataset (vedicscriptures/bhagavad-gita), derived from the traditional 700-verse text",
+    "license": "GPL-3.0 (dataset) — the underlying Sanskrit text is in the public domain",
+    "url": "https://github.com/vedicscriptures/bhagavad-gita",
+    "note": "Devanagari shlokas and IAST transliteration are taken verbatim from the open-source Vedic Scriptures dataset. Chapter 13 is presented in the 34-verse recension so that the canonical count is 700; the opening question preserved in some editions is shown separately as chapter 13's opening question."
+  },
+  "translations": {
+    "purohit": {
+      "id": "purohit",
+      "translator": "Shri Purohit Swami",
+      "work": "The Geeta: The Gospel of the Lord Shri Krishna",
+      "year": 1935,
+      "license": "Public domain (translator died in 1941; published 1935)",
+      "url": "https://www.bhagavadgitam.com/translations/The-Bhagavad-Gita-Translation-by-Shri-Purohit-Swami.pdf",
+      "note": "A readable, devotional rendering rather than a word-for-word translation. Verse numbers have been removed from the start of each passage. Used for 693 of the 700 verses."
+    },
+    "telang": {
+      "id": "telang",
+      "translator": "Kashinath Trimbak Telang",
+      "work": "The Bhagavadgîtâ, with the Sanatsugâtîya and the Anugîtâ (Sacred Books of the East, Vol. 8)",
+      "year": 1882,
+      "license": "Public domain",
+      "url": "https://archive.org/details/bhagavadgtwi00tela",
+      "note": "Used only for the seven verses (4.33, 6.38, 8.1, 10.15, 12.3, 12.18 and 18.45) that Shri Purohit Swami's edition does not render separately. Spelling of names has been lightly normalised; wording is unchanged."
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Sāra — Bhagavad Gita Companion",
+  "short_name": "Sāra",
+  "description": "A quiet, ad-free companion to the Bhagavad Gita: all 700 verses, guidance for what is on your mind, a verse of the day, and twelve themes to explore.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f1e6",
+  "theme_color": "#f7f1e6",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Find guidance",
+      "short_name": "Guidance",
+      "description": "Describe what is on your mind today",
+      "url": "./guidance",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Read the Gita",
+      "short_name": "Read",
+      "description": "Read all 700 verses across 18 chapters",
+      "url": "./read",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Discover a verse",
+      "short_name": "Discover",
+      "description": "Draw a random verse with a reflection",
+      "url": "./discover",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

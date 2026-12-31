@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Sāra is a single-page app: every chapter, verse, theme and tool is reachable
+# from the home page. Add a Sitemap line here once you deploy to your own domain
+# (for example: Sitemap: https://example.com/sitemap.xml).

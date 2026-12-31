@@ -1,0 +1,295 @@
+{
+  "id": 15,
+  "slug": "purushottama-yoga",
+  "title": {
+    "sa": "पुरुषोत्तमयोग",
+    "iast": "Puruṣottama Yoga",
+    "en": "The Yoga of the Supreme Person"
+  },
+  "summary": {
+    "en": "The world is pictured as an upside-down tree with its roots above and its branches below, fed by the three qualities of nature. To be free, one must cut its subtle roots with the axe of non-attachment and seek the source. Krishna then describes the Supreme Person who sustains all, who is the knower in every heart, and who is remembered as the fragrance of the earth and the brilliance of fire."
+  },
+  "verseCount": 20,
+  "verses": [
+    {
+      "id": "15.1",
+      "chapter": 15,
+      "verse": 1,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम् |\nछन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ||१५-१||",
+      "transliteration": "śrībhagavānuvāca |\nūrdhvamūlamadhaḥśākhamaśvatthaṃ prāhuravyayam |\nchandāṃsi yasya parṇāni yastaṃ veda sa vedavit ||15-1||",
+      "translations": {
+        "en": {
+          "text": "\"Lord Shri Krishna continued: This phenomenal creation, which is both ephemeral and eternal, is like a tree, but having its seed above in the Highest and its ramifications on this earth below. The scriptures are its leaves, and he who understands this, knows.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.2",
+      "chapter": 15,
+      "verse": 2,
+      "speaker": "krishna",
+      "sanskrit": "अधश्चोर्ध्वं प्रसृतास्तस्य शाखा\nगुणप्रवृद्धा विषयप्रवालाः |\nअधश्च मूलान्यनुसन्ततानि\nकर्मानुबन्धीनि मनुष्यलोके ||१५-२||",
+      "transliteration": "adhaścordhvaṃ prasṛtāstasya śākhā\nguṇapravṛddhā viṣayapravālāḥ |\nadhaśca mūlānyanusantatāni\nkarmānubandhīni manuṣyaloke ||15-2||",
+      "translations": {
+        "en": {
+          "text": "Its branches shoot upwards and downwards, deriving their nourishment from the Qualities; its buds are the objects of sense; and its roots, which follow the Law causing man's regeneration and degeneration, pierce downwards into the soil.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.3",
+      "chapter": 15,
+      "verse": 3,
+      "speaker": "krishna",
+      "sanskrit": "न रूपमस्येह तथोपलभ्यते\nनान्तो न चादिर्न च सम्प्रतिष्ठा |\nअश्वत्थमेनं सुविरूढमूलं\nअसङ्गशस्त्रेण दृढेन छित्त्वा ||१५-३||",
+      "transliteration": "na rūpamasyeha tathopalabhyate\nnānto na cādirna ca sampratiṣṭhā |\naśvatthamenaṃ suvirūḍhamūlaṃ\nasaṅgaśastreṇa dṛḍhena chittvā ||15-3||",
+      "translations": {
+        "en": {
+          "text": "In this world its true form is not known, neither its origin nor its end, and its strength is not understood., until the tree with its roots striking deep into the earth is hewn down by the sharp axe of non-attachment.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.4",
+      "chapter": 15,
+      "verse": 4,
+      "speaker": "krishna",
+      "sanskrit": "ततः पदं तत्परिमार्गितव्यं\nयस्मिन्गता न निवर्तन्ति भूयः |\nतमेव चाद्यं पुरुषं प्रपद्ये |\nयतः प्रवृत्तिः प्रसृता पुराणी ||१५-४||",
+      "transliteration": "tataḥ padaṃ tatparimārgitavyaṃ\nyasmingatā na nivartanti bhūyaḥ |\ntameva cādyaṃ puruṣaṃ prapadye |\nyataḥ pravṛttiḥ prasṛtā purāṇī ||15-4||",
+      "translations": {
+        "en": {
+          "text": "Beyond lies the Path, from which, when found, there is no return. This is the Primal God from whence this ancient creation has sprung.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.5",
+      "chapter": 15,
+      "verse": 5,
+      "speaker": "krishna",
+      "sanskrit": "निर्मानमोहा जितसङ्गदोषा\nअध्यात्मनित्या विनिवृत्तकामाः |\nद्वन्द्वैर्विमुक्ताः सुखदुःखसंज्ञैर्-\nगच्छन्त्यमूढाः पदमव्ययं तत् ||१५-५||",
+      "transliteration": "nirmānamohā jitasaṅgadoṣā\nadhyātmanityā vinivṛttakāmāḥ |\ndvandvairvimuktāḥ sukhaduḥkhasaṃjñair-\ngacchantyamūḍhāḥ padamavyayaṃ tat ||15-5||",
+      "translations": {
+        "en": {
+          "text": "The wise attain Eternity when, freed from pride and delusion, they have conquered their love for the things of sense; when, renouncing desire and fixing their gaze on the Self, they have ceased to be tossed to and fro by the opposing sensations, like pleasure and pain.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.6",
+      "chapter": 15,
+      "verse": 6,
+      "speaker": "krishna",
+      "sanskrit": "न तद्भासयते सूर्यो न शशाङ्को न पावकः |\nयद्गत्वा न निवर्तन्ते तद्धाम परमं मम ||१५-६||",
+      "transliteration": "na tadbhāsayate sūryo na śaśāṅko na pāvakaḥ |\nyadgatvā na nivartante taddhāma paramaṃ mama ||15-6||",
+      "translations": {
+        "en": {
+          "text": "Neither sun, moon, nor fire shines there. Those who go thither never come back. For, O Arjuna, that is my Celestial Home!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.7",
+      "chapter": 15,
+      "verse": 7,
+      "speaker": "krishna",
+      "sanskrit": "ममैवांशो जीवलोके जीवभूतः सनातनः |\nमनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति ||१५-७||",
+      "transliteration": "mamaivāṃśo jīvaloke jīvabhūtaḥ sanātanaḥ |\nmanaḥṣaṣṭhānīndriyāṇi prakṛtisthāni karṣati ||15-7||",
+      "translations": {
+        "en": {
+          "text": "It is only a very small part of My Eternal Self, which is the life of the universe, drawing round itself the six senses, the mind the last, which have their source in Nature.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.8",
+      "chapter": 15,
+      "verse": 8,
+      "speaker": "krishna",
+      "sanskrit": "शरीरं यदवाप्नोति यच्चाप्युत्क्रामतीश्वरः |\nगृहीत्वैतानि संयाति वायुर्गन्धानिवाशयात् ||१५-८||",
+      "transliteration": "śarīraṃ yadavāpnoti yaccāpyutkrāmatīśvaraḥ |\ngṛhītvaitāni saṃyāti vāyurgandhānivāśayāt ||15-8||",
+      "translations": {
+        "en": {
+          "text": "When the Supreme Lord enters a body or leaves it, He gathers these senses together and travels on with them, as the wind gathers perfume while passing through the flowers.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.9",
+      "chapter": 15,
+      "verse": 9,
+      "speaker": "krishna",
+      "sanskrit": "श्रोत्रं चक्षुः स्पर्शनं च रसनं घ्राणमेव च |\nअधिष्ठाय मनश्चायं विषयानुपसेवते ||१५-९||",
+      "transliteration": "śrotraṃ cakṣuḥ sparśanaṃ ca rasanaṃ ghrāṇameva ca |\nadhiṣṭhāya manaścāyaṃ viṣayānupasevate ||15-9||",
+      "translations": {
+        "en": {
+          "text": "He is the perception of the ear, the eye, the touch, the taste and the smell, yea and of the mind also; and the enjoyment the things which they perceive is also His.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.10",
+      "chapter": 15,
+      "verse": 10,
+      "speaker": "krishna",
+      "sanskrit": "उत्क्रामन्तं स्थितं वापि भुञ्जानं वा गुणान्वितम् |\nविमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः ||१५-१०||",
+      "transliteration": "utkrāmantaṃ sthitaṃ vāpi bhuñjānaṃ vā guṇānvitam |\nvimūḍhā nānupaśyanti paśyanti jñānacakṣuṣaḥ ||15-10||",
+      "translations": {
+        "en": {
+          "text": "The ignorant do not see that it is He Who is present in life and Who departs at death or even that it is He Who enjoys pleasure through the Qualities. Only the eye of wisdom sees.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.11",
+      "chapter": 15,
+      "verse": 11,
+      "speaker": "krishna",
+      "sanskrit": "यतन्तो योगिनश्चैनं पश्यन्त्यात्मन्यवस्थितम् |\nयतन्तोऽप्यकृतात्मानो नैनं पश्यन्त्यचेतसः ||१५-११||",
+      "transliteration": "yatanto yoginaścainaṃ paśyantyātmanyavasthitam |\nyatanto'pyakṛtātmāno nainaṃ paśyantyacetasaḥ ||15-11||",
+      "translations": {
+        "en": {
+          "text": "The saints with great effort find Him within themselves; but not the unintelligent, who in spite of every effort cannot control their minds.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.12",
+      "chapter": 15,
+      "verse": 12,
+      "speaker": "krishna",
+      "sanskrit": "यदादित्यगतं तेजो जगद्भासयतेऽखिलम् |\nयच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम् ||१५-१२||",
+      "transliteration": "yadādityagataṃ tejo jagadbhāsayate'khilam |\nyaccandramasi yaccāgnau tattejo viddhi māmakam ||15-12||",
+      "translations": {
+        "en": {
+          "text": "Remember that the Light which, proceeding from the sun, illumines the whole world, and the Light which is in the moon, and That which is in the fire also, all are born of Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.13",
+      "chapter": 15,
+      "verse": 13,
+      "speaker": "krishna",
+      "sanskrit": "गामाविश्य च भूतानि धारयाम्यहमोजसा |\nपुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः ||१५-१३||",
+      "transliteration": "gāmāviśya ca bhūtāni dhārayāmyahamojasā |\npuṣṇāmi cauṣadhīḥ sarvāḥ somo bhūtvā rasātmakaḥ ||15-13||",
+      "translations": {
+        "en": {
+          "text": "1 enter this world and animate all My creatures with My vitality; and by My cool moonbeams I nourish the plants.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.14",
+      "chapter": 15,
+      "verse": 14,
+      "speaker": "krishna",
+      "sanskrit": "अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः |\nप्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम् ||१५-१४||",
+      "transliteration": "ahaṃ vaiśvānaro bhūtvā prāṇināṃ dehamāśritaḥ |\nprāṇāpānasamāyuktaḥ pacāmyannaṃ caturvidham ||15-14||",
+      "translations": {
+        "en": {
+          "text": "Becoming the fire of life, I pass into their bodies and, uniting with the vital streams of Prana and Apana, I digest the various kinds of food.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.15",
+      "chapter": 15,
+      "verse": 15,
+      "speaker": "krishna",
+      "sanskrit": "सर्वस्य चाहं हृदि सन्निविष्टो\nमत्तः स्मृतिर्ज्ञानमपोहनञ्च |\nवेदैश्च सर्वैरहमेव वेद्यो\nवेदान्तकृद्वेदविदेव चाहम् ||१५-१५||",
+      "transliteration": "sarvasya cāhaṃ hṛdi sanniviṣṭo\nmattaḥ smṛtirjñānamapohanañca |\nvedaiśca sarvairahameva vedyo\nvedāntakṛdvedavideva cāham ||15-15||",
+      "translations": {
+        "en": {
+          "text": "I am enthroned in the hearts of all; memory, wisdom and discrimination owe their origins to Me. I am He Who is to be realised in the scriptures; I inspire their wisdom and I know their truth.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.16",
+      "chapter": 15,
+      "verse": 16,
+      "speaker": "krishna",
+      "sanskrit": "द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च |\nक्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते ||१५-१६||",
+      "transliteration": "dvāvimau puruṣau loke kṣaraścākṣara eva ca |\nkṣaraḥ sarvāṇi bhūtāni kūṭastho'kṣara ucyate ||15-16||",
+      "translations": {
+        "en": {
+          "text": "There are two aspects in Nature: the perishable and the imperishable. All life in this world belongs to the former, the unchanging element belongs to the latter.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.17",
+      "chapter": 15,
+      "verse": 17,
+      "speaker": "krishna",
+      "sanskrit": "उत्तमः पुरुषस्त्वन्यः परमात्मेत्युधाहृतः |\nयो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः ||१५-१७||",
+      "transliteration": "uttamaḥ puruṣastvanyaḥ paramātmetyudhāhṛtaḥ |\nyo lokatrayamāviśya bibhartyavyaya īśvaraḥ ||15-17||",
+      "translations": {
+        "en": {
+          "text": "But higher than all am I, the Supreme God, the Absolute Self, the Eternal Lord, Who pervades the worlds and upholds them all.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.18",
+      "chapter": 15,
+      "verse": 18,
+      "speaker": "krishna",
+      "sanskrit": "यस्मात्क्षरमतीतोऽहमक्षरादपि चोत्तमः |\nअतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः ||१५-१८||",
+      "transliteration": "yasmātkṣaramatīto'hamakṣarādapi cottamaḥ |\nato'smi loke vede ca prathitaḥ puruṣottamaḥ ||15-18||",
+      "translations": {
+        "en": {
+          "text": "Beyond comparison of the Eternal with the non-eternal am I, Who am called by scriptures and sages the Supreme Personality, the Highest God.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.19",
+      "chapter": 15,
+      "verse": 19,
+      "speaker": "krishna",
+      "sanskrit": "यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् |\nस सर्वविद्भजति मां सर्वभावेन भारत ||१५-१९||",
+      "transliteration": "yo māmevamasammūḍho jānāti puruṣottamam |\nsa sarvavidbhajati māṃ sarvabhāvena bhārata ||15-19||",
+      "translations": {
+        "en": {
+          "text": "He who with unclouded vision sees Me as the Lord-God, knows all there is to be known, and always shall worship Me with his whole heart.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "15.20",
+      "chapter": 15,
+      "verse": 20,
+      "speaker": "krishna",
+      "sanskrit": "इति गुह्यतमं शास्त्रमिदमुक्तं मयानघ |\nएतद्बुद्ध्वा बुद्धिमान्स्यात्कृतकृत्यश्च भारत ||१५-२०||",
+      "transliteration": "iti guhyatamaṃ śāstramidamuktaṃ mayānagha |\netadbuddhvā buddhimānsyātkṛtakṛtyaśca bhārata ||15-20||",
+      "translations": {
+        "en": {
+          "text": "Thus, O Sinless One, I have revealed to thee this most mystic knowledge. He who understands gains wisdom and attains the consummation of life.\"",
+          "sourceId": "purohit"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "id": 8,
+  "slug": "akshara-brahma-yoga",
+  "title": {
+    "sa": "अक्षरब्रह्मयोग",
+    "iast": "Akṣara Brahma Yoga",
+    "en": "The Yoga of the Imperishable Brahman"
+  },
+  "summary": {
+    "en": "Arjuna asks about the deepest realities: Brahman, the Self, action, the material world, and what happens at the moment of death. Krishna answers that what the mind holds onto at the end reflects what we have practised and loved throughout life. The chapter ends with the 'bright fortnight' of the year and the 'sunlit path' as images for a life that moves steadily toward light."
+  },
+  "verseCount": 28,
+  "verses": [
+    {
+      "id": "8.1",
+      "chapter": 8,
+      "verse": 1,
+      "speaker": "arjuna",
+      "sanskrit": "अर्जुन उवाच |\nकिं तद् ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम |\nअधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ||८-१||",
+      "transliteration": "arjuna uvāca |\nkiṃ tad brahma kimadhyātmaṃ kiṃ karma puruṣottama |\nadhibhūtaṃ ca kiṃ proktamadhidaivaṃ kimucyate ||8-1||",
+      "translations": {
+        "en": {
+          "text": "What is that Brahman, what the Adhyātma, and what, O best of beings! is action? And what is called the Adhibhūta? And who is the Adhidaiva, and how in this body, O destroyer of Madhu? And how, too, are you to be known at the time of departure from this world by those who restrain their selves?",
+          "sourceId": "telang"
+        }
+      }
+    },
+    {
+      "id": "8.2",
+      "chapter": 8,
+      "verse": 2,
+      "speaker": "arjuna",
+      "sanskrit": "अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन |\nप्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ||८-२||",
+      "transliteration": "adhiyajñaḥ kathaṃ ko'tra dehe'sminmadhusūdana |\nprayāṇakāle ca kathaṃ jñeyo'si niyatātmabhiḥ ||8-2||",
+      "translations": {
+        "en": {
+          "text": "Who is it who rules the spirit sacrifice in many; and at the time of death how may those who have learned self-control come to the knowledge of Thee?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.3",
+      "chapter": 8,
+      "verse": 3,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nअक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते |\nभूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ||८-३||",
+      "transliteration": "śrībhagavānuvāca |\nakṣaraṃ brahma paramaṃ svabhāvo'dhyātmamucyate |\nbhūtabhāvodbhavakaro visargaḥ karmasaṃjñitaḥ ||8-3||",
+      "translations": {
+        "en": {
+          "text": "The Lord Shri Krishna replied: The Supreme Spirit is the Highest Imperishable Self, and Its Nature is spiritual consciousness. The worlds have been created and are supported by an emanation from the Spirit which is called the Law.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.4",
+      "chapter": 8,
+      "verse": 4,
+      "speaker": "krishna",
+      "sanskrit": "अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम् |\nअधियज्ञोऽहमेवात्र देहे देहभृतां वर ||८-४||",
+      "transliteration": "adhibhūtaṃ kṣaro bhāvaḥ puruṣaścādhidaivatam |\nadhiyajño'hamevātra dehe dehabhṛtāṃ vara ||8-4||",
+      "translations": {
+        "en": {
+          "text": "Matter consists of the forms that perish; Divinity is the Supreme Self; and He who inspires the spirit of sacrifice in man, O noblest of thy race, is I Myself, Who now stand in human form before thee.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.5",
+      "chapter": 8,
+      "verse": 5,
+      "speaker": "krishna",
+      "sanskrit": "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् |\nयः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ||८-५||",
+      "transliteration": "antakāle ca māmeva smaranmuktvā kalevaram |\nyaḥ prayāti sa madbhāvaṃ yāti nāstyatra saṃśayaḥ ||8-5||",
+      "translations": {
+        "en": {
+          "text": "Whosoever at the time of death thinks only of Me, and thinking thus leaves the body and goes forth, assuredly he will know Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.6",
+      "chapter": 8,
+      "verse": 6,
+      "speaker": "krishna",
+      "sanskrit": "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् |\nतं तमेवैति कौन्तेय सदा तद्भावभावितः ||८-६||",
+      "transliteration": "yaṃ yaṃ vāpi smaranbhāvaṃ tyajatyante kalevaram |\ntaṃ tamevaiti kaunteya sadā tadbhāvabhāvitaḥ ||8-6||",
+      "translations": {
+        "en": {
+          "text": "On whatever sphere of being the mind of a man may be intent at the time of death, thither he will go.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.7",
+      "chapter": 8,
+      "verse": 7,
+      "speaker": "krishna",
+      "sanskrit": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च |\nमय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयः (orसंशयम्) ||८-७||",
+      "transliteration": "tasmātsarveṣu kāleṣu māmanusmara yudhya ca |\nmayyarpitamanobuddhirmāmevaiṣyasyasaṃśayaḥ (orsaṃśayam) ||8-7||",
+      "translations": {
+        "en": {
+          "text": "Therefore meditate always on Me, and fight; if thy mind and thy reason be fixed on Me, to Me shalt thou surely come.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.8",
+      "chapter": 8,
+      "verse": 8,
+      "speaker": "krishna",
+      "sanskrit": "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना |\nपरमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ||८-८||",
+      "transliteration": "abhyāsayogayuktena cetasā nānyagāminā |\nparamaṃ puruṣaṃ divyaṃ yāti pārthānucintayan ||8-8||",
+      "translations": {
+        "en": {
+          "text": "He whose mind does not wander, and who is engaged in constant meditation, attains the Supreme Spirit.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.9",
+      "chapter": 8,
+      "verse": 9,
+      "speaker": "krishna",
+      "sanskrit": "कविं पुराणमनुशासितार-\nमणोरणीयंसमनुस्मरेद्यः |\nसर्वस्य धातारमचिन्त्यरूप-\nमादित्यवर्णं तमसः परस्तात् ||८-९||",
+      "transliteration": "kaviṃ purāṇamanuśāsitāra-\nmaṇoraṇīyaṃsamanusmaredyaḥ |\nsarvasya dhātāramacintyarūpa-\nmādityavarṇaṃ tamasaḥ parastāt ||8-9||",
+      "translations": {
+        "en": {
+          "text": "Whoso meditates on the Omniscient, the Ancient, more minute than the atom, yet the Ruler and Upholder of all, Unimaginable, Brilliant like the Sun, Beyond the reach of darkness;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.10",
+      "chapter": 8,
+      "verse": 10,
+      "speaker": "krishna",
+      "sanskrit": "प्रयाणकाले मनसाऽचलेन\nभक्त्या युक्तो योगबलेन चैव |\nभ्रुवोर्मध्ये प्राणमावेश्य सम्यक्\nस तं परं पुरुषमुपैति दिव्यम् ||८-१०||",
+      "transliteration": "prayāṇakāle manasā'calena\nbhaktyā yukto yogabalena caiva |\nbhruvormadhye prāṇamāveśya samyak\nsa taṃ paraṃ puruṣamupaiti divyam ||8-10||",
+      "translations": {
+        "en": {
+          "text": "He who leaves the body with mind unmoved and filled with devotion, by the power of his meditation gathering between his eyebrows his whole vital energy, attains the Supreme.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.11",
+      "chapter": 8,
+      "verse": 11,
+      "speaker": "krishna",
+      "sanskrit": "यदक्षरं वेदविदो वदन्ति\nविशन्ति यद्यतयो वीतरागाः |\nयदिच्छन्तो ब्रह्मचर्यं चरन्ति\nतत्ते पदं संग्रहेण प्रवक्ष्ये ||८-११||",
+      "transliteration": "yadakṣaraṃ vedavido vadanti\nviśanti yadyatayo vītarāgāḥ |\nyadicchanto brahmacaryaṃ caranti\ntatte padaṃ saṃgraheṇa pravakṣye ||8-11||",
+      "translations": {
+        "en": {
+          "text": "Now I will speak briefly of the imperishable goal, proclaimed by those versed in the scriptures, which the mystic attains when free from passion, and for which he is content to undergo the vow of continence.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.12",
+      "chapter": 8,
+      "verse": 12,
+      "speaker": "krishna",
+      "sanskrit": "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च |\nमूध्न्यार्धायात्मनः प्राणमास्थितो योगधारणाम् ||८-१२||",
+      "transliteration": "sarvadvārāṇi saṃyamya mano hṛdi nirudhya ca |\nmūdhnyārdhāyātmanaḥ prāṇamāsthito yogadhāraṇām ||8-12||",
+      "translations": {
+        "en": {
+          "text": "Closing the gates of the body, drawing the forces of his mind into the heart and by the power of meditation concentrating his vital energy in the brain;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.13",
+      "chapter": 8,
+      "verse": 13,
+      "speaker": "krishna",
+      "sanskrit": "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् |\nयः प्रयाति त्यजन्देहं स याति परमां गतिम् ||८-१३||",
+      "transliteration": "omityekākṣaraṃ brahma vyāharanmāmanusmaran |\nyaḥ prayāti tyajandehaṃ sa yāti paramāṃ gatim ||8-13||",
+      "translations": {
+        "en": {
+          "text": "Repeating Om, the Symbol of Eternity, holding Me always in remembrance, he who thus leaves his body and goes forth reaches the Spirit Supreme.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.14",
+      "chapter": 8,
+      "verse": 14,
+      "speaker": "krishna",
+      "sanskrit": "अनन्यचेताः सततं यो मां स्मरति नित्यशः |\nतस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ||८-१४||",
+      "transliteration": "ananyacetāḥ satataṃ yo māṃ smarati nityaśaḥ |\ntasyāhaṃ sulabhaḥ pārtha nityayuktasya yoginaḥ ||8-14||",
+      "translations": {
+        "en": {
+          "text": "To him who thinks constantly of Me, and of nothing else, to such an ever-faithful devotee, O Arjuna, am I ever accessible.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.15",
+      "chapter": 8,
+      "verse": 15,
+      "speaker": "krishna",
+      "sanskrit": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् |\nनाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ||८-१५||",
+      "transliteration": "māmupetya punarjanma duḥkhālayamaśāśvatam |\nnāpnuvanti mahātmānaḥ saṃsiddhiṃ paramāṃ gatāḥ ||8-15||",
+      "translations": {
+        "en": {
+          "text": "Coming thus unto Me, these great souls go no more to the misery and death of earthly life, for they have gained perfection.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.16",
+      "chapter": 8,
+      "verse": 16,
+      "speaker": "krishna",
+      "sanskrit": "आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन |\nमामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ||८-१६||",
+      "transliteration": "ābrahmabhuvanāllokāḥ punarāvartino'rjuna |\nmāmupetya tu kaunteya punarjanma na vidyate ||8-16||",
+      "translations": {
+        "en": {
+          "text": "The worlds, with the whole realm of creation, come and go; but, O Arjuna, whoso comes to Me, for him there is nor rebirth.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.17",
+      "chapter": 8,
+      "verse": 17,
+      "speaker": "krishna",
+      "sanskrit": "सहस्रयुगपर्यन्तमहर्यद् ब्रह्मणो विदुः |\nरात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ||८-१७||",
+      "transliteration": "sahasrayugaparyantamaharyad brahmaṇo viduḥ |\nrātriṃ yugasahasrāntāṃ te'horātravido janāḥ ||8-17||",
+      "translations": {
+        "en": {
+          "text": "Those who understand the cosmic day and cosmic night know that one day of creation is a thousand cycles, and that the night is of equal length.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.18",
+      "chapter": 8,
+      "verse": 18,
+      "speaker": "krishna",
+      "sanskrit": "अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे |\nरात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके ||८-१८||",
+      "transliteration": "avyaktād vyaktayaḥ sarvāḥ prabhavantyaharāgame |\nrātryāgame pralīyante tatraivāvyaktasaṃjñake ||8-18||",
+      "translations": {
+        "en": {
+          "text": "At the dawning of that day all objects in manifestation stream forth from the Unmanifest, and when evening falls they are dissolved into It again.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.19",
+      "chapter": 8,
+      "verse": 19,
+      "speaker": "krishna",
+      "sanskrit": "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते |\nरात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे ||८-१९||",
+      "transliteration": "bhūtagrāmaḥ sa evāyaṃ bhūtvā bhūtvā pralīyate |\nrātryāgame'vaśaḥ pārtha prabhavatyaharāgame ||8-19||",
+      "translations": {
+        "en": {
+          "text": "The same multitude of beings, which have lived on earth so often, all are dissolved as the night of the universe approaches, to issue forth anew when morning breaks. Thus is it ordained.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.20",
+      "chapter": 8,
+      "verse": 20,
+      "speaker": "krishna",
+      "sanskrit": "परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः |\nयः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ||८-२०||",
+      "transliteration": "parastasmāttu bhāvo'nyo'vyakto'vyaktātsanātanaḥ |\nyaḥ sa sarveṣu bhūteṣu naśyatsu na vinaśyati ||8-20||",
+      "translations": {
+        "en": {
+          "text": "In truth, therefore, there is the Eternal Unmanifest, which is beyond and above the Unmanifest Spirit of Creation, which is never destroyed when all these being perish.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.21",
+      "chapter": 8,
+      "verse": 21,
+      "speaker": "krishna",
+      "sanskrit": "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् |\nयं प्राप्य न निवर्तन्ते तद्धाम परमं मम ||८-२१||",
+      "transliteration": "avyakto'kṣara ityuktastamāhuḥ paramāṃ gatim |\nyaṃ prāpya na nivartante taddhāma paramaṃ mama ||8-21||",
+      "translations": {
+        "en": {
+          "text": "The wise say that the Unmanifest and Indestructible is the highest goal of all; when once That is reached, there is no return. That is My Blessed Home.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.22",
+      "chapter": 8,
+      "verse": 22,
+      "speaker": "krishna",
+      "sanskrit": "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया |\nयस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम् ||८-२२||",
+      "transliteration": "puruṣaḥ sa paraḥ pārtha bhaktyā labhyastvananyayā |\nyasyāntaḥsthāni bhūtāni yena sarvamidaṃ tatam ||8-22||",
+      "translations": {
+        "en": {
+          "text": "O Arjuna! That Highest God, in Whom all beings abide, and Who pervades the entire universe, is reached only by wholehearted devotion. [The following material (between the asterisks) is an example of what may be a \"doctored' inclusion. It does not jibe with the rest of the material because it is not presented as metaphor and clearly implies that worldly phenomena are spiritually determining. Maybe it was added by an individual or individuals who were less cognizant than the originating author. Or maybe was 'craftily' inserted to function as a sort of litmus test - those who get\"taken in' by it may be recognized as not having \"spiritual discernment'.]",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.23",
+      "chapter": 8,
+      "verse": 23,
+      "speaker": "krishna",
+      "sanskrit": "यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः |\nप्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ||८-२३||",
+      "transliteration": "yatra kāle tvanāvṛttimāvṛttiṃ caiva yoginaḥ |\nprayātā yānti taṃ kālaṃ vakṣyāmi bharatarṣabha ||8-23||",
+      "translations": {
+        "en": {
+          "text": "*Now I will tell thee, O Arjuna, of the times at which, if the mystics go forth, they do not return, and at which they go forth only to return.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.24",
+      "chapter": 8,
+      "verse": 24,
+      "speaker": "krishna",
+      "sanskrit": "अग्निर्जोतिरहः शुक्लः षण्मासा उत्तरायणम् |\nतत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ||८-२४||",
+      "transliteration": "agnirjotirahaḥ śuklaḥ ṣaṇmāsā uttarāyaṇam |\ntatra prayātā gacchanti brahma brahmavido janāḥ ||8-24||",
+      "translations": {
+        "en": {
+          "text": "If knowing the Supreme Spirit the sage goes forth with fire and light, in the daytime, in the fortnight of the waxing moon and in the six months before the Northern summer solstice, he will attain the Supreme.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.25",
+      "chapter": 8,
+      "verse": 25,
+      "speaker": "krishna",
+      "sanskrit": "धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम् |\nतत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ||८-२५||",
+      "transliteration": "dhūmo rātristathā kṛṣṇaḥ ṣaṇmāsā dakṣiṇāyanam |\ntatra cāndramasaṃ jyotiryogī prāpya nivartate ||8-25||",
+      "translations": {
+        "en": {
+          "text": "But if he departs in gloom, at night, during the fortnight of the waning moon and in the six months before the Southern solstice, then he reaches but lunar light and he will be born again.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.26",
+      "chapter": 8,
+      "verse": 26,
+      "speaker": "krishna",
+      "sanskrit": "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते |\nएकया यात्यनावृत्तिमन्ययावर्तते पुनः ||८-२६||",
+      "transliteration": "śuklakṛṣṇe gatī hyete jagataḥ śāśvate mate |\nekayā yātyanāvṛttimanyayāvartate punaḥ ||8-26||",
+      "translations": {
+        "en": {
+          "text": "These bright and dark paths out of the world have always existed. Whoso takes the former, returns not; he who chooses the latter, returns.*",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.27",
+      "chapter": 8,
+      "verse": 27,
+      "speaker": "krishna",
+      "sanskrit": "नैते सृती पार्थ जानन्योगी मुह्यति कश्चन |\nतस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन ||८-२७||",
+      "transliteration": "naite sṛtī pārtha jānanyogī muhyati kaścana |\ntasmātsarveṣu kāleṣu yogayukto bhavārjuna ||8-27||",
+      "translations": {
+        "en": {
+          "text": "O Arjuna! The saint knowing these paths is not confused. Therefore meditate perpetually.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "8.28",
+      "chapter": 8,
+      "verse": 28,
+      "speaker": "krishna",
+      "sanskrit": "वेदेषु यज्ञेषु तपःसु चैव\nदानेषु यत्पुण्यफलं प्रदिष्टम् |\nअत्येति तत्सर्वमिदं विदित्वा\nयोगी परं स्थानमुपैति चाद्यम् ||८-२८||",
+      "transliteration": "vedeṣu yajñeṣu tapaḥsu caiva\ndāneṣu yatpuṇyaphalaṃ pradiṣṭam |\natyeti tatsarvamidaṃ viditvā\nyogī paraṃ sthānamupaiti cādyam ||8-28||",
+      "translations": {
+        "en": {
+          "text": "The sage who knows this passes beyond all merit that comes from the study of the scriptures, from sacrifice, from austerities and charity, and reaches the Supreme Primeval Abode.\"",
+          "sourceId": "purohit"
+        }
+      }
+    }
+  ]
+}

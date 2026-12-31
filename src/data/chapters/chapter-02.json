@@ -1,0 +1,1023 @@
+{
+  "id": 2,
+  "slug": "sankhya-yoga",
+  "title": {
+    "sa": "सांख्ययोग",
+    "iast": "Sāṅkhya Yoga",
+    "en": "The Yoga of Knowledge"
+  },
+  "summary": {
+    "en": "Arjuna sits down in the chariot and admits he does not know what is right. Krishna's reply is the foundation of the whole Gita: the Self is not destroyed, the body is not the whole truth, and one can act wholeheartedly without clinging to results. Here we meet some of the Gita's most beloved verses on equanimity, desire, anger, steadiness of mind, and the stillness of one who has found peace within."
+  },
+  "verseCount": 72,
+  "verses": [
+    {
+      "id": "2.1",
+      "chapter": 2,
+      "verse": 1,
+      "speaker": "sanjaya",
+      "sanskrit": "सञ्जय उवाच |\nतं तथा कृपयाविष्टमश्रुपूर्णाकुलेक्षणम् |\nविषीदन्तमिदं वाक्यमुवाच मधुसूदनः ||२-१||",
+      "transliteration": "sañjaya uvāca |\ntaṃ tathā kṛpayāviṣṭamaśrupūrṇākulekṣaṇam |\nviṣīdantamidaṃ vākyamuvāca madhusūdanaḥ ||2-1||",
+      "translations": {
+        "en": {
+          "text": "Sanjaya then told how the Lord Shri Krishna, seeing Arjuna overwhelmed with compassion, his eyes dimmed with flowing tears and full of despondency, consoled him:",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "chapter": 2,
+      "verse": 2,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nकुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् |\nअनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन ||२-२||",
+      "transliteration": "śrībhagavānuvāca |\nkutastvā kaśmalamidaṃ viṣame samupasthitam |\nanāryajuṣṭamasvargyamakīrtikaramarjuna ||2-2||",
+      "translations": {
+        "en": {
+          "text": "\"The Lord said: My beloved friend! Why yield, just on the eve of battle, to this weakness which does no credit to those who call themselves Aryans, and only brings them infamy and bars against them the gates of heaven?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "chapter": 2,
+      "verse": 3,
+      "speaker": "krishna",
+      "sanskrit": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते |\nक्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ||२-३||",
+      "transliteration": "klaibyaṃ mā sma gamaḥ pārtha naitattvayyupapadyate |\nkṣudraṃ hṛdayadaurbalyaṃ tyaktvottiṣṭha parantapa ||2-3||",
+      "translations": {
+        "en": {
+          "text": "O Arjuna! Why give way to unmanliness? O thou who art the terror of thine enemies! Shake off such shameful effeminacy, make ready to act!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.4",
+      "chapter": 2,
+      "verse": 4,
+      "speaker": "arjuna",
+      "sanskrit": "अर्जुन उवाच |\nकथं भीष्ममहं सङ्ख्ये द्रोणं च मधुसूदन |\nइषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन ||२-४||",
+      "transliteration": "arjuna uvāca |\nkathaṃ bhīṣmamahaṃ saṅkhye droṇaṃ ca madhusūdana |\niṣubhiḥ pratiyotsyāmi pūjārhāvarisūdana ||2-4||",
+      "translations": {
+        "en": {
+          "text": "Arjuna argued: My Lord! How can I, when the battle rages, send an arrow through Bheeshma and Drona, who should receive my reverence?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.5",
+      "chapter": 2,
+      "verse": 5,
+      "speaker": "arjuna",
+      "sanskrit": "गुरूनहत्वा हि महानुभावान्\nश्रेयो भोक्तुं भैक्ष्यमपीह लोके |\nहत्वार्थकामांस्तु गुरूनिहैव\nभुञ्जीय भोगान् रुधिरप्रदिग्धान् ||२-५||",
+      "transliteration": "gurūnahatvā hi mahānubhāvān\nśreyo bhoktuṃ bhaikṣyamapīha loke |\nhatvārthakāmāṃstu gurūnihaiva\nbhuñjīya bhogān rudhirapradigdhān ||2-5||",
+      "translations": {
+        "en": {
+          "text": "Rather would I content myself with a beggar's crust that kill these teachers of mine, these precious noble souls! To slay these masters who are my benefactors would be to stain the sweetness of life's pleasures with their blood.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.6",
+      "chapter": 2,
+      "verse": 6,
+      "speaker": "arjuna",
+      "sanskrit": "न चैतद्विद्मः कतरन्नो गरीयो\nयद्वा जयेम यदि वा नो जयेयुः |\nयानेव हत्वा न जिजीविषामस्-\nतेऽवस्थिताः प्रमुखे धार्तराष्ट्राः ||२-६||",
+      "transliteration": "na caitadvidmaḥ kataranno garīyo\nyadvā jayema yadi vā no jayeyuḥ |\nyāneva hatvā na jijīviṣāmas-\nte'vasthitāḥ pramukhe dhārtarāṣṭrāḥ ||2-6||",
+      "translations": {
+        "en": {
+          "text": "Nor can I say whether it were better that they conquer me or for me to conquer them, since would no longer care to live if I killed these sons of Dhritarashtra, now preparing for fight.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.7",
+      "chapter": 2,
+      "verse": 7,
+      "speaker": "arjuna",
+      "sanskrit": "कार्पण्यदोषोपहतस्वभावः\nपृच्छामि त्वां धर्मसम्मूढचेताः |\nयच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे\nशिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम् ||२-७||",
+      "transliteration": "kārpaṇyadoṣopahatasvabhāvaḥ\npṛcchāmi tvāṃ dharmasammūḍhacetāḥ |\nyacchreyaḥ syānniścitaṃ brūhi tanme\nśiṣyaste'haṃ śādhi māṃ tvāṃ prapannam ||2-7||",
+      "translations": {
+        "en": {
+          "text": "My heart is oppressed with pity; and my mind confused as to what my duty is. Therefore, my Lord, tell me what is best for my spiritual welfare, for I am Thy disciple. Please direct me, I pray.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.8",
+      "chapter": 2,
+      "verse": 8,
+      "speaker": "arjuna",
+      "sanskrit": "न हि प्रपश्यामि ममापनुद्याद्\nयच्छोकमुच्छोषणमिन्द्रियाणाम् |\nअवाप्य भूमावसपत्नमृद्धं\nराज्यं सुराणामपि चाधिपत्यम् ||२-८||",
+      "transliteration": "na hi prapaśyāmi mamāpanudyād\nyacchokamucchoṣaṇamindriyāṇām |\navāpya bhūmāvasapatnamṛddhaṃ\nrājyaṃ surāṇāmapi cādhipatyam ||2-8||",
+      "translations": {
+        "en": {
+          "text": "For should I attain the monarchy of the visible world, or over the invisible world, it would not drive away the anguish which is now paralysing my senses.\"",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.9",
+      "chapter": 2,
+      "verse": 9,
+      "speaker": "sanjaya",
+      "sanskrit": "सञ्जय उवाच |\nएवमुक्त्वा हृषीकेशं गुडाकेशः परन्तप |\nन योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह ||२-९||",
+      "transliteration": "sañjaya uvāca |\nevamuktvā hṛṣīkeśaṃ guḍākeśaḥ parantapa |\nna yotsya iti govindamuktvā tūṣṇīṃ babhūva ha ||2-9||",
+      "translations": {
+        "en": {
+          "text": "Sanjaya continued: \"Arjuna, the conqueror of all enemies, then told the Lord of All-Hearts that he would no fight, and became silent, O King!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.10",
+      "chapter": 2,
+      "verse": 10,
+      "speaker": "sanjaya",
+      "sanskrit": "तमुवाच हृषीकेशः प्रहसन्निव भारत |\nसेनयोरुभयोर्मध्ये विषीदन्तमिदं वचः ||२-१०||",
+      "transliteration": "tamuvāca hṛṣīkeśaḥ prahasanniva bhārata |\nsenayorubhayormadhye viṣīdantamidaṃ vacaḥ ||2-10||",
+      "translations": {
+        "en": {
+          "text": "Thereupon the Lord, with a gracious smile, addressed him who was so much depressed in the midst of the two armies.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.11",
+      "chapter": 2,
+      "verse": 11,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nअशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे |\nगतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ||२-११||",
+      "transliteration": "śrībhagavānuvāca |\naśocyānanvaśocastvaṃ prajñāvādāṃśca bhāṣase |\ngatāsūnagatāsūṃśca nānuśocanti paṇḍitāḥ ||2-11||",
+      "translations": {
+        "en": {
+          "text": "Lord Shri Krishna said: Why grieve for those for whom no grief is due, and yet profess wisdom? The wise grieve neither for the dead nor the living.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.12",
+      "chapter": 2,
+      "verse": 12,
+      "speaker": "krishna",
+      "sanskrit": "न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः |\nन चैव न भविष्यामः सर्वे वयमतः परम् ||२-१२||",
+      "transliteration": "na tvevāhaṃ jātu nāsaṃ na tvaṃ neme janādhipāḥ |\nna caiva na bhaviṣyāmaḥ sarve vayamataḥ param ||2-12||",
+      "translations": {
+        "en": {
+          "text": "There was never a time when I was not, nor thou, nor these princes were not; there will never be a time when we shall cease to be.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.13",
+      "chapter": 2,
+      "verse": 13,
+      "speaker": "krishna",
+      "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा |\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ||२-१३||",
+      "transliteration": "dehino'sminyathā dehe kaumāraṃ yauvanaṃ jarā |\ntathā dehāntaraprāptirdhīrastatra na muhyati ||2-13||",
+      "translations": {
+        "en": {
+          "text": "As the soul experiences in this body infancy, youth and old age, so finally it passes into another. The wise have no delusion about this.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.14",
+      "chapter": 2,
+      "verse": 14,
+      "speaker": "krishna",
+      "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः |\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ||२-१४||",
+      "transliteration": "mātrāsparśāstu kaunteya śītoṣṇasukhaduḥkhadāḥ |\nāgamāpāyino'nityāstāṃstitikṣasva bhārata ||2-14||",
+      "translations": {
+        "en": {
+          "text": "Those external relations which bring cold and heat, pain and happiness, they come and go; they are not permanent. Endure them bravely, O Prince!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.15",
+      "chapter": 2,
+      "verse": 15,
+      "speaker": "krishna",
+      "sanskrit": "यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ |\nसमदुःखसुखं धीरं सोऽमृतत्वाय कल्पते ||२-१५||",
+      "transliteration": "yaṃ hi na vyathayantyete puruṣaṃ puruṣarṣabha |\nsamaduḥkhasukhaṃ dhīraṃ so'mṛtatvāya kalpate ||2-15||",
+      "translations": {
+        "en": {
+          "text": "The hero whose soul is unmoved by circumstance, who accepts pleasure and pain with equanimity, only he is fit for immortality.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.16",
+      "chapter": 2,
+      "verse": 16,
+      "speaker": "krishna",
+      "sanskrit": "नासतो विद्यते भावो नाभावो विद्यते सतः |\nउभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः ||२-१६||",
+      "transliteration": "nāsato vidyate bhāvo nābhāvo vidyate sataḥ |\nubhayorapi dṛṣṭo'ntastvanayostattvadarśibhiḥ ||2-16||",
+      "translations": {
+        "en": {
+          "text": "That which is not, shall never be; that which is, shall never cease to be. To the wise, these truths are self-evident.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.17",
+      "chapter": 2,
+      "verse": 17,
+      "speaker": "krishna",
+      "sanskrit": "अविनाशि तु तद्विद्धि येन सर्वमिदं ततम् |\nविनाशमव्ययस्यास्य न कश्चित्कर्तुमर्हति ||२-१७||",
+      "transliteration": "avināśi tu tadviddhi yena sarvamidaṃ tatam |\nvināśamavyayasyāsya na kaścitkartumarhati ||2-17||",
+      "translations": {
+        "en": {
+          "text": "The Spirit, which pervades all that we see, is imperishable. Nothing can destroy the Spirit.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.18",
+      "chapter": 2,
+      "verse": 18,
+      "speaker": "krishna",
+      "sanskrit": "अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः |\nअनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत ||२-१८||",
+      "transliteration": "antavanta ime dehā nityasyoktāḥ śarīriṇaḥ |\nanāśino'prameyasya tasmādyudhyasva bhārata ||2-18||",
+      "translations": {
+        "en": {
+          "text": "The material bodies which this Eternal, Indestructible, Immeasurable Spirit inhabits are all finite. Therefore fight, O Valiant Man!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.19",
+      "chapter": 2,
+      "verse": 19,
+      "speaker": "krishna",
+      "sanskrit": "य एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम् |\nउभौ तौ न विजानीतो नायं हन्ति न हन्यते ||२-१९||",
+      "transliteration": "ya enaṃ vetti hantāraṃ yaścainaṃ manyate hatam |\nubhau tau na vijānīto nāyaṃ hanti na hanyate ||2-19||",
+      "translations": {
+        "en": {
+          "text": "He who thinks that the Spirit kills, and he who thinks of It as killed, are both ignorant. The Spirit kills not, nor is It killed.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.20",
+      "chapter": 2,
+      "verse": 20,
+      "speaker": "krishna",
+      "sanskrit": "न जायते म्रियते वा कदाचिन्\nनायं भूत्वा भविता वा न भूयः |\nअजो नित्यः शाश्वतोऽयं पुराणो\nन हन्यते हन्यमाने शरीरे ||२-२०||",
+      "transliteration": "na jāyate mriyate vā kadācin\nnāyaṃ bhūtvā bhavitā vā na bhūyaḥ |\najo nityaḥ śāśvato'yaṃ purāṇo\nna hanyate hanyamāne śarīre ||2-20||",
+      "translations": {
+        "en": {
+          "text": "It was not born; It will never die, nor once having been, can It cease to be. Unborn, Eternal, Ever-enduring, yet Most Ancient, the Spirit dies not when the body is dead.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.21",
+      "chapter": 2,
+      "verse": 21,
+      "speaker": "krishna",
+      "sanskrit": "वेदाविनाशिनं नित्यं य एनमजमव्ययम् |\nकथं स पुरुषः पार्थ कं घातयति हन्ति कम् ||२-२१||",
+      "transliteration": "vedāvināśinaṃ nityaṃ ya enamajamavyayam |\nkathaṃ sa puruṣaḥ pārtha kaṃ ghātayati hanti kam ||2-21||",
+      "translations": {
+        "en": {
+          "text": "He who knows the Spirit as Indestructible, Immortal, Unborn, Always-the-Same, how should he kill or cause to be killed?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.22",
+      "chapter": 2,
+      "verse": 22,
+      "speaker": "krishna",
+      "sanskrit": "वासांसि जीर्णानि यथा विहाय\nनवानि गृह्णाति नरोऽपराणि |\nतथा शरीराणि विहाय जीर्णा-\nन्यन्यानि संयाति नवानि देही ||२-२२||",
+      "transliteration": "vāsāṃsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro'parāṇi |\ntathā śarīrāṇi vihāya jīrṇā-\nnyanyāni saṃyāti navāni dehī ||2-22||",
+      "translations": {
+        "en": {
+          "text": "As a man discards his threadbare robes and puts on new, so the Spirit throws off Its worn-out bodies and takes fresh ones.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.23",
+      "chapter": 2,
+      "verse": 23,
+      "speaker": "krishna",
+      "sanskrit": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः |\nन चैनं क्लेदयन्त्यापो न शोषयति मारुतः ||२-२३||",
+      "transliteration": "nainaṃ chindanti śastrāṇi nainaṃ dahati pāvakaḥ |\nna cainaṃ kledayantyāpo na śoṣayati mārutaḥ ||2-23||",
+      "translations": {
+        "en": {
+          "text": "Weapons cleave It not, fire burns It not, water drenches It not, and wind dries It not.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.24",
+      "chapter": 2,
+      "verse": 24,
+      "speaker": "krishna",
+      "sanskrit": "अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य एव च |\nनित्यः सर्वगतः स्थाणुरचलोऽयं सनातनः ||२-२४||",
+      "transliteration": "acchedyo'yamadāhyo'yamakledyo'śoṣya eva ca |\nnityaḥ sarvagataḥ sthāṇuracalo'yaṃ sanātanaḥ ||2-24||",
+      "translations": {
+        "en": {
+          "text": "It is impenetrable; It can be neither drowned nor scorched nor dried. It is Eternal, All-pervading, Unchanging, Immovable and Most Ancient.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.25",
+      "chapter": 2,
+      "verse": 25,
+      "speaker": "krishna",
+      "sanskrit": "अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते |\nतस्मादेवं विदित्वैनं नानुशोचितुमर्हसि ||२-२५||",
+      "transliteration": "avyakto'yamacintyo'yamavikāryo'yamucyate |\ntasmādevaṃ viditvainaṃ nānuśocitumarhasi ||2-25||",
+      "translations": {
+        "en": {
+          "text": "It is named the Unmanifest, the Unthinkable, the immutable. Wherefore, knowing the Spirit as such, thou hast no cause to grieve.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.26",
+      "chapter": 2,
+      "verse": 26,
+      "speaker": "krishna",
+      "sanskrit": "अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम् |\nतथापि त्वं महाबाहो नैवं शोचितुमर्हसि ||२-२६||",
+      "transliteration": "atha cainaṃ nityajātaṃ nityaṃ vā manyase mṛtam |\ntathāpi tvaṃ mahābāho naivaṃ śocitumarhasi ||2-26||",
+      "translations": {
+        "en": {
+          "text": "Even if thou thinkest of It as constantly being born, constantly dying, even then, O Mighty Man, thou still hast no cause to grieve.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.27",
+      "chapter": 2,
+      "verse": 27,
+      "speaker": "krishna",
+      "sanskrit": "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च |\nतस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ||२-२७||",
+      "transliteration": "jātasya hi dhruvo mṛtyurdhruvaṃ janma mṛtasya ca |\ntasmādaparihārye'rthe na tvaṃ śocitumarhasi ||2-27||",
+      "translations": {
+        "en": {
+          "text": "For death is as sure for that which is born, as birth is for that which is dead. Therefore grieve not for what is inevitable.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.28",
+      "chapter": 2,
+      "verse": 28,
+      "speaker": "krishna",
+      "sanskrit": "अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत |\nअव्यक्तनिधनान्येव तत्र का परिदेवना ||२-२८||",
+      "transliteration": "avyaktādīni bhūtāni vyaktamadhyāni bhārata |\navyaktanidhanānyeva tatra kā paridevanā ||2-28||",
+      "translations": {
+        "en": {
+          "text": "The end and the beginning of beings are unknown. We see only the intervening formations. Then what cause is there for grief?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.29",
+      "chapter": 2,
+      "verse": 29,
+      "speaker": "krishna",
+      "sanskrit": "आश्चर्यवत्पश्यति कश्चिदेन-\nमाश्चर्यवद्वदति तथैव चान्यः |\nआश्चर्यवच्चैनमन्यः शृणोति\nश्रुत्वाप्येनं वेद न चैव कश्चित् ||२-२९||",
+      "transliteration": "āścaryavatpaśyati kaścidena-\nmāścaryavadvadati tathaiva cānyaḥ |\nāścaryavaccainamanyaḥ śṛṇoti\nśrutvāpyenaṃ veda na caiva kaścit ||2-29||",
+      "translations": {
+        "en": {
+          "text": "One hears of the Spirit with surprise, another thinks It marvellous, the third listens without comprehending. Thus, though many are told about It, scarcely is there one who knows It.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.30",
+      "chapter": 2,
+      "verse": 30,
+      "speaker": "krishna",
+      "sanskrit": "देही नित्यमवध्योऽयं देहे सर्वस्य भारत |\nतस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि ||२-३०||",
+      "transliteration": "dehī nityamavadhyo'yaṃ dehe sarvasya bhārata |\ntasmātsarvāṇi bhūtāni na tvaṃ śocitumarhasi ||2-30||",
+      "translations": {
+        "en": {
+          "text": "Be not anxious about these armies. The Spirit in man is imperishable.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.31",
+      "chapter": 2,
+      "verse": 31,
+      "speaker": "krishna",
+      "sanskrit": "स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि |\nधर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते ||२-३१||",
+      "transliteration": "svadharmamapi cāvekṣya na vikampitumarhasi |\ndharmyāddhi yuddhācchreyo'nyatkṣatriyasya na vidyate ||2-31||",
+      "translations": {
+        "en": {
+          "text": "Thou must look at thy duty. Nothing can be more welcome to a soldier than a righteous war. Therefore to waver in this resolve is unworthy, O Arjuna!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.32",
+      "chapter": 2,
+      "verse": 32,
+      "speaker": "krishna",
+      "sanskrit": "यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम् |\nसुखिनः क्षत्रियाः पार्थ लभन्ते युद्धमीदृशम् ||२-३२||",
+      "transliteration": "yadṛcchayā copapannaṃ svargadvāramapāvṛtam |\nsukhinaḥ kṣatriyāḥ pārtha labhante yuddhamīdṛśam ||2-32||",
+      "translations": {
+        "en": {
+          "text": "Blessed are the soldiers who find their opportunity. This opportunity has opened for thee the gates of heaven.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.33",
+      "chapter": 2,
+      "verse": 33,
+      "speaker": "krishna",
+      "sanskrit": "अथ चेत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि |\nततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ||२-३३||",
+      "transliteration": "atha cettvamimaṃ dharmyaṃ saṃgrāmaṃ na kariṣyasi |\ntataḥ svadharmaṃ kīrtiṃ ca hitvā pāpamavāpsyasi ||2-33||",
+      "translations": {
+        "en": {
+          "text": "Refuse to fight in this righteous cause, and thou wilt be a traitor, lost to fame, incurring only sin.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.34",
+      "chapter": 2,
+      "verse": 34,
+      "speaker": "krishna",
+      "sanskrit": "अकीर्तिं चापि भूतानि कथयिष्यन्ति तेऽव्ययाम् |\nसम्भावितस्य चाकीर्तिर्मरणादतिरिच्यते ||२-३४||",
+      "transliteration": "akīrtiṃ cāpi bhūtāni kathayiṣyanti te'vyayām |\nsambhāvitasya cākīrtirmaraṇādatiricyate ||2-34||",
+      "translations": {
+        "en": {
+          "text": "Men will talk forever of thy disgrace; and to the noble, dishonour is worse than death.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.35",
+      "chapter": 2,
+      "verse": 35,
+      "speaker": "krishna",
+      "sanskrit": "भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः |\nयेषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम् ||२-३५||",
+      "transliteration": "bhayādraṇāduparataṃ maṃsyante tvāṃ mahārathāḥ |\nyeṣāṃ ca tvaṃ bahumato bhūtvā yāsyasi lāghavam ||2-35||",
+      "translations": {
+        "en": {
+          "text": "Great generals will think that thou hast fled from the battlefield through cowardice; though once honoured thou wilt seem despicable.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.36",
+      "chapter": 2,
+      "verse": 36,
+      "speaker": "krishna",
+      "sanskrit": "अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः |\nनिन्दन्तस्तव सामर्थ्यं ततो दुःखतरं नु किम् ||२-३६||",
+      "transliteration": "avācyavādāṃśca bahūnvadiṣyanti tavāhitāḥ |\nnindantastava sāmarthyaṃ tato duḥkhataraṃ nu kim ||2-36||",
+      "translations": {
+        "en": {
+          "text": "Thine enemies will spread scandal and mock at thy courage. Can anything be more humiliating?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.37",
+      "chapter": 2,
+      "verse": 37,
+      "speaker": "krishna",
+      "sanskrit": "हतो वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम् |\nतस्मादुत्तिष्ठ कौन्तेय युद्धाय कृतनिश्चयः ||२-३७||",
+      "transliteration": "hato vā prāpsyasi svargaṃ jitvā vā bhokṣyase mahīm |\ntasmāduttiṣṭha kaunteya yuddhāya kṛtaniścayaḥ ||2-37||",
+      "translations": {
+        "en": {
+          "text": "If killed, thou shalt attain Heaven; if victorious, enjoy the kingdom of earth. Therefore arise, O Son of Kunti, and fight!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.38",
+      "chapter": 2,
+      "verse": 38,
+      "speaker": "krishna",
+      "sanskrit": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ |\nततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ||२-३८||",
+      "transliteration": "sukhaduḥkhe same kṛtvā lābhālābhau jayājayau |\ntato yuddhāya yujyasva naivaṃ pāpamavāpsyasi ||2-38||",
+      "translations": {
+        "en": {
+          "text": "Look upon pleasure and pain, victory and defeat, with an equal eye. Make ready for the combat, and thou shalt commit no sin.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.39",
+      "chapter": 2,
+      "verse": 39,
+      "speaker": "krishna",
+      "sanskrit": "एषा तेऽभिहिता साङ्ख्ये बुद्धिर्योगे त्विमां शृणु |\nबुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ||२-३९||",
+      "transliteration": "eṣā te'bhihitā sāṅkhye buddhiryoge tvimāṃ śṛṇu |\nbuddhyā yukto yayā pārtha karmabandhaṃ prahāsyasi ||2-39||",
+      "translations": {
+        "en": {
+          "text": "I have told thee the philosophy of Knowledge. Now listen and I will explain the philosophy of Action, by means of which, O Arjuna, thou shalt break through the bondage of all action.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.40",
+      "chapter": 2,
+      "verse": 40,
+      "speaker": "krishna",
+      "sanskrit": "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते |\nस्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ||२-४०||",
+      "transliteration": "nehābhikramanāśo'sti pratyavāyo na vidyate |\nsvalpamapyasya dharmasya trāyate mahato bhayāt ||2-40||",
+      "translations": {
+        "en": {
+          "text": "On this Path, endeavour is never wasted, nor can it ever be repressed. Even a very little of its practice protects one from great danger.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.41",
+      "chapter": 2,
+      "verse": 41,
+      "speaker": "krishna",
+      "sanskrit": "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन |\nबहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ||२-४१||",
+      "transliteration": "vyavasāyātmikā buddhirekeha kurunandana |\nbahuśākhā hyanantāśca buddhayo'vyavasāyinām ||2-41||",
+      "translations": {
+        "en": {
+          "text": "By its means, the straying intellect becomes steadied in the contemplation of one object only; whereas the minds of the irresolute stray into bypaths innumerable.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.42",
+      "chapter": 2,
+      "verse": 42,
+      "speaker": "krishna",
+      "sanskrit": "यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः |\nवेदवादरताः पार्थ नान्यदस्तीति वादिनः ||२-४२||",
+      "transliteration": "yāmimāṃ puṣpitāṃ vācaṃ pravadantyavipaścitaḥ |\nvedavādaratāḥ pārtha nānyadastīti vādinaḥ ||2-42||",
+      "translations": {
+        "en": {
+          "text": "Only the ignorant speak in figurative language. It is they who extol the letter of the scriptures, saying, There is nothing deeper than this.'",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.43",
+      "chapter": 2,
+      "verse": 43,
+      "speaker": "krishna",
+      "sanskrit": "कामात्मानः स्वर्गपरा जन्मकर्मफलप्रदाम् |\nक्रियाविशेषबहुलां भोगैश्वर्यगतिं प्रति ||२-४३||",
+      "transliteration": "kāmātmānaḥ svargaparā janmakarmaphalapradām |\nkriyāviśeṣabahulāṃ bhogaiśvaryagatiṃ prati ||2-43||",
+      "translations": {
+        "en": {
+          "text": "Consulting only their own desires, they construct their own heaven, devising arduous and complex rites to secure their own pleasure and their own power; and the only result is rebirth.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.44",
+      "chapter": 2,
+      "verse": 44,
+      "speaker": "krishna",
+      "sanskrit": "भोगैश्वर्यप्रसक्तानां तयापहृतचेतसाम् |\nव्यवसायात्मिका बुद्धिः समाधौ न विधीयते ||२-४४||",
+      "transliteration": "bhogaiśvaryaprasaktānāṃ tayāpahṛtacetasām |\nvyavasāyātmikā buddhiḥ samādhau na vidhīyate ||2-44||",
+      "translations": {
+        "en": {
+          "text": "While their minds are absorbed with ideas of power and personal enjoyment, they cannot concentrate their discrimination on one point.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.45",
+      "chapter": 2,
+      "verse": 45,
+      "speaker": "krishna",
+      "sanskrit": "त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन |\nनिर्द्वन्द्वो नित्यसत्त्वस्थो निर्योगक्षेम आत्मवान् ||२-४५||",
+      "transliteration": "traiguṇyaviṣayā vedā nistraiguṇyo bhavārjuna |\nnirdvandvo nityasattvastho niryogakṣema ātmavān ||2-45||",
+      "translations": {
+        "en": {
+          "text": "The Vedic Scriptures tell of the three constituents of life - the Qualities. Rise above all of them, O Arjuna, above all the pairs of opposing sensations; be steady in truth, free from worldly anxieties and centered in the Self.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.46",
+      "chapter": 2,
+      "verse": 46,
+      "speaker": "krishna",
+      "sanskrit": "यावानर्थ उदपाने सर्वतः सम्प्लुतोदके |\nतावान्सर्वेषु वेदेषु ब्राह्मणस्य विजानतः ||२-४६||",
+      "transliteration": "yāvānartha udapāne sarvataḥ samplutodake |\ntāvānsarveṣu vedeṣu brāhmaṇasya vijānataḥ ||2-46||",
+      "translations": {
+        "en": {
+          "text": "As a man can drink water from any side of a full tank, so the skilled theologian can wrest from any scripture that which will serve his purpose.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.47",
+      "chapter": 2,
+      "verse": 47,
+      "speaker": "krishna",
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन |\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ||२-४७||",
+      "transliteration": "karmaṇyevādhikāraste mā phaleṣu kadācana |\nmā karmaphalaheturbhūrmā te saṅgo'stvakarmaṇi ||2-47||",
+      "translations": {
+        "en": {
+          "text": "But thou hast only the right to work, but none to the fruit thereof. Let not then the fruit of thy action be thy motive; nor yet be thou enamored of inaction.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.48",
+      "chapter": 2,
+      "verse": 48,
+      "speaker": "krishna",
+      "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय |\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ||२-४८||",
+      "transliteration": "yogasthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya |\nsiddhyasiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate ||2-48||",
+      "translations": {
+        "en": {
+          "text": "Perform all thy actions with mind concentrated on the Divine, renouncing attachment and looking upon success and failure with an equal eye. Spirituality implies equanimity.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.49",
+      "chapter": 2,
+      "verse": 49,
+      "speaker": "krishna",
+      "sanskrit": "दूरेण ह्यवरं कर्म बुद्धियोगाद्धनञ्जय |\nबुद्धौ शरणमन्विच्छ कृपणाः फलहेतवः ||२-४९||",
+      "transliteration": "dūreṇa hyavaraṃ karma buddhiyogāddhanañjaya |\nbuddhau śaraṇamanviccha kṛpaṇāḥ phalahetavaḥ ||2-49||",
+      "translations": {
+        "en": {
+          "text": "Physical action is far inferior to an intellect concentrated on the Divine. Have recourse then to Pure Intelligence. It is only the petty-minded who work for reward.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.50",
+      "chapter": 2,
+      "verse": 50,
+      "speaker": "krishna",
+      "sanskrit": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते |\nतस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ||२-५०||",
+      "transliteration": "buddhiyukto jahātīha ubhe sukṛtaduṣkṛte |\ntasmādyogāya yujyasva yogaḥ karmasu kauśalam ||2-50||",
+      "translations": {
+        "en": {
+          "text": "When a man attains to Pure Reason, he renounces in this world the results of good and evil alike. Cling thou to Right Action. Spirituality is the real art of living.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.51",
+      "chapter": 2,
+      "verse": 51,
+      "speaker": "krishna",
+      "sanskrit": "कर्मजं बुद्धियुक्ता हि फलं त्यक्त्वा मनीषिणः |\nजन्मबन्धविनिर्मुक्ताः पदं गच्छन्त्यनामयम् ||२-५१||",
+      "transliteration": "karmajaṃ buddhiyuktā hi phalaṃ tyaktvā manīṣiṇaḥ |\njanmabandhavinirmuktāḥ padaṃ gacchantyanāmayam ||2-51||",
+      "translations": {
+        "en": {
+          "text": "The sages guided by Pure Intellect renounce the fruit of action; and, freed from the chains of rebirth, they reach the highest bliss.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.52",
+      "chapter": 2,
+      "verse": 52,
+      "speaker": "krishna",
+      "sanskrit": "यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति |\nतदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च ||२-५२||",
+      "transliteration": "yadā te mohakalilaṃ buddhirvyatitariṣyati |\ntadā gantāsi nirvedaṃ śrotavyasya śrutasya ca ||2-52||",
+      "translations": {
+        "en": {
+          "text": "When thy reason has crossed the entanglements of illusion, then shalt thou become indifferent both to the philosophies thou hast heard and to those thou mayest yet hear.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.53",
+      "chapter": 2,
+      "verse": 53,
+      "speaker": "krishna",
+      "sanskrit": "श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्चला |\nसमाधावचला बुद्धिस्तदा योगमवाप्स्यसि ||२-५३||",
+      "transliteration": "śrutivipratipannā te yadā sthāsyati niścalā |\nsamādhāvacalā buddhistadā yogamavāpsyasi ||2-53||",
+      "translations": {
+        "en": {
+          "text": "When the intellect, bewildered by the multiplicity of holy scripts, stands unperturbed in blissful contemplation of the Infinite, then hast thou attained Spirituality.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.54",
+      "chapter": 2,
+      "verse": 54,
+      "speaker": "arjuna",
+      "sanskrit": "अर्जुन उवाच |\nस्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव |\nस्थितधीः किं प्रभाषेत किमासीत व्रजेत किम् ||२-५४||",
+      "transliteration": "arjuna uvāca |\nsthitaprajñasya kā bhāṣā samādhisthasya keśava |\nsthitadhīḥ kiṃ prabhāṣeta kimāsīta vrajeta kim ||2-54||",
+      "translations": {
+        "en": {
+          "text": "Arjuna asked: My Lord! How can we recognise the saint who has attained Pure Intellect, who has reached this state of Bliss, and whose mind is steady? how does he talk, how does he live, and how does he act?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.55",
+      "chapter": 2,
+      "verse": 55,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nप्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् |\nआत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ||२-५५||",
+      "transliteration": "śrībhagavānuvāca |\nprajahāti yadā kāmānsarvānpārtha manogatān |\nātmanyevātmanā tuṣṭaḥ sthitaprajñastadocyate ||2-55||",
+      "translations": {
+        "en": {
+          "text": "Lord Shri Krishna replied: When a man has given up the desires of his heart and is satisfied with the Self alone, be sure that he has reached the highest state.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.56",
+      "chapter": 2,
+      "verse": 56,
+      "speaker": "krishna",
+      "sanskrit": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः |\nवीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ||२-५६||",
+      "transliteration": "duḥkheṣvanudvignamanāḥ sukheṣu vigataspṛhaḥ |\nvītarāgabhayakrodhaḥ sthitadhīrmunirucyate ||2-56||",
+      "translations": {
+        "en": {
+          "text": "The sage, whose mind is unruffled in suffering, whose desire is not roused by enjoyment, who is without attachment, anger or fear - take him to be one who stands at that lofty level.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.57",
+      "chapter": 2,
+      "verse": 57,
+      "speaker": "krishna",
+      "sanskrit": "यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम् |\nनाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता ||२-५७||",
+      "transliteration": "yaḥ sarvatrānabhisnehastattatprāpya śubhāśubham |\nnābhinandati na dveṣṭi tasya prajñā pratiṣṭhitā ||2-57||",
+      "translations": {
+        "en": {
+          "text": "He who wherever he goes is attached to no person and to no place by ties of flesh; who accepts good and evil alike, neither welcoming the one nor shrinking from the other - take him to be one who is merged in the Infinite.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.58",
+      "chapter": 2,
+      "verse": 58,
+      "speaker": "krishna",
+      "sanskrit": "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः |\nइन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ||२-५८||",
+      "transliteration": "yadā saṃharate cāyaṃ kūrmo'ṅgānīva sarvaśaḥ |\nindriyāṇīndriyārthebhyastasya prajñā pratiṣṭhitā ||2-58||",
+      "translations": {
+        "en": {
+          "text": "He who can withdraw his senses from the attraction of their objects, as the tortoise draws his limbs within its shell - take it that such a one has attained Perfection.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.59",
+      "chapter": 2,
+      "verse": 59,
+      "speaker": "krishna",
+      "sanskrit": "विषया विनिवर्तन्ते निराहारस्य देहिनः |\nरसवर्जं रसोऽप्यस्य परं दृष्ट्वा निवर्तते ||२-५९||",
+      "transliteration": "viṣayā vinivartante nirāhārasya dehinaḥ |\nrasavarjaṃ raso'pyasya paraṃ dṛṣṭvā nivartate ||2-59||",
+      "translations": {
+        "en": {
+          "text": "The objects of sense turn from him who is abstemious. Even the relish for them is lost in him who has seen the Truth.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.60",
+      "chapter": 2,
+      "verse": 60,
+      "speaker": "krishna",
+      "sanskrit": "यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः |\nइन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः ||२-६०||",
+      "transliteration": "yatato hyapi kaunteya puruṣasya vipaścitaḥ |\nindriyāṇi pramāthīni haranti prasabhaṃ manaḥ ||2-60||",
+      "translations": {
+        "en": {
+          "text": "O Arjuna! The mind of him, who is trying to conquer it, is forcibly carried away in spite of his efforts, by his tumultuous senses.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.61",
+      "chapter": 2,
+      "verse": 61,
+      "speaker": "krishna",
+      "sanskrit": "तानि सर्वाणि संयम्य युक्त आसीत मत्परः |\nवशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता ||२-६१||",
+      "transliteration": "tāni sarvāṇi saṃyamya yukta āsīta matparaḥ |\nvaśe hi yasyendriyāṇi tasya prajñā pratiṣṭhitā ||2-61||",
+      "translations": {
+        "en": {
+          "text": "Restraining them all, let him meditate steadfastly on Me; for who thus conquers his senses achieves perfection.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.62",
+      "chapter": 2,
+      "verse": 62,
+      "speaker": "krishna",
+      "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते |\nसङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ||२-६२||",
+      "transliteration": "dhyāyato viṣayānpuṃsaḥ saṅgasteṣūpajāyate |\nsaṅgātsañjāyate kāmaḥ kāmātkrodho'bhijāyate ||2-62||",
+      "translations": {
+        "en": {
+          "text": "When a man dwells on the objects of sense, he creates an attraction for them; attraction develops into desire, and desire breeds anger.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.63",
+      "chapter": 2,
+      "verse": 63,
+      "speaker": "krishna",
+      "sanskrit": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः |\nस्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ||२-६३||",
+      "transliteration": "krodhādbhavati sammohaḥ sammohātsmṛtivibhramaḥ |\nsmṛtibhraṃśād buddhināśo buddhināśātpraṇaśyati ||2-63||",
+      "translations": {
+        "en": {
+          "text": "Anger induces delusion; delusion, loss of memory; through loss of memory, reason is shattered; and loss of reason leads to destruction.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.64",
+      "chapter": 2,
+      "verse": 64,
+      "speaker": "krishna",
+      "sanskrit": "रागद्वेषविमुक्तैस्तु विषयानिन्द्रियैश्चरन् | (or वियुक्तैस्तु)\nआत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ||२-६४||",
+      "transliteration": "rāgadveṣavimuktaistu viṣayānindriyaiścaran | (or viyuktaistu)\nātmavaśyairvidheyātmā prasādamadhigacchati ||2-64||",
+      "translations": {
+        "en": {
+          "text": "But the self-controlled soul, who moves amongst sense objects, free from either attachment or repulsion, he wins eternal Peace.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.65",
+      "chapter": 2,
+      "verse": 65,
+      "speaker": "krishna",
+      "sanskrit": "प्रसादे सर्वदुःखानां हानिरस्योपजायते |\nप्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते ||२-६५||",
+      "transliteration": "prasāde sarvaduḥkhānāṃ hānirasyopajāyate |\nprasannacetaso hyāśu buddhiḥ paryavatiṣṭhate ||2-65||",
+      "translations": {
+        "en": {
+          "text": "Having attained Peace, he becomes free from misery; for when the mind gains peace, right discrimination follows.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.66",
+      "chapter": 2,
+      "verse": 66,
+      "speaker": "krishna",
+      "sanskrit": "नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना |\nन चाभावयतः शान्तिरशान्तस्य कुतः सुखम् ||२-६६||",
+      "transliteration": "nāsti buddhirayuktasya na cāyuktasya bhāvanā |\nna cābhāvayataḥ śāntiraśāntasya kutaḥ sukham ||2-66||",
+      "translations": {
+        "en": {
+          "text": "Right discrimination is not for him who cannot concentrate. Without concentration, there cannot be meditation; he who cannot meditate must not expect peace; and without peace, how can anyone expect happiness?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.67",
+      "chapter": 2,
+      "verse": 67,
+      "speaker": "krishna",
+      "sanskrit": "इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते |\nतदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि ||२-६७||",
+      "transliteration": "indriyāṇāṃ hi caratāṃ yanmano'nuvidhīyate |\ntadasya harati prajñāṃ vāyurnāvamivāmbhasi ||2-67||",
+      "translations": {
+        "en": {
+          "text": "As a ship at sea is tossed by the tempest, so the reason is carried away by the mind when preyed upon by straying senses.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.68",
+      "chapter": 2,
+      "verse": 68,
+      "speaker": "krishna",
+      "sanskrit": "तस्माद्यस्य महाबाहो निगृहीतानि सर्वशः |\nइन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ||२-६८||",
+      "transliteration": "tasmādyasya mahābāho nigṛhītāni sarvaśaḥ |\nindriyāṇīndriyārthebhyastasya prajñā pratiṣṭhitā ||2-68||",
+      "translations": {
+        "en": {
+          "text": "Therefore, O Might-in-Arms, he who keeps his senses detached from their objects - take it that his reason is purified.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.69",
+      "chapter": 2,
+      "verse": 69,
+      "speaker": "krishna",
+      "sanskrit": "या निशा सर्वभूतानां तस्यां जागर्ति संयमी |\nयस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः ||२-६९||",
+      "transliteration": "yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī |\nyasyāṃ jāgrati bhūtāni sā niśā paśyato muneḥ ||2-69||",
+      "translations": {
+        "en": {
+          "text": "The saint is awake when the world sleeps, and he ignores that for which the world lives.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.70",
+      "chapter": 2,
+      "verse": 70,
+      "speaker": "krishna",
+      "sanskrit": "आपूर्यमाणमचलप्रतिष्ठं\nसमुद्रमापः प्रविशन्ति यद्वत् |\nतद्वत्कामा यं प्रविशन्ति सर्वे\nस शान्तिमाप्नोति न कामकामी ||२-७०||",
+      "transliteration": "āpūryamāṇamacalapratiṣṭhaṃ\nsamudramāpaḥ praviśanti yadvat |\ntadvatkāmā yaṃ praviśanti sarve\nsa śāntimāpnoti na kāmakāmī ||2-70||",
+      "translations": {
+        "en": {
+          "text": "He attains Peace, into whom desires flow as rivers into the ocean, which though brimming with water remains ever the same; not he whom desire carries away.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.71",
+      "chapter": 2,
+      "verse": 71,
+      "speaker": "krishna",
+      "sanskrit": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः |\nनिर्ममो निरहङ्कारः स शान्तिमधिगच्छति ||२-७१||",
+      "transliteration": "vihāya kāmānyaḥ sarvānpumāṃścarati niḥspṛhaḥ |\nnirmamo nirahaṅkāraḥ sa śāntimadhigacchati ||2-71||",
+      "translations": {
+        "en": {
+          "text": "He attains Peace who, giving up desire, moves through the world without aspiration, possessing nothing which he can call his own, and free from pride.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "2.72",
+      "chapter": 2,
+      "verse": 72,
+      "speaker": "krishna",
+      "sanskrit": "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति |\nस्थित्वास्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति ||२-७२||",
+      "transliteration": "eṣā brāhmī sthitiḥ pārtha naināṃ prāpya vimuhyati |\nsthitvāsyāmantakāle'pi brahmanirvāṇamṛcchati ||2-72||",
+      "translations": {
+        "en": {
+          "text": "O Arjuna! This is the state of the Self, the Supreme Spirit, to which if a man once attain, it shall never be taken from him. Even at the time of leaving the body, he will remain firmly enthroned there, and will become one with the Eternal.\"",
+          "sourceId": "purohit"
+        }
+      }
+    }
+  ]
+}

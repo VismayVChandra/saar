@@ -1,0 +1,673 @@
+{
+  "id": 6,
+  "slug": "dhyana-yoga",
+  "title": {
+    "sa": "ध्यानयोग",
+    "iast": "Dhyāna Yoga",
+    "en": "The Yoga of Meditation"
+  },
+  "summary": {
+    "en": "This chapter is a practical manual for training the mind. Krishna speaks of moderation in food, rest and work, and of the gentle, repeated effort needed to bring a wandering mind home. The mind can be our friend or our enemy; the difference lies in how we train it. And to the seeker who falls short, Krishna offers reassurance: no sincere effort on this path is ever lost."
+  },
+  "verseCount": 47,
+  "verses": [
+    {
+      "id": "6.1",
+      "chapter": 6,
+      "verse": 1,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nअनाश्रितः कर्मफलं कार्यं कर्म करोति यः |\nस संन्यासी च योगी च न निरग्निर्न चाक्रियः ||६-१||",
+      "transliteration": "śrībhagavānuvāca |\nanāśritaḥ karmaphalaṃ kāryaṃ karma karoti yaḥ |\nsa saṃnyāsī ca yogī ca na niragnirna cākriyaḥ ||6-1||",
+      "translations": {
+        "en": {
+          "text": "\"Lord Shri Krishna said: He who acts because it is his duty, not thinking of the consequences, is really spiritual and a true ascetic; and not he who merely observes rituals or who shuns all action.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.2",
+      "chapter": 6,
+      "verse": 2,
+      "speaker": "krishna",
+      "sanskrit": "यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव |\nन ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन ||६-२||",
+      "transliteration": "yaṃ saṃnyāsamiti prāhuryogaṃ taṃ viddhi pāṇḍava |\nna hyasaṃnyastasaṅkalpo yogī bhavati kaścana ||6-2||",
+      "translations": {
+        "en": {
+          "text": "O Arjuna! Renunciation is in fact what is called Right Action. No one can become spiritual who has not renounced all desire.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.3",
+      "chapter": 6,
+      "verse": 3,
+      "speaker": "krishna",
+      "sanskrit": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते |\nयोगारूढस्य तस्यैव शमः कारणमुच्यते ||६-३||",
+      "transliteration": "ārurukṣormuneryogaṃ karma kāraṇamucyate |\nyogārūḍhasya tasyaiva śamaḥ kāraṇamucyate ||6-3||",
+      "translations": {
+        "en": {
+          "text": "For the sage who seeks the heights of spiritual meditation, practice is the only method, and when he has attained them, he must maintain himself there by continual self-control.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.4",
+      "chapter": 6,
+      "verse": 4,
+      "speaker": "krishna",
+      "sanskrit": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते |\nसर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते ||६-४||",
+      "transliteration": "yadā hi nendriyārtheṣu na karmasvanuṣajjate |\nsarvasaṅkalpasaṃnyāsī yogārūḍhastadocyate ||6-4||",
+      "translations": {
+        "en": {
+          "text": "When a man renounces even the thought of initiating action, when he is not interested in sense objects or any results which may flow from his acts, then in truth he understands spirituality.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.5",
+      "chapter": 6,
+      "verse": 5,
+      "speaker": "krishna",
+      "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् |\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ||६-५||",
+      "transliteration": "uddharedātmanātmānaṃ nātmānamavasādayet |\nātmaiva hyātmano bandhurātmaiva ripurātmanaḥ ||6-5||",
+      "translations": {
+        "en": {
+          "text": "Let him seek liberation by the help of his Highest Self, and let him never disgrace his own Self. For that Self is his only friend; yet it may also be his enemy.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.6",
+      "chapter": 6,
+      "verse": 6,
+      "speaker": "krishna",
+      "sanskrit": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः |\nअनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ||६-६||",
+      "transliteration": "bandhurātmātmanastasya yenātmaivātmanā jitaḥ |\nanātmanastu śatrutve vartetātmaiva śatruvat ||6-6||",
+      "translations": {
+        "en": {
+          "text": "To him who has conquered his lower nature by Its help, the Self is a friend, but to him who has not done so, It is an enemy.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.7",
+      "chapter": 6,
+      "verse": 7,
+      "speaker": "krishna",
+      "sanskrit": "जितात्मनः प्रशान्तस्य परमात्मा समाहितः |\nशीतोष्णसुखदुःखेषु तथा मानापमानयोः ||६-७||",
+      "transliteration": "jitātmanaḥ praśāntasya paramātmā samāhitaḥ |\nśītoṣṇasukhaduḥkheṣu tathā mānāpamānayoḥ ||6-7||",
+      "translations": {
+        "en": {
+          "text": "The Self of him who is self-controlled, and has attained peace is equally unmoved by heat or cold, pleasure or pain, honour or dishonour.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.8",
+      "chapter": 6,
+      "verse": 8,
+      "speaker": "krishna",
+      "sanskrit": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः |\nयुक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः ||६-८||",
+      "transliteration": "jñānavijñānatṛptātmā kūṭastho vijitendriyaḥ |\nyukta ityucyate yogī samaloṣṭāśmakāñcanaḥ ||6-8||",
+      "translations": {
+        "en": {
+          "text": "He who desires nothing but wisdom and spiritual insight, who has conquered his senses and who looks with the same eye upon a lump of earth, a stone or fine gold, is a real saint.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.9",
+      "chapter": 6,
+      "verse": 9,
+      "speaker": "krishna",
+      "sanskrit": "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु |\nसाधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ||६-९||",
+      "transliteration": "suhṛnmitrāryudāsīnamadhyasthadveṣyabandhuṣu |\nsādhuṣvapi ca pāpeṣu samabuddhirviśiṣyate ||6-9||",
+      "translations": {
+        "en": {
+          "text": "He looks impartially on all - lover, friend or foe; indifferent or hostile; alien or relative; virtuous or sinful.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.10",
+      "chapter": 6,
+      "verse": 10,
+      "speaker": "krishna",
+      "sanskrit": "योगी युञ्जीत सततमात्मानं रहसि स्थितः |\nएकाकी यतचित्तात्मा निराशीरपरिग्रहः ||६-१०||",
+      "transliteration": "yogī yuñjīta satatamātmānaṃ rahasi sthitaḥ |\nekākī yatacittātmā nirāśīraparigrahaḥ ||6-10||",
+      "translations": {
+        "en": {
+          "text": "Let the student of spirituality try unceasingly to concentrate his mind; Let him live in seclusion, absolutely alone, with mind and personality controlled, free from desire and without possessions.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.11",
+      "chapter": 6,
+      "verse": 11,
+      "speaker": "krishna",
+      "sanskrit": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः |\nनात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ||६-११||",
+      "transliteration": "śucau deśe pratiṣṭhāpya sthiramāsanamātmanaḥ |\nnātyucchritaṃ nātinīcaṃ cailājinakuśottaram ||6-11||",
+      "translations": {
+        "en": {
+          "text": "Having chosen a holy place, let him sit in a firm posture on a seat, neither too high nor too low, and covered with a grass mat, a deer skin and a cloth.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.12",
+      "chapter": 6,
+      "verse": 12,
+      "speaker": "krishna",
+      "sanskrit": "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः |\nउपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ||६-१२||",
+      "transliteration": "tatraikāgraṃ manaḥ kṛtvā yatacittendriyakriyaḥ |\nupaviśyāsane yuñjyādyogamātmaviśuddhaye ||6-12||",
+      "translations": {
+        "en": {
+          "text": "Seated thus, his mind concentrated, its functions controlled and his senses governed, let him practise meditation for the purification of his lower nature.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.13",
+      "chapter": 6,
+      "verse": 13,
+      "speaker": "krishna",
+      "sanskrit": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः |\nसम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ||६-१३||",
+      "transliteration": "samaṃ kāyaśirogrīvaṃ dhārayannacalaṃ sthiraḥ |\nsamprekṣya nāsikāgraṃ svaṃ diśaścānavalokayan ||6-13||",
+      "translations": {
+        "en": {
+          "text": "Let him hold body, head and neck erect, motionless and steady; let him look fixedly at the tip of his nose, turning neither to the right nor to the left.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.14",
+      "chapter": 6,
+      "verse": 14,
+      "speaker": "krishna",
+      "sanskrit": "प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः |\nमनः संयम्य मच्चित्तो युक्त आसीत मत्परः ||६-१४||",
+      "transliteration": "praśāntātmā vigatabhīrbrahmacārivrate sthitaḥ |\nmanaḥ saṃyamya maccitto yukta āsīta matparaḥ ||6-14||",
+      "translations": {
+        "en": {
+          "text": "With peace in his heart and nor fear, observing the vow of celibacy, with mind controlled and fixed on Me, let the student lose himself in contemplation of Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.15",
+      "chapter": 6,
+      "verse": 15,
+      "speaker": "krishna",
+      "sanskrit": "युञ्जन्नेवं सदात्मानं योगी नियतमानसः |\nशान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ||६-१५||",
+      "transliteration": "yuñjannevaṃ sadātmānaṃ yogī niyatamānasaḥ |\nśāntiṃ nirvāṇaparamāṃ matsaṃsthāmadhigacchati ||6-15||",
+      "translations": {
+        "en": {
+          "text": "Thus keeping his mind always in communion with Me, and with his thoughts subdued, he shall attain that Peace which is mine and which will lead him to liberation at last.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.16",
+      "chapter": 6,
+      "verse": 16,
+      "speaker": "krishna",
+      "sanskrit": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः |\nन चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ||६-१६||",
+      "transliteration": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ |\nna cātisvapnaśīlasya jāgrato naiva cārjuna ||6-16||",
+      "translations": {
+        "en": {
+          "text": "Meditation is not for him who eats too much, not for him who eats not at all; not for him who is overmuch addicted to sleep, not for him who is always awake.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.17",
+      "chapter": 6,
+      "verse": 17,
+      "speaker": "krishna",
+      "sanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु |\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा ||६-१७||",
+      "transliteration": "yuktāhāravihārasya yuktaceṣṭasya karmasu |\nyuktasvapnāvabodhasya yogo bhavati duḥkhahā ||6-17||",
+      "translations": {
+        "en": {
+          "text": "But for him who regulates his food and recreation, who is balanced in action, in sleep and in waking, it shall dispel all unhappiness.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.18",
+      "chapter": 6,
+      "verse": 18,
+      "speaker": "krishna",
+      "sanskrit": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते |\nनिःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ||६-१८||",
+      "transliteration": "yadā viniyataṃ cittamātmanyevāvatiṣṭhate |\nniḥspṛhaḥ sarvakāmebhyo yukta ityucyate tadā ||6-18||",
+      "translations": {
+        "en": {
+          "text": "When the mind, completely controlled, is centered in the Self, and free from all earthly desires, then is the man truly spiritual.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.19",
+      "chapter": 6,
+      "verse": 19,
+      "speaker": "krishna",
+      "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता |\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः ||६-१९||",
+      "transliteration": "yathā dīpo nivātastho neṅgate sopamā smṛtā |\nyogino yatacittasya yuñjato yogamātmanaḥ ||6-19||",
+      "translations": {
+        "en": {
+          "text": "The wise man who has conquered his mind and is absorbed in the Self is as a lamp which does not flicker, since it stands sheltered from every wind.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.20",
+      "chapter": 6,
+      "verse": 20,
+      "speaker": "krishna",
+      "sanskrit": "यत्रोपरमते चित्तं निरुद्धं योगसेवया |\nयत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ||६-२०||",
+      "transliteration": "yatroparamate cittaṃ niruddhaṃ yogasevayā |\nyatra caivātmanātmānaṃ paśyannātmani tuṣyati ||6-20||",
+      "translations": {
+        "en": {
+          "text": "There, where the whole nature is seen in the light of the Self, where the man abides within his Self and is satisfied there, its functions restrained by its union with the Divine, the mind finds rest.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.21",
+      "chapter": 6,
+      "verse": 21,
+      "speaker": "krishna",
+      "sanskrit": "सुखमात्यन्तिकं यत्तद् बुद्धिग्राह्यमतीन्द्रियम् |\nवेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः ||६-२१||",
+      "transliteration": "sukhamātyantikaṃ yattad buddhigrāhyamatīndriyam |\nvetti yatra na caivāyaṃ sthitaścalati tattvataḥ ||6-21||",
+      "translations": {
+        "en": {
+          "text": "When he enjoys the Bliss which passes sense, and which only the Pure Intellect can grasp, when he comes to rest within his own highest Self, never again will he stray from reality.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.22",
+      "chapter": 6,
+      "verse": 22,
+      "speaker": "krishna",
+      "sanskrit": "यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः |\nयस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते ||६-२२||",
+      "transliteration": "yaṃ labdhvā cāparaṃ lābhaṃ manyate nādhikaṃ tataḥ |\nyasminsthito na duḥkhena guruṇāpi vicālyate ||6-22||",
+      "translations": {
+        "en": {
+          "text": "Finding That, he will realise that there is no possession so precious. And when once established here, no calamity can disturb him.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.23",
+      "chapter": 6,
+      "verse": 23,
+      "speaker": "krishna",
+      "sanskrit": "तं विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम् |\nस निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ||६-२३||",
+      "transliteration": "taṃ vidyād duḥkhasaṃyogaviyogaṃ yogasaṃjñitam |\nsa niścayena yoktavyo yogo'nirviṇṇacetasā ||6-23||",
+      "translations": {
+        "en": {
+          "text": "This inner severance from the affliction of misery is spirituality. It should be practised with determination and with a heart which refuses to be depressed.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.24",
+      "chapter": 6,
+      "verse": 24,
+      "speaker": "krishna",
+      "sanskrit": "सङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः |\nमनसैवेन्द्रियग्रामं विनियम्य समन्ततः ||६-२४||",
+      "transliteration": "saṅkalpaprabhavānkāmāṃstyaktvā sarvānaśeṣataḥ |\nmanasaivendriyagrāmaṃ viniyamya samantataḥ ||6-24||",
+      "translations": {
+        "en": {
+          "text": "Renouncing every desire which imagination can conceive, controlling the senses at every point by the power of mind;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.25",
+      "chapter": 6,
+      "verse": 25,
+      "speaker": "krishna",
+      "sanskrit": "शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया |\nआत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ||६-२५||",
+      "transliteration": "śanaiḥ śanairuparamed buddhyā dhṛtigṛhītayā |\nātmasaṃsthaṃ manaḥ kṛtvā na kiñcidapi cintayet ||6-25||",
+      "translations": {
+        "en": {
+          "text": "Little by little, by the help of his reason controlled by fortitude, let him attain peace; and, fixing his mind on the Self, let him not think of any other thing.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.26",
+      "chapter": 6,
+      "verse": 26,
+      "speaker": "krishna",
+      "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् |\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ||६-२६||",
+      "transliteration": "yato yato niścarati manaścañcalamasthiram |\ntatastato niyamyaitadātmanyeva vaśaṃ nayet ||6-26||",
+      "translations": {
+        "en": {
+          "text": "When the volatile and wavering mind would wander, let him restrain it and bring it again to its allegiance to the Self.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.27",
+      "chapter": 6,
+      "verse": 27,
+      "speaker": "krishna",
+      "sanskrit": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् |\nउपैति शान्तरजसं ब्रह्मभूतमकल्मषम् ||६-२७||",
+      "transliteration": "praśāntamanasaṃ hyenaṃ yoginaṃ sukhamuttamam |\nupaiti śāntarajasaṃ brahmabhūtamakalmaṣam ||6-27||",
+      "translations": {
+        "en": {
+          "text": "Supreme Bliss is the lot of the sage, whose mind attains Peace, whose passions subside, who is without sin, and who becomes one with the Absolute.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.28",
+      "chapter": 6,
+      "verse": 28,
+      "speaker": "krishna",
+      "sanskrit": "युञ्जन्नेवं सदात्मानं योगी विगतकल्मषः |\nसुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते ||६-२८||",
+      "transliteration": "yuñjannevaṃ sadātmānaṃ yogī vigatakalmaṣaḥ |\nsukhena brahmasaṃsparśamatyantaṃ sukhamaśnute ||6-28||",
+      "translations": {
+        "en": {
+          "text": "Thus, free from sin, abiding always in the Eternal, the saint enjoys without effort the Bliss which flows from realisation of the Infinite.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.29",
+      "chapter": 6,
+      "verse": 29,
+      "speaker": "krishna",
+      "sanskrit": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि |\nईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ||६-२९||",
+      "transliteration": "sarvabhūtasthamātmānaṃ sarvabhūtāni cātmani |\nīkṣate yogayuktātmā sarvatra samadarśanaḥ ||6-29||",
+      "translations": {
+        "en": {
+          "text": "He who experiences the unity of life sees his own Self in all beings, and all beings in his own Self, and looks on everything with an impartial eye;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.30",
+      "chapter": 6,
+      "verse": 30,
+      "speaker": "krishna",
+      "sanskrit": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति |\nतस्याहं न प्रणश्यामि स च मे न प्रणश्यति ||६-३०||",
+      "transliteration": "yo māṃ paśyati sarvatra sarvaṃ ca mayi paśyati |\ntasyāhaṃ na praṇaśyāmi sa ca me na praṇaśyati ||6-30||",
+      "translations": {
+        "en": {
+          "text": "He who sees Me in everything and everything in Me, him shall I never forsake, nor shall he lose Me.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.31",
+      "chapter": 6,
+      "verse": 31,
+      "speaker": "krishna",
+      "sanskrit": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः |\nसर्वथा वर्तमानोऽपि स योगी मयि वर्तते ||६-३१||",
+      "transliteration": "sarvabhūtasthitaṃ yo māṃ bhajatyekatvamāsthitaḥ |\nsarvathā vartamāno'pi sa yogī mayi vartate ||6-31||",
+      "translations": {
+        "en": {
+          "text": "The sage who realises the unity of life and who worships Me in all beings, lives in Me, whatever may be his lot.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.32",
+      "chapter": 6,
+      "verse": 32,
+      "speaker": "krishna",
+      "sanskrit": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन |\nसुखं वा यदि वा दुःखं स योगी परमो मतः ||६-३२||",
+      "transliteration": "ātmaupamyena sarvatra samaṃ paśyati yo'rjuna |\nsukhaṃ vā yadi vā duḥkhaṃ sa yogī paramo mataḥ ||6-32||",
+      "translations": {
+        "en": {
+          "text": "O Arjuna! He is the perfect saint who, taught by the likeness within himself, sees the same Self everywhere, whether the outer form be pleasurable or painful.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.33",
+      "chapter": 6,
+      "verse": 33,
+      "speaker": "arjuna",
+      "sanskrit": "अर्जुन उवाच |\nयोऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन |\nएतस्याहं न पश्यामि चञ्चलत्वात्स्थितिं स्थिराम् ||६-३३||",
+      "transliteration": "arjuna uvāca |\nyo'yaṃ yogastvayā proktaḥ sāmyena madhusūdana |\netasyāhaṃ na paśyāmi cañcalatvātsthitiṃ sthirām ||6-33||",
+      "translations": {
+        "en": {
+          "text": "Arjuna said: I do not see how I can attain this state of equanimity which Thou has revealed, owing to the restlessness of my mind.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.34",
+      "chapter": 6,
+      "verse": 34,
+      "speaker": "arjuna",
+      "sanskrit": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद् दृढम् |\nतस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ||६-३४||",
+      "transliteration": "cañcalaṃ hi manaḥ kṛṣṇa pramāthi balavad dṛḍham |\ntasyāhaṃ nigrahaṃ manye vāyoriva suduṣkaram ||6-34||",
+      "translations": {
+        "en": {
+          "text": "My Lord! Verily, the mind is fickle and turbulent, obstinate and strong, yea extremely difficult as the wind to control.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.35",
+      "chapter": 6,
+      "verse": 35,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nअसंशयं महाबाहो मनो दुर्निग्रहं चलम् |\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ||६-३५||",
+      "transliteration": "śrībhagavānuvāca |\nasaṃśayaṃ mahābāho mano durnigrahaṃ calam |\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate ||6-35||",
+      "translations": {
+        "en": {
+          "text": "Lord Shri Krishna replied: Doubtless, O Mighty One, the mind is fickle and exceedingly difficult to restrain, but, O Son of Kunti, with practice and renunciation it can be done.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.36",
+      "chapter": 6,
+      "verse": 36,
+      "speaker": "krishna",
+      "sanskrit": "असंयतात्मना योगो दुष्प्राप इति मे मतिः |\nवश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः ||६-३६||",
+      "transliteration": "asaṃyatātmanā yogo duṣprāpa iti me matiḥ |\nvaśyātmanā tu yatatā śakyo'vāptumupāyataḥ ||6-36||",
+      "translations": {
+        "en": {
+          "text": "It is not possible to attain Self-Realisation if a man does not know how to control himself; but for him who, striving by proper means, learns such control, it is possible.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.37",
+      "chapter": 6,
+      "verse": 37,
+      "speaker": "arjuna",
+      "sanskrit": "अर्जुन उवाच |\nअयतिः श्रद्धयोपेतो योगाच्चलितमानसः |\nअप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति ||६-३७||",
+      "transliteration": "arjuna uvāca |\nayatiḥ śraddhayopeto yogāccalitamānasaḥ |\naprāpya yogasaṃsiddhiṃ kāṃ gatiṃ kṛṣṇa gacchati ||6-37||",
+      "translations": {
+        "en": {
+          "text": "Arjuna asked: He who fails to control himself, whose mind falls from spiritual contemplation, who attains not perfection but retains his faith, what of him, my Lord?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.38",
+      "chapter": 6,
+      "verse": 38,
+      "speaker": "arjuna",
+      "sanskrit": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव नश्यति |\nअप्रतिष्ठो महाबाहो विमूढो ब्रह्मणः पथि ||६-३८||",
+      "transliteration": "kaccinnobhayavibhraṣṭaśchinnābhramiva naśyati |\napratiṣṭho mahābāho vimūḍho brahmaṇaḥ pathi ||6-38||",
+      "translations": {
+        "en": {
+          "text": "Does he, fallen from both paths, go to ruin like a broken cloud, being, O you of mighty arms! without support, and deluded on the path leading to the Brahman?",
+          "sourceId": "telang"
+        }
+      }
+    },
+    {
+      "id": "6.39",
+      "chapter": 6,
+      "verse": 39,
+      "speaker": "arjuna",
+      "sanskrit": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः |\nत्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते ||६-३९||",
+      "transliteration": "etanme saṃśayaṃ kṛṣṇa chettumarhasyaśeṣataḥ |\ntvadanyaḥ saṃśayasyāsya chettā na hyupapadyate ||6-39||",
+      "translations": {
+        "en": {
+          "text": "My Lord! Thou art worthy to solve this doubt once and for all; save Thyself there is no one competent to do so.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.40",
+      "chapter": 6,
+      "verse": 40,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nपार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते |\nन हि कल्याणकृत्कश्चिद् दुर्गतिं तात गच्छति ||६-४०||",
+      "transliteration": "śrībhagavānuvāca |\npārtha naiveha nāmutra vināśastasya vidyate |\nna hi kalyāṇakṛtkaścid durgatiṃ tāta gacchati ||6-40||",
+      "translations": {
+        "en": {
+          "text": "Lord Shri Krishna replied: My beloved child! There is no destruction for him, either in this world or in the next. No evil fate awaits him who treads the path of righteousness.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.41",
+      "chapter": 6,
+      "verse": 41,
+      "speaker": "krishna",
+      "sanskrit": "प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः |\nशुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते ||६-४१||",
+      "transliteration": "prāpya puṇyakṛtāṃ lokānuṣitvā śāśvatīḥ samāḥ |\nśucīnāṃ śrīmatāṃ gehe yogabhraṣṭo'bhijāyate ||6-41||",
+      "translations": {
+        "en": {
+          "text": "Having reached the worlds where the righteous dwell, and having remained there for many years, he who has slipped from the path of spirituality will be born again in the family of the pure, benevolent and prosperous.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.42",
+      "chapter": 6,
+      "verse": 42,
+      "speaker": "krishna",
+      "sanskrit": "अथवा योगिनामेव कुले भवति धीमताम् |\nएतद्धि दुर्लभतरं लोके जन्म यदीदृशम् ||६-४२||",
+      "transliteration": "athavā yogināmeva kule bhavati dhīmatām |\netaddhi durlabhataraṃ loke janma yadīdṛśam ||6-42||",
+      "translations": {
+        "en": {
+          "text": "Or, he may be born in the family of the wise sages, though a birth like this is, indeed, very difficult to obtain.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.43",
+      "chapter": 6,
+      "verse": 43,
+      "speaker": "krishna",
+      "sanskrit": "तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम् |\nयतते च ततो भूयः संसिद्धौ कुरुनन्दन ||६-४३||",
+      "transliteration": "tatra taṃ buddhisaṃyogaṃ labhate paurvadehikam |\nyatate ca tato bhūyaḥ saṃsiddhau kurunandana ||6-43||",
+      "translations": {
+        "en": {
+          "text": "Then the experience acquired in his former life will revive, and with its help he will strive for perfection more eagerly than before.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.44",
+      "chapter": 6,
+      "verse": 44,
+      "speaker": "krishna",
+      "sanskrit": "पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सः |\nजिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते ||६-४४||",
+      "transliteration": "pūrvābhyāsena tenaiva hriyate hyavaśo'pi saḥ |\njijñāsurapi yogasya śabdabrahmātivartate ||6-44||",
+      "translations": {
+        "en": {
+          "text": "Unconsciously he will return to the practices of his old life; so that he who tries to realise spiritual consciousness is certainly superior to one who only talks of it.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.45",
+      "chapter": 6,
+      "verse": 45,
+      "speaker": "krishna",
+      "sanskrit": "प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः |\nअनेकजन्मसंसिद्धस्ततो याति परां गतिम् ||६-४५||",
+      "transliteration": "prayatnādyatamānastu yogī saṃśuddhakilbiṣaḥ |\nanekajanmasaṃsiddhastato yāti parāṃ gatim ||6-45||",
+      "translations": {
+        "en": {
+          "text": "Then after many lives, the student of spirituality, who earnestly strives, and whose sins are absolved, attains perfection and reaches the Supreme.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.46",
+      "chapter": 6,
+      "verse": 46,
+      "speaker": "krishna",
+      "sanskrit": "तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः |\nकर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ||६-४६||",
+      "transliteration": "tapasvibhyo'dhiko yogī jñānibhyo'pi mato'dhikaḥ |\nkarmibhyaścādhiko yogī tasmādyogī bhavārjuna ||6-46||",
+      "translations": {
+        "en": {
+          "text": "The wise man is superior to the ascetic and to the scholar and to the man of action; therefore be thou a wise man, O Arjuna!",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "6.47",
+      "chapter": 6,
+      "verse": 47,
+      "speaker": "krishna",
+      "sanskrit": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना |\nश्रद्धावान्भजते यो मां स मे युक्ततमो मतः ||६-४७||",
+      "transliteration": "yogināmapi sarveṣāṃ madgatenāntarātmanā |\nśraddhāvānbhajate yo māṃ sa me yuktatamo mataḥ ||6-47||",
+      "translations": {
+        "en": {
+          "text": "I look upon him as the best of mystics who, full of faith, worshippeth Me and abideth in Me.\"",
+          "sourceId": "purohit"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": 5,
+  "slug": "karma-sannyasa-yoga",
+  "title": {
+    "sa": "कर्मसंन्यासयोग",
+    "iast": "Karma Sannyāsa Yoga",
+    "en": "The Yoga of Renunciation of Action"
+  },
+  "summary": {
+    "en": "Is renunciation better than action? Krishna gently dissolves the either-or. True renunciation is not leaving life behind but letting go of possessiveness while continuing to act. The one who has truly let go moves through the world like a lotus leaf in water, untouched by what clings to others. The chapter closes with a portrait of inner peace that neither pleasure nor pain can disturb."
+  },
+  "verseCount": 29,
+  "verses": [
+    {
+      "id": "5.1",
+      "chapter": 5,
+      "verse": 1,
+      "speaker": "arjuna",
+      "sanskrit": "अर्जुन उवाच |\nसंन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि |\nयच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् ||५-१||",
+      "transliteration": "arjuna uvāca |\nsaṃnyāsaṃ karmaṇāṃ kṛṣṇa punaryogaṃ ca śaṃsasi |\nyacchreya etayorekaṃ tanme brūhi suniścitam ||5-1||",
+      "translations": {
+        "en": {
+          "text": "\"Arjuna said: My Lord! At one moment Thou praisest renunciation of action; at another, right action. Tell me truly, I pray, which of these is the more conducive to my highest welfare?",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.2",
+      "chapter": 5,
+      "verse": 2,
+      "speaker": "krishna",
+      "sanskrit": "श्रीभगवानुवाच |\nसंन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ |\nतयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ||५-२||",
+      "transliteration": "śrībhagavānuvāca |\nsaṃnyāsaḥ karmayogaśca niḥśreyasakarāvubhau |\ntayostu karmasaṃnyāsātkarmayogo viśiṣyate ||5-2||",
+      "translations": {
+        "en": {
+          "text": "Lord Shri Krishna replied: Renunciation of action and the path of right action both lead to the highest; of the two, right action is the better.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.3",
+      "chapter": 5,
+      "verse": 3,
+      "speaker": "krishna",
+      "sanskrit": "ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति |\nनिर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते ||५-३||",
+      "transliteration": "jñeyaḥ sa nityasaṃnyāsī yo na dveṣṭi na kāṅkṣati |\nnirdvandvo hi mahābāho sukhaṃ bandhātpramucyate ||5-3||",
+      "translations": {
+        "en": {
+          "text": "He is a true ascetic who never desires or dislikes, who is uninfluenced by the opposites and is easily freed from bondage.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.4",
+      "chapter": 5,
+      "verse": 4,
+      "speaker": "krishna",
+      "sanskrit": "साङ्ख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः |\nएकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ||५-४||",
+      "transliteration": "sāṅkhyayogau pṛthagbālāḥ pravadanti na paṇḍitāḥ |\nekamapyāsthitaḥ samyagubhayorvindate phalam ||5-4||",
+      "translations": {
+        "en": {
+          "text": "Only the unenlightened speak of wisdom and right action as separate, not the wise. If any man knows one, he enjoys the fruit of both.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.5",
+      "chapter": 5,
+      "verse": 5,
+      "speaker": "krishna",
+      "sanskrit": "यत्साङ्ख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते |\nएकं साङ्ख्यं च योगं च यः पश्यति स पश्यति ||५-५||",
+      "transliteration": "yatsāṅkhyaiḥ prāpyate sthānaṃ tadyogairapi gamyate |\nekaṃ sāṅkhyaṃ ca yogaṃ ca yaḥ paśyati sa paśyati ||5-5||",
+      "translations": {
+        "en": {
+          "text": "The level which is reached by wisdom is attained through right action as well. He who perceives that the two are one, knows the truth.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.6",
+      "chapter": 5,
+      "verse": 6,
+      "speaker": "krishna",
+      "sanskrit": "संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः |\nयोगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति ||५-६||",
+      "transliteration": "saṃnyāsastu mahābāho duḥkhamāptumayogataḥ |\nyogayukto munirbrahma nacireṇādhigacchati ||5-6||",
+      "translations": {
+        "en": {
+          "text": "Without concentration, O Mighty Man, renunciation is difficult. But the sage who is always meditating on the Divine, before long shall attain the Absolute.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.7",
+      "chapter": 5,
+      "verse": 7,
+      "speaker": "krishna",
+      "sanskrit": "योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः |\nसर्वभूतात्मभूतात्मा कुर्वन्नपि न लिप्यते ||५-७||",
+      "transliteration": "yogayukto viśuddhātmā vijitātmā jitendriyaḥ |\nsarvabhūtātmabhūtātmā kurvannapi na lipyate ||5-7||",
+      "translations": {
+        "en": {
+          "text": "He who is spiritual, who is pure, who has overcome his senses and his personal self, who has realised his highest Self as the Self of all, such a one, even though he acts, is not bound by his acts.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.8",
+      "chapter": 5,
+      "verse": 8,
+      "speaker": "krishna",
+      "sanskrit": "नैव किञ्चित्करोमीति युक्तो मन्येत तत्त्ववित् |\nपश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपञ्श्वसन् ||५-८||",
+      "transliteration": "naiva kiñcitkaromīti yukto manyeta tattvavit |\npaśyañśṛṇvanspṛśañjighrannaśnangacchansvapañśvasan ||5-8||",
+      "translations": {
+        "en": {
+          "text": "Though the saint sees, hears, touches, smells, eats, moves, sleeps and breathes, yet he knows the Truth, and he knows that it is not he who acts.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.9",
+      "chapter": 5,
+      "verse": 9,
+      "speaker": "krishna",
+      "sanskrit": "प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि |\nइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन् ||५-९||",
+      "transliteration": "pralapanvisṛjangṛhṇannunmiṣannimiṣannapi |\nindriyāṇīndriyārtheṣu vartanta iti dhārayan ||5-9||",
+      "translations": {
+        "en": {
+          "text": "Though he talks, though he gives and receives, though he opens his eyes and shuts them, he still knows that his senses are merely disporting themselves among the objects of perception.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.10",
+      "chapter": 5,
+      "verse": 10,
+      "speaker": "krishna",
+      "sanskrit": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः |\nलिप्यते न स पापेन पद्मपत्रमिवाम्भसा ||५-१०||",
+      "transliteration": "brahmaṇyādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ |\nlipyate na sa pāpena padmapatramivāmbhasā ||5-10||",
+      "translations": {
+        "en": {
+          "text": "He who dedicates his actions to the Spirit, without any personal attachment to them, he is no more tainted by sin than the water lily is wetted by water.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.11",
+      "chapter": 5,
+      "verse": 11,
+      "speaker": "krishna",
+      "sanskrit": "कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि |\nयोगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मशुद्धये ||५-११||",
+      "transliteration": "kāyena manasā buddhyā kevalairindriyairapi |\nyoginaḥ karma kurvanti saṅgaṃ tyaktvātmaśuddhaye ||5-11||",
+      "translations": {
+        "en": {
+          "text": "The sage performs his action dispassionately, using his body, mind and intellect, and even his senses, always as a means of purification.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.12",
+      "chapter": 5,
+      "verse": 12,
+      "speaker": "krishna",
+      "sanskrit": "युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् |\nअयुक्तः कामकारेण फले सक्तो निबध्यते ||५-१२||",
+      "transliteration": "yuktaḥ karmaphalaṃ tyaktvā śāntimāpnoti naiṣṭhikīm |\nayuktaḥ kāmakāreṇa phale sakto nibadhyate ||5-12||",
+      "translations": {
+        "en": {
+          "text": "Having abandoned the fruit of action, he wins eternal peace. Others unacquainted with spirituality, led by desire and clinging to the benefit which they think will follow their actions, become entangled in them.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.13",
+      "chapter": 5,
+      "verse": 13,
+      "speaker": "krishna",
+      "sanskrit": "सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी |\nनवद्वारे पुरे देही नैव कुर्वन्न कारयन् ||५-१३||",
+      "transliteration": "sarvakarmāṇi manasā saṃnyasyāste sukhaṃ vaśī |\nnavadvāre pure dehī naiva kurvanna kārayan ||5-13||",
+      "translations": {
+        "en": {
+          "text": "Mentally renouncing all actions, the self-controlled soul enjoys bliss in this body, the city of the nine gates, neither doing anything himself nor causing anything to be done.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.14",
+      "chapter": 5,
+      "verse": 14,
+      "speaker": "krishna",
+      "sanskrit": "न कर्तृत्वं न कर्माणि लोकस्य सृजति प्रभुः |\nन कर्मफलसंयोगं स्वभावस्तु प्रवर्तते ||५-१४||",
+      "transliteration": "na kartṛtvaṃ na karmāṇi lokasya sṛjati prabhuḥ |\nna karmaphalasaṃyogaṃ svabhāvastu pravartate ||5-14||",
+      "translations": {
+        "en": {
+          "text": "The Lord of this universe has not ordained activity, or any incentive thereto, or any relation between an act and its consequences. All this is the work of Nature.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.15",
+      "chapter": 5,
+      "verse": 15,
+      "speaker": "krishna",
+      "sanskrit": "नादत्ते कस्यचित्पापं न चैव सुकृतं विभुः |\nअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः ||५-१५||",
+      "transliteration": "nādatte kasyacitpāpaṃ na caiva sukṛtaṃ vibhuḥ |\najñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ ||5-15||",
+      "translations": {
+        "en": {
+          "text": "The Lord does not accept responsibility for any man's sin or merit. Men are deluded because in them wisdom is submerged in ignorance.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.16",
+      "chapter": 5,
+      "verse": 16,
+      "speaker": "krishna",
+      "sanskrit": "ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः |\nतेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम् ||५-१६||",
+      "transliteration": "jñānena tu tadajñānaṃ yeṣāṃ nāśitamātmanaḥ |\nteṣāmādityavajjñānaṃ prakāśayati tatparam ||5-16||",
+      "translations": {
+        "en": {
+          "text": "Surely wisdom is like the sun, revealing the supreme truth to those whose ignorance is dispelled by the wisdom of the Self.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.17",
+      "chapter": 5,
+      "verse": 17,
+      "speaker": "krishna",
+      "sanskrit": "तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः |\nगच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः ||५-१७||",
+      "transliteration": "tadbuddhayastadātmānastanniṣṭhāstatparāyaṇāḥ |\ngacchantyapunarāvṛttiṃ jñānanirdhūtakalmaṣāḥ ||5-17||",
+      "translations": {
+        "en": {
+          "text": "Meditating on the Divine, having faith in the Divine, concentrating on the Divine and losing themselves in the Divine, their sins dissolved in wisdom, they go whence there is no return.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.18",
+      "chapter": 5,
+      "verse": 18,
+      "speaker": "krishna",
+      "sanskrit": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि |\nशुनि चैव श्वपाके च पण्डिताः समदर्शिनः ||५-१८||",
+      "transliteration": "vidyāvinayasampanne brāhmaṇe gavi hastini |\nśuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ ||5-18||",
+      "translations": {
+        "en": {
+          "text": "Sages look equally upon all, whether he be a minister of learning and humility, or an infidel, or whether it be a cow, an elephant or a dog.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.19",
+      "chapter": 5,
+      "verse": 19,
+      "speaker": "krishna",
+      "sanskrit": "इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः |\nनिर्दोषं हि समं ब्रह्म तस्माद् ब्रह्मणि ते स्थिताः ||५-१९||",
+      "transliteration": "ihaiva tairjitaḥ sargo yeṣāṃ sāmye sthitaṃ manaḥ |\nnirdoṣaṃ hi samaṃ brahma tasmād brahmaṇi te sthitāḥ ||5-19||",
+      "translations": {
+        "en": {
+          "text": "Even in this world they conquer their earth-life whose minds, fixed on the Supreme, remain always balanced; for the Supreme has neither blemish nor bias.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.20",
+      "chapter": 5,
+      "verse": 20,
+      "speaker": "krishna",
+      "sanskrit": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् |\nस्थिरबुद्धिरसम्मूढो ब्रह्मविद् ब्रह्मणि स्थितः ||५-२०||",
+      "transliteration": "na prahṛṣyetpriyaṃ prāpya nodvijetprāpya cāpriyam |\nsthirabuddhirasammūḍho brahmavid brahmaṇi sthitaḥ ||5-20||",
+      "translations": {
+        "en": {
+          "text": "He who knows and lives in the Absolute remains unmoved and unperturbed; he is not elated by pleasure or depressed by pain.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.21",
+      "chapter": 5,
+      "verse": 21,
+      "speaker": "krishna",
+      "sanskrit": "बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत्सुखम् |\nस ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते ||५-२१||",
+      "transliteration": "bāhyasparśeṣvasaktātmā vindatyātmani yatsukham |\nsa brahmayogayuktātmā sukhamakṣayamaśnute ||5-21||",
+      "translations": {
+        "en": {
+          "text": "He finds happiness in his own Self, and enjoys eternal bliss, whose heart does not yearn for the contacts of earth and whose Self is one with the Everlasting.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.22",
+      "chapter": 5,
+      "verse": 22,
+      "speaker": "krishna",
+      "sanskrit": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते |\nआद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ||५-२२||",
+      "transliteration": "ye hi saṃsparśajā bhogā duḥkhayonaya eva te |\nādyantavantaḥ kaunteya na teṣu ramate budhaḥ ||5-22||",
+      "translations": {
+        "en": {
+          "text": "The joys that spring from external associations bring pain; they have their beginning and their endings. The wise man does not rejoice in them.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.23",
+      "chapter": 5,
+      "verse": 23,
+      "speaker": "krishna",
+      "sanskrit": "शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात् |\nकामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः ||५-२३||",
+      "transliteration": "śaknotīhaiva yaḥ soḍhuṃ prākśarīravimokṣaṇāt |\nkāmakrodhodbhavaṃ vegaṃ sa yuktaḥ sa sukhī naraḥ ||5-23||",
+      "translations": {
+        "en": {
+          "text": "He who, before he leaves his body, learns to surmount the promptings of desire and anger is a saint and is happy.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.24",
+      "chapter": 5,
+      "verse": 24,
+      "speaker": "krishna",
+      "sanskrit": "योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः |\nस योगी ब्रह्मनिर्वाणं ब्रह्मभूतोऽधिगच्छति ||५-२४||",
+      "transliteration": "yo'ntaḥsukho'ntarārāmastathāntarjyotireva yaḥ |\nsa yogī brahmanirvāṇaṃ brahmabhūto'dhigacchati ||5-24||",
+      "translations": {
+        "en": {
+          "text": "He who is happy within his Self and has found Its peace, and in whom the inner light shines, that sage attains Eternal Bliss and becomes the Spirit Itself.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.25",
+      "chapter": 5,
+      "verse": 25,
+      "speaker": "krishna",
+      "sanskrit": "लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः |\nछिन्नद्वैधा यतात्मानः सर्वभूतहिते रताः ||५-२५||",
+      "transliteration": "labhante brahmanirvāṇamṛṣayaḥ kṣīṇakalmaṣāḥ |\nchinnadvaidhā yatātmānaḥ sarvabhūtahite ratāḥ ||5-25||",
+      "translations": {
+        "en": {
+          "text": "Sages whose sins have been washed away, whose sense of separateness has vanished, who have subdued themselves, and seek only the welfare of all, come to the Eternal Spirit.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.26",
+      "chapter": 5,
+      "verse": 26,
+      "speaker": "krishna",
+      "sanskrit": "कामक्रोधवियुक्तानां यतीनां यतचेतसाम् |\nअभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम् ||५-२६||",
+      "transliteration": "kāmakrodhaviyuktānāṃ yatīnāṃ yatacetasām |\nabhito brahmanirvāṇaṃ vartate viditātmanām ||5-26||",
+      "translations": {
+        "en": {
+          "text": "Saints who know their Selves, who control their minds, and feel neither desire nor anger, find Eternal Bliss everywhere.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.27",
+      "chapter": 5,
+      "verse": 27,
+      "speaker": "krishna",
+      "sanskrit": "स्पर्शान्कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः |\nप्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ ||५-२७||",
+      "transliteration": "sparśānkṛtvā bahirbāhyāṃścakṣuścaivāntare bhruvoḥ |\nprāṇāpānau samau kṛtvā nāsābhyantaracāriṇau ||5-27||",
+      "translations": {
+        "en": {
+          "text": "Excluding external objects, his gaze fixed between the eyebrows, the inward and outward breathings passing equally through his nostrils;",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.28",
+      "chapter": 5,
+      "verse": 28,
+      "speaker": "krishna",
+      "sanskrit": "यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः |\nविगतेच्छाभयक्रोधो यः सदा मुक्त एव सः ||५-२८||",
+      "transliteration": "yatendriyamanobuddhirmunirmokṣaparāyaṇaḥ |\nvigatecchābhayakrodho yaḥ sadā mukta eva saḥ ||5-28||",
+      "translations": {
+        "en": {
+          "text": "Governing sense, mind and intellect, intent on liberation, free from desire, fear and anger, the sage is forever free.",
+          "sourceId": "purohit"
+        }
+      }
+    },
+    {
+      "id": "5.29",
+      "chapter": 5,
+      "verse": 29,
+      "speaker": "krishna",
+      "sanskrit": "भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम् |\nसुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति ||५-२९||",
+      "transliteration": "bhoktāraṃ yajñatapasāṃ sarvalokamaheśvaram |\nsuhṛdaṃ sarvabhūtānāṃ jñātvā māṃ śāntimṛcchati ||5-29||",
+      "translations": {
+        "en": {
+          "text": "Knowing me as Him who gladly receives all offerings of austerity and sacrifice, as the Might Ruler of all the Worlds and the Friend of all beings, he passes to Eternal Peace.\"",
+          "sourceId": "purohit"
+        }
+      }
+    }
+  ]
+}
