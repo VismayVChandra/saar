@@ -34,7 +34,7 @@ import { plural } from '../services/text';
 import type { Theme } from '../types';
 
 const DISCOVER_DESCRIPTION =
-  'Draw a random verse from the Bhagavad Gita — one of 108 passages with an original reflection. Sāra avoids repeating verses within a session, so each draw is something new.';
+  'Draw a random verse from the Bhagavad Gita — a passage with an original reflection. Sāra avoids repeating verses within a session, so each draw is something new.';
 
 export default function Discover() {
   usePageMeta(pageTitle('Discover a verse'), DISCOVER_DESCRIPTION);
@@ -90,8 +90,8 @@ export default function Discover() {
         </h1>
         <p className="mt-4 text-[1.03rem] leading-relaxed text-ink-soft">
           Not sure where to open the Gita? Let it open somewhere for you. Each draw is a random passage from
-          the {`108`} verses with a full reflection — and Sāra keeps track of what you have already seen this
-          session, so nothing repeats until you have met them all.
+          the {index?.curatedCount ?? 256} verses with a full reflection — and Sāra keeps track of what you
+          have already seen this session, so nothing repeats until you have met them all.
         </p>
       </header>
 

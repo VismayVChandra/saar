@@ -5,7 +5,7 @@
 Sāra (सार, *essence*) is a free, ad-free, installable web app for reading the Bhagavad Gita and finding
 verses that speak to a situation you are facing. It contains all **700 verses** of the traditional
 recension across 18 chapters, written guidance that is **fully deterministic** (no AI, no LLM, no backend),
-108 verses with original short reflections, **197 verses with full study explanations** (503 are still
+256 verses with original short reflections, **197 verses with full study explanations** (503 are still
 awaiting one), a Verse of the Day, a random-verse draw, and twelve themes to explore.
 
 It is deliberately not a chatbot, not a feed, and not an account-based service. Everything it knows about
@@ -42,7 +42,7 @@ you — bookmarks, reading progress, focus theme and appearance — lives only i
   Patience & Perseverance, Inner Peace & Contentment), each with a reading lens, curated verses and an optional
   **focus theme** that gently boosts matching verses in guidance.
 - **Discover** — a random verse with its full reflection. Verses do not repeat within a browser session until
-  all 108 curated verses have been seen.
+  all 256 curated verses have been seen.
 - **Verse of the Day** — chosen deterministically from your local date, so everyone opening Sāra on the same
   day meets the same verse.
 - **Your Journey** — bookmarks, overall and per-chapter reading progress, “Continue reading”, focus theme,
@@ -98,7 +98,7 @@ npm run preview    # serve the production build (http://localhost:4173)
 ├─ src/
 │  ├─ data/
 │  │  ├─ chapters/chapter-01.json … chapter-18.json   # Full verse records
-│  │  ├─ editorial/curations-en.json                  # 108 original short reflections + practices
+│  │  ├─ editorial/curations-en.json                  # 256 original short reflections + practices
 │  │  ├─ editorial/chapter-intros.json                # 18 original chapter introductions
 │  │  ├─ editorial/deep-manifest.json                 # Generated index of verses with full explanations
 │  │  ├─ editorial/deep-en/chapter-02.json            # Full explanations: 2.1–2.72 (lazy chunk)
@@ -148,7 +148,7 @@ There is no model and no network call. `src/services/verseMatching.ts` contains 
 2. Twelve hand-written keyword dictionaries in `src/data/themes.json` (about 850 words and phrases with
    weights) are scored against it. Whole-word/phrase hits are quoted back to you; a light stemmer catches
    common inflections at reduced weight.
-3. Only the **108 curated verses** are ranked. Each verse carries its themes in priority order with weights
+3. Only the **256 curated verses** are ranked. Each verse carries its themes in priority order with weights
    `[1, 0.6, 0.4, 0.28, 0.2, 0.15]`; a verse’s theme strength is multiplied by the theme’s relative score,
    plus a tiny bonus (≤ 0.12) when one of your words literally appears in its translation.
 4. A **focus theme** (optional) receives a 1.35× boost when you mention it, or a small share of the top score
@@ -167,7 +167,7 @@ Every verse page is designed for both a 30-second visit and a 10-minute study:
 
 1. **Quick meaning** (default) — Devanagari, IAST and the named public-domain translation: the shortest path
    to what the verse says. Nothing needs to be expanded to read it.
-2. **Short reflection** — the existing original modern reflection and “Living it today” practice for the 108
+2. **Short reflection** — the existing original modern reflection and “Living it today” practice for the 256
    curated verses, with an honest placeholder for the rest.
 3. **Deep understanding** — optional and collapsed by default. *Read full explanation* opens six sections:
    **Context of the verse**; **Word by word**; **Deeper philosophical meaning**; **What Krishna is teaching**;
@@ -255,7 +255,7 @@ Full attribution and licence details are in [`SOURCES.md`](./SOURCES.md) and on 
 | Sanskrit (Devanagari) & IAST | [vedicscriptures/bhagavad-gita](https://github.com/vedicscriptures/bhagavad-gita) dataset | GPL-3.0 (dataset); underlying text public domain | Stored verbatim. |
 | English translation | **Shri Purohit Swami**, *The Geeta: The Gospel of the Lord Shri Krishna* (1935) | Public domain | 693 verses. A devotional rendering, not a word-for-word gloss. |
 | English translation (fallback) | **K. T. Telang**, *The Bhagavadgîtâ* (Sacred Books of the East, Vol. 8, 1882) | Public domain | Only verses 4.33, 6.38, 8.1, 10.15, 12.3, 12.18, 18.45, which Purohit does not render separately. Spelling of names lightly normalised. |
-| Chapter intros, theme essays, keyword dictionaries, 108 modern reflections & practices | Original editorial writing for Sāra | MIT | Labelled “Modern reflection”, “Sāra editorial · not scripture” and “Living it today”. Not scripture, not translations. |
+| Chapter intros, theme essays, keyword dictionaries, 256 modern reflections & practices | Original editorial writing for Sāra | MIT | Labelled “Modern reflection”, “Sāra editorial · not scripture” and “Living it today”. Not scripture, not translations. |
 | Full explanations (Level 3), 197 verses | Original editorial writing for Sāra | MIT | Stored separately in `editorial/deep-en/`; labelled “Sāra editorial · not scripture” and “not a traditional commentary”. Not scripture, not translations. |
 
 **The text is the traditional 700-verse recension.** Chapter verse counts are
@@ -265,7 +265,8 @@ chapter and is not part of the 700.
 
 **Incomplete content, stated plainly:** the editorial layers are still being written.
 
-- **Short reflections:** 108 of 700 verses. Every other verse is shown in full (Sanskrit, IAST, translation)
+- **Short reflections:** 256 of 700 verses. Every verse in Chapters 2, 3, 4, 12 and 15 now has both a short
+  reflection and a full explanation. Every verse without a reflection is shown in full (Sanskrit, IAST, translation)
   with an honest note that no reflection has been written for it yet.
 - **Full explanations:** **197 of 700 verses** (28.1%) — the complete **Chapter 2** (72 verses), **Chapter 3**
   (43 verses), **Chapter 4** (42 verses), **Chapter 12** (20 verses), and **Chapter 15** (20 verses). **503 verses (71.9%) are awaiting**
@@ -311,7 +312,7 @@ Keyword and theme edits (`src/data/themes.json`) do **not** require re-importing
   rejected; prose must not copy the published translation or repeat the short reflection verbatim; identical
   prose across verses is rejected; and `deep-manifest.json` must exactly match the deep files.
 
-Current status: **✓ Dataset is valid. 0 errors, 0 warning(s).** — 700 verses, 108 curated verses, 12 themes,
+Current status: **✓ Dataset is valid. 0 errors, 0 warning(s).** — 700 verses, 256 curated verses, 12 themes,
 807 keywords, 197 full explanations, 503 awaiting.
 
 ## Privacy

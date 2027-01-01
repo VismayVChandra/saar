@@ -365,7 +365,7 @@ function ContinueReading({ index }: { index: VerseIndex | null }) {
 export default function Reader() {
   usePageMeta(
     pageTitle('Read the Bhagavad Gita'),
-    'Read all 700 verses of the Bhagavad Gita across 18 chapters: Sanskrit in Devanagari, IAST transliteration, a public-domain English translation, and modern reflections on 108 verses. Search by verse number, Sanskrit, or English.',
+    `Read all 700 verses of the Bhagavad Gita across 18 chapters: Sanskrit in Devanagari, IAST transliteration, a public-domain English translation, and modern reflections on ${curatedVerseIds.length} verses. Search by verse number, Sanskrit, or English.`,
   );
 
   const { data: index, loading, error } = useVerseIndex();

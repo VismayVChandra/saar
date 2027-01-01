@@ -60,7 +60,7 @@ application code:
 
 - **Chapter introductions** — `src/data/editorial/chapter-intros.json` (18 entries).
 - **Modern reflections and “Living it today” practices** — `src/data/editorial/curations-en.json`
-  (108 verses). Each entry is labelled “Modern reflection” / “Sāra editorial · not scripture” in the UI.
+  (256 verses). Each entry is labelled “Modern reflection” / “Sāra editorial · not scripture” in the UI.
 - **Theme names, descriptions, reading lenses and keyword dictionaries** — `src/data/themes.json`
   (12 themes). The keyword weights drive the deterministic guidance matcher and are published so anyone can
   inspect or challenge how matching works.
@@ -78,8 +78,9 @@ advice.
 
 ### Verses without a reflection
 
-Only 108 of the 700 verses have a short reflection. Every other verse is displayed in full (Sanskrit, IAST
-and translation) with a plain statement that no reflection has been written for it.
+256 of the 700 verses have a short reflection, including every verse of the five completed chapters (2, 3, 4,
+12 and 15). Every other verse is displayed in full (Sanskrit, IAST and translation) with a plain statement that
+no reflection has been written for it.
 
 ### Full explanations: method and coverage
 

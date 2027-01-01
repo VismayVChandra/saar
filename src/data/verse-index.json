@@ -1,6 +1,6 @@
 {
   "total": 700,
-  "curatedCount": 108,
+  "curatedCount": 256,
   "verses": [
     {
       "id": "1.1",
@@ -582,8 +582,12 @@
       "transliteration": "sañjaya uvāca |\ntaṃ tathā kṛpayāviṣṭamaśrupūrṇākulekṣaṇam |\nviṣīdantamidaṃ vākyamuvāca madhusūdanaḥ ||2-1||",
       "translation": "Sanjaya then told how the Lord Shri Krishna, seeing Arjuna overwhelmed with compassion, his eyes dimmed with flowing tears and full of despondency, consoled him:",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "fear-anxiety",
+        "inner-peace",
+        "relationships"
+      ]
     },
     {
       "id": "2.2",
@@ -594,8 +598,12 @@
       "transliteration": "śrībhagavānuvāca |\nkutastvā kaśmalamidaṃ viṣame samupasthitam |\nanāryajuṣṭamasvargyamakīrtikaramarjuna ||2-2||",
       "translation": "\"The Lord said: My beloved friend! Why yield, just on the eve of battle, to this weakness which does no credit to those who call themselves Aryans, and only brings them infamy and bars against them the gates of heaven?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "fear-anxiety",
+        "discipline",
+        "self-control"
+      ]
     },
     {
       "id": "2.3",
@@ -606,8 +614,12 @@
       "transliteration": "klaibyaṃ mā sma gamaḥ pārtha naitattvayyupapadyate |\nkṣudraṃ hṛdayadaurbalyaṃ tyaktvottiṣṭha parantapa ||2-3||",
       "translation": "O Arjuna! Why give way to unmanliness? O thou who art the terror of thine enemies! Shake off such shameful effeminacy, make ready to act!",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "fear-anxiety",
+        "discipline",
+        "purpose"
+      ]
     },
     {
       "id": "2.4",
@@ -618,8 +630,12 @@
       "transliteration": "arjuna uvāca |\nkathaṃ bhīṣmamahaṃ saṅkhye droṇaṃ ca madhusūdana |\niṣubhiḥ pratiyotsyāmi pūjārhāvarisūdana ||2-4||",
       "translation": "Arjuna argued: My Lord! How can I, when the battle rages, send an arrow through Bheeshma and Drona, who should receive my reverence?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "karma-duty",
+        "fear-anxiety"
+      ]
     },
     {
       "id": "2.5",
@@ -630,8 +646,12 @@
       "transliteration": "gurūnahatvā hi mahānubhāvān\nśreyo bhoktuṃ bhaikṣyamapīha loke |\nhatvārthakāmāṃstu gurūnihaiva\nbhuñjīya bhogān rudhirapradigdhān ||2-5||",
       "translation": "Rather would I content myself with a beggar's crust that kill these teachers of mine, these precious noble souls! To slay these masters who are my benefactors would be to stain the sweetness of life's pleasures with their blood.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "karma-duty",
+        "attachment"
+      ]
     },
     {
       "id": "2.6",
@@ -642,8 +662,12 @@
       "transliteration": "na caitadvidmaḥ kataranno garīyo\nyadvā jayema yadi vā no jayeyuḥ |\nyāneva hatvā na jijīviṣāmas-\nte'vasthitāḥ pramukhe dhārtarāṣṭrāḥ ||2-6||",
       "translation": "Nor can I say whether it were better that they conquer me or for me to conquer them, since would no longer care to live if I killed these sons of Dhritarashtra, now preparing for fight.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "fear-anxiety",
+        "success-failure",
+        "purpose"
+      ]
     },
     {
       "id": "2.7",
@@ -670,8 +694,12 @@
       "transliteration": "na hi prapaśyāmi mamāpanudyād\nyacchokamucchoṣaṇamindriyāṇām |\navāpya bhūmāvasapatnamṛddhaṃ\nrājyaṃ surāṇāmapi cādhipatyam ||2-8||",
       "translation": "For should I attain the monarchy of the visible world, or over the invisible world, it would not drive away the anguish which is now paralysing my senses.\"",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "success-failure",
+        "fear-anxiety"
+      ]
     },
     {
       "id": "2.9",
@@ -682,8 +710,12 @@
       "transliteration": "sañjaya uvāca |\nevamuktvā hṛṣīkeśaṃ guḍākeśaḥ parantapa |\nna yotsya iti govindamuktvā tūṣṇīṃ babhūva ha ||2-9||",
       "translation": "Sanjaya continued: \"Arjuna, the conqueror of all enemies, then told the Lord of All-Hearts that he would no fight, and became silent, O King!",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "purpose",
+        "discipline"
+      ]
     },
     {
       "id": "2.10",
@@ -694,8 +726,12 @@
       "transliteration": "tamuvāca hṛṣīkeśaḥ prahasanniva bhārata |\nsenayorubhayormadhye viṣīdantamidaṃ vacaḥ ||2-10||",
       "translation": "Thereupon the Lord, with a gracious smile, addressed him who was so much depressed in the midst of the two armies.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "relationships",
+        "knowledge"
+      ]
     },
     {
       "id": "2.11",
@@ -706,8 +742,12 @@
       "transliteration": "śrībhagavānuvāca |\naśocyānanvaśocastvaṃ prajñāvādāṃśca bhāṣase |\ngatāsūnagatāsūṃśca nānuśocanti paṇḍitāḥ ||2-11||",
       "translation": "Lord Shri Krishna said: Why grieve for those for whom no grief is due, and yet profess wisdom? The wise grieve neither for the dead nor the living.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "attachment"
+      ]
     },
     {
       "id": "2.12",
@@ -718,8 +758,12 @@
       "transliteration": "na tvevāhaṃ jātu nāsaṃ na tvaṃ neme janādhipāḥ |\nna caiva na bhaviṣyāmaḥ sarve vayamataḥ param ||2-12||",
       "translation": "There was never a time when I was not, nor thou, nor these princes were not; there will never be a time when we shall cease to be.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ]
     },
     {
       "id": "2.13",
@@ -762,8 +806,12 @@
       "transliteration": "yaṃ hi na vyathayantyete puruṣaṃ puruṣarṣabha |\nsamaduḥkhasukhaṃ dhīraṃ so'mṛtatvāya kalpate ||2-15||",
       "translation": "The hero whose soul is unmoved by circumstance, who accepts pleasure and pain with equanimity, only he is fit for immortality.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "inner-peace",
+        "patience"
+      ]
     },
     {
       "id": "2.16",
@@ -774,8 +822,11 @@
       "transliteration": "nāsato vidyate bhāvo nābhāvo vidyate sataḥ |\nubhayorapi dṛṣṭo'ntastvanayostattvadarśibhiḥ ||2-16||",
       "translation": "That which is not, shall never be; that which is, shall never cease to be. To the wise, these truths are self-evident.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.17",
@@ -786,8 +837,12 @@
       "transliteration": "avināśi tu tadviddhi yena sarvamidaṃ tatam |\nvināśamavyayasyāsya na kaścitkartumarhati ||2-17||",
       "translation": "The Spirit, which pervades all that we see, is imperishable. Nothing can destroy the Spirit.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "fear-anxiety"
+      ]
     },
     {
       "id": "2.18",
@@ -798,8 +853,12 @@
       "transliteration": "antavanta ime dehā nityasyoktāḥ śarīriṇaḥ |\nanāśino'prameyasya tasmādyudhyasva bhārata ||2-18||",
       "translation": "The material bodies which this Eternal, Indestructible, Immeasurable Spirit inhabits are all finite. Therefore fight, O Valiant Man!",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "2.19",
@@ -810,8 +869,12 @@
       "transliteration": "ya enaṃ vetti hantāraṃ yaścainaṃ manyate hatam |\nubhau tau na vijānīto nāyaṃ hanti na hanyate ||2-19||",
       "translation": "He who thinks that the Spirit kills, and he who thinks of It as killed, are both ignorant. The Spirit kills not, nor is It killed.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "fear-anxiety",
+        "self-control"
+      ]
     },
     {
       "id": "2.20",
@@ -837,8 +900,12 @@
       "transliteration": "vedāvināśinaṃ nityaṃ ya enamajamavyayam |\nkathaṃ sa puruṣaḥ pārtha kaṃ ghātayati hanti kam ||2-21||",
       "translation": "He who knows the Spirit as Indestructible, Immortal, Unborn, Always-the-Same, how should he kill or cause to be killed?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.22",
@@ -849,8 +916,12 @@
       "transliteration": "vāsāṃsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro'parāṇi |\ntathā śarīrāṇi vihāya jīrṇā-\nnyanyāni saṃyāti navāni dehī ||2-22||",
       "translation": "As a man discards his threadbare robes and puts on new, so the Spirit throws off Its worn-out bodies and takes fresh ones.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "attachment",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.23",
@@ -861,8 +932,12 @@
       "transliteration": "nainaṃ chindanti śastrāṇi nainaṃ dahati pāvakaḥ |\nna cainaṃ kledayantyāpo na śoṣayati mārutaḥ ||2-23||",
       "translation": "Weapons cleave It not, fire burns It not, water drenches It not, and wind dries It not.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "fear-anxiety",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.24",
@@ -873,8 +948,12 @@
       "transliteration": "acchedyo'yamadāhyo'yamakledyo'śoṣya eva ca |\nnityaḥ sarvagataḥ sthāṇuracalo'yaṃ sanātanaḥ ||2-24||",
       "translation": "It is impenetrable; It can be neither drowned nor scorched nor dried. It is Eternal, All-pervading, Unchanging, Immovable and Most Ancient.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ]
     },
     {
       "id": "2.25",
@@ -885,8 +964,12 @@
       "transliteration": "avyakto'yamacintyo'yamavikāryo'yamucyate |\ntasmādevaṃ viditvainaṃ nānuśocitumarhasi ||2-25||",
       "translation": "It is named the Unmanifest, the Unthinkable, the immutable. Wherefore, knowing the Spirit as such, thou hast no cause to grieve.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "attachment"
+      ]
     },
     {
       "id": "2.26",
@@ -897,8 +980,12 @@
       "transliteration": "atha cainaṃ nityajātaṃ nityaṃ vā manyase mṛtam |\ntathāpi tvaṃ mahābāho naivaṃ śocitumarhasi ||2-26||",
       "translation": "Even if thou thinkest of It as constantly being born, constantly dying, even then, O Mighty Man, thou still hast no cause to grieve.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.27",
@@ -909,8 +996,12 @@
       "transliteration": "jātasya hi dhruvo mṛtyurdhruvaṃ janma mṛtasya ca |\ntasmādaparihārye'rthe na tvaṃ śocitumarhasi ||2-27||",
       "translation": "For death is as sure for that which is born, as birth is for that which is dead. Therefore grieve not for what is inevitable.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "attachment",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.28",
@@ -921,8 +1012,12 @@
       "transliteration": "avyaktādīni bhūtāni vyaktamadhyāni bhārata |\navyaktanidhanānyeva tatra kā paridevanā ||2-28||",
       "translation": "The end and the beginning of beings are unknown. We see only the intervening formations. Then what cause is there for grief?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "patience"
+      ]
     },
     {
       "id": "2.29",
@@ -933,8 +1028,12 @@
       "transliteration": "āścaryavatpaśyati kaścidena-\nmāścaryavadvadati tathaiva cānyaḥ |\nāścaryavaccainamanyaḥ śṛṇoti\nśrutvāpyenaṃ veda na caiva kaścit ||2-29||",
       "translation": "One hears of the Spirit with surprise, another thinks It marvellous, the third listens without comprehending. Thus, though many are told about It, scarcely is there one who knows It.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "discipline",
+        "patience"
+      ]
     },
     {
       "id": "2.30",
@@ -945,8 +1044,12 @@
       "transliteration": "dehī nityamavadhyo'yaṃ dehe sarvasya bhārata |\ntasmātsarvāṇi bhūtāni na tvaṃ śocitumarhasi ||2-30||",
       "translation": "Be not anxious about these armies. The Spirit in man is imperishable.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "fear-anxiety",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.31",
@@ -957,8 +1060,12 @@
       "transliteration": "svadharmamapi cāvekṣya na vikampitumarhasi |\ndharmyāddhi yuddhācchreyo'nyatkṣatriyasya na vidyate ||2-31||",
       "translation": "Thou must look at thy duty. Nothing can be more welcome to a soldier than a righteous war. Therefore to waver in this resolve is unworthy, O Arjuna!",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "discipline"
+      ]
     },
     {
       "id": "2.32",
@@ -969,8 +1076,12 @@
       "transliteration": "yadṛcchayā copapannaṃ svargadvāramapāvṛtam |\nsukhinaḥ kṣatriyāḥ pārtha labhante yuddhamīdṛśam ||2-32||",
       "translation": "Blessed are the soldiers who find their opportunity. This opportunity has opened for thee the gates of heaven.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "patience"
+      ]
     },
     {
       "id": "2.33",
@@ -981,8 +1092,12 @@
       "transliteration": "atha cettvamimaṃ dharmyaṃ saṃgrāmaṃ na kariṣyasi |\ntataḥ svadharmaṃ kīrtiṃ ca hitvā pāpamavāpsyasi ||2-33||",
       "translation": "Refuse to fight in this righteous cause, and thou wilt be a traitor, lost to fame, incurring only sin.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "fear-anxiety",
+        "purpose"
+      ]
     },
     {
       "id": "2.34",
@@ -993,8 +1108,12 @@
       "transliteration": "akīrtiṃ cāpi bhūtāni kathayiṣyanti te'vyayām |\nsambhāvitasya cākīrtirmaraṇādatiricyate ||2-34||",
       "translation": "Men will talk forever of thy disgrace; and to the noble, dishonour is worse than death.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "fear-anxiety",
+        "success-failure"
+      ]
     },
     {
       "id": "2.35",
@@ -1005,8 +1124,12 @@
       "transliteration": "bhayādraṇāduparataṃ maṃsyante tvāṃ mahārathāḥ |\nyeṣāṃ ca tvaṃ bahumato bhūtvā yāsyasi lāghavam ||2-35||",
       "translation": "Great generals will think that thou hast fled from the battlefield through cowardice; though once honoured thou wilt seem despicable.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "fear-anxiety",
+        "success-failure"
+      ]
     },
     {
       "id": "2.36",
@@ -1017,8 +1140,12 @@
       "transliteration": "avācyavādāṃśca bahūnvadiṣyanti tavāhitāḥ |\nnindantastava sāmarthyaṃ tato duḥkhataraṃ nu kim ||2-36||",
       "translation": "Thine enemies will spread scandal and mock at thy courage. Can anything be more humiliating?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "fear-anxiety",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.37",
@@ -1029,8 +1156,12 @@
       "transliteration": "hato vā prāpsyasi svargaṃ jitvā vā bhokṣyase mahīm |\ntasmāduttiṣṭha kaunteya yuddhāya kṛtaniścayaḥ ||2-37||",
       "translation": "If killed, thou shalt attain Heaven; if victorious, enjoy the kingdom of earth. Therefore arise, O Son of Kunti, and fight!",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "success-failure"
+      ]
     },
     {
       "id": "2.38",
@@ -1057,8 +1188,12 @@
       "transliteration": "eṣā te'bhihitā sāṅkhye buddhiryoge tvimāṃ śṛṇu |\nbuddhyā yukto yayā pārtha karmabandhaṃ prahāsyasi ||2-39||",
       "translation": "I have told thee the philosophy of Knowledge. Now listen and I will explain the philosophy of Action, by means of which, O Arjuna, thou shalt break through the bondage of all action.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "discipline"
+      ]
     },
     {
       "id": "2.40",
@@ -1100,8 +1235,12 @@
       "transliteration": "yāmimāṃ puṣpitāṃ vācaṃ pravadantyavipaścitaḥ |\nvedavādaratāḥ pārtha nānyadastīti vādinaḥ ||2-42||",
       "translation": "Only the ignorant speak in figurative language. It is they who extol the letter of the scriptures, saying, There is nothing deeper than this.'",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "attachment",
+        "discipline"
+      ]
     },
     {
       "id": "2.43",
@@ -1112,8 +1251,12 @@
       "transliteration": "kāmātmānaḥ svargaparā janmakarmaphalapradām |\nkriyāviśeṣabahulāṃ bhogaiśvaryagatiṃ prati ||2-43||",
       "translation": "Consulting only their own desires, they construct their own heaven, devising arduous and complex rites to secure their own pleasure and their own power; and the only result is rebirth.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "success-failure",
+        "self-control"
+      ]
     },
     {
       "id": "2.44",
@@ -1124,8 +1267,12 @@
       "transliteration": "bhogaiśvaryaprasaktānāṃ tayāpahṛtacetasām |\nvyavasāyātmikā buddhiḥ samādhau na vidhīyate ||2-44||",
       "translation": "While their minds are absorbed with ideas of power and personal enjoyment, they cannot concentrate their discrimination on one point.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "discipline",
+        "attachment"
+      ]
     },
     {
       "id": "2.45",
@@ -1136,8 +1283,12 @@
       "transliteration": "traiguṇyaviṣayā vedā nistraiguṇyo bhavārjuna |\nnirdvandvo nityasattvastho niryogakṣema ātmavān ||2-45||",
       "translation": "The Vedic Scriptures tell of the three constituents of life - the Qualities. Rise above all of them, O Arjuna, above all the pairs of opposing sensations; be steady in truth, free from worldly anxieties and centered in the Self.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "self-control",
+        "knowledge"
+      ]
     },
     {
       "id": "2.46",
@@ -1148,8 +1299,12 @@
       "transliteration": "yāvānartha udapāne sarvataḥ samplutodake |\ntāvānsarveṣu vedeṣu brāhmaṇasya vijānataḥ ||2-46||",
       "translation": "As a man can drink water from any side of a full tank, so the skilled theologian can wrest from any scripture that which will serve his purpose.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ]
     },
     {
       "id": "2.47",
@@ -1193,8 +1348,12 @@
       "transliteration": "dūreṇa hyavaraṃ karma buddhiyogāddhanañjaya |\nbuddhau śaraṇamanviccha kṛpaṇāḥ phalahetavaḥ ||2-49||",
       "translation": "Physical action is far inferior to an intellect concentrated on the Divine. Have recourse then to Pure Intelligence. It is only the petty-minded who work for reward.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "attachment"
+      ]
     },
     {
       "id": "2.50",
@@ -1221,8 +1380,12 @@
       "transliteration": "karmajaṃ buddhiyuktā hi phalaṃ tyaktvā manīṣiṇaḥ |\njanmabandhavinirmuktāḥ padaṃ gacchantyanāmayam ||2-51||",
       "translation": "The sages guided by Pure Intellect renounce the fruit of action; and, freed from the chains of rebirth, they reach the highest bliss.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "inner-peace",
+        "attachment"
+      ]
     },
     {
       "id": "2.52",
@@ -1233,8 +1396,12 @@
       "transliteration": "yadā te mohakalilaṃ buddhirvyatitariṣyati |\ntadā gantāsi nirvedaṃ śrotavyasya śrutasya ca ||2-52||",
       "translation": "When thy reason has crossed the entanglements of illusion, then shalt thou become indifferent both to the philosophies thou hast heard and to those thou mayest yet hear.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.53",
@@ -1245,8 +1412,12 @@
       "transliteration": "śrutivipratipannā te yadā sthāsyati niścalā |\nsamādhāvacalā buddhistadā yogamavāpsyasi ||2-53||",
       "translation": "When the intellect, bewildered by the multiplicity of holy scripts, stands unperturbed in blissful contemplation of the Infinite, then hast thou attained Spirituality.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "discipline",
+        "knowledge"
+      ]
     },
     {
       "id": "2.54",
@@ -1257,8 +1428,12 @@
       "transliteration": "arjuna uvāca |\nsthitaprajñasya kā bhāṣā samādhisthasya keśava |\nsthitadhīḥ kiṃ prabhāṣeta kimāsīta vrajeta kim ||2-54||",
       "translation": "Arjuna asked: My Lord! How can we recognise the saint who has attained Pure Intellect, who has reached this state of Bliss, and whose mind is steady? how does he talk, how does he live, and how does he act?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "self-control"
+      ]
     },
     {
       "id": "2.55",
@@ -1301,8 +1476,12 @@
       "transliteration": "yaḥ sarvatrānabhisnehastattatprāpya śubhāśubham |\nnābhinandati na dveṣṭi tasya prajñā pratiṣṭhitā ||2-57||",
       "translation": "He who wherever he goes is attached to no person and to no place by ties of flesh; who accepts good and evil alike, neither welcoming the one nor shrinking from the other - take him to be one who is merged in the Infinite.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "relationships"
+      ]
     },
     {
       "id": "2.58",
@@ -1328,8 +1507,12 @@
       "transliteration": "viṣayā vinivartante nirāhārasya dehinaḥ |\nrasavarjaṃ raso'pyasya paraṃ dṛṣṭvā nivartate ||2-59||",
       "translation": "The objects of sense turn from him who is abstemious. Even the relish for them is lost in him who has seen the Truth.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "attachment",
+        "knowledge"
+      ]
     },
     {
       "id": "2.60",
@@ -1467,8 +1650,12 @@
       "transliteration": "tasmādyasya mahābāho nigṛhītāni sarvaśaḥ |\nindriyāṇīndriyārthebhyastasya prajñā pratiṣṭhitā ||2-68||",
       "translation": "Therefore, O Might-in-Arms, he who keeps his senses detached from their objects - take it that his reason is purified.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "discipline",
+        "inner-peace"
+      ]
     },
     {
       "id": "2.69",
@@ -1479,8 +1666,12 @@
       "transliteration": "yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī |\nyasyāṃ jāgrati bhūtāni sā niśā paśyato muneḥ ||2-69||",
       "translation": "The saint is awake when the world sleeps, and he ignores that for which the world lives.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "discipline"
+      ]
     },
     {
       "id": "2.70",
@@ -1523,8 +1714,12 @@
       "transliteration": "eṣā brāhmī sthitiḥ pārtha naināṃ prāpya vimuhyati |\nsthitvāsyāmantakāle'pi brahmanirvāṇamṛcchati ||2-72||",
       "translation": "O Arjuna! This is the state of the Self, the Supreme Spirit, to which if a man once attain, it shall never be taken from him. Even at the time of leaving the body, he will remain firmly enthroned there, and will become one with the Eternal.\"",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "3.1",
@@ -1535,8 +1730,12 @@
       "transliteration": "arjuna uvāca |\njyāyasī cetkarmaṇaste matā buddhirjanārdana |\ntatkiṃ karmaṇi ghore māṃ niyojayasi keśava ||3-1||",
       "translation": "\"Arjuna questioned: My Lord! If Wisdom is above action, why dost Thou advise me to engage in this terrible fight?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "fear-anxiety"
+      ]
     },
     {
       "id": "3.2",
@@ -1547,8 +1746,12 @@
       "transliteration": "vyāmiśreṇeva vākyena buddhiṃ mohayasīva me |\ntadekaṃ vada niścitya yena śreyo'hamāpnuyām ||3-2||",
       "translation": "Thy language perplexes me and confuses my reason. Therefore please tell me the only way by which I may, without doubt, secure my spiritual welfare.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ]
     },
     {
       "id": "3.3",
@@ -1559,8 +1762,12 @@
       "transliteration": "śrībhagavānuvāca |\nloke'smin dvividhā niṣṭhā purā proktā mayānagha |\njñānayogena sāṅkhyānāṃ karmayogena yoginām ||3-3||",
       "translation": "Lord Shri Krishna replied: In this world, as I have said, there is a twofold path, O Sinless One! There is the Path of Wisdom for those who meditate, and the Path of Action for those who work.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "3.4",
@@ -1571,8 +1778,12 @@
       "transliteration": "na karmaṇāmanārambhānnaiṣkarmyaṃ puruṣo'śnute |\nna ca saṃnyasanādeva siddhiṃ samadhigacchati ||3-4||",
       "translation": "No man can attain freedom from activity by refraining from action; nor can he reach perfection by merely refusing to act.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "discipline",
+        "attachment"
+      ]
     },
     {
       "id": "3.5",
@@ -1583,8 +1794,12 @@
       "transliteration": "na hi kaścitkṣaṇamapi jātu tiṣṭhatyakarmakṛt |\nkāryate hyavaśaḥ karma sarvaḥ prakṛtijairguṇaiḥ ||3-5||",
       "translation": "He cannot even for a moment remain really inactive, for the Qualities of Nature will compel him to act whether he will or no.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "self-control",
+        "discipline"
+      ]
     },
     {
       "id": "3.6",
@@ -1595,8 +1810,12 @@
       "transliteration": "karmendriyāṇi saṃyamya ya āste manasā smaran |\nindriyārthānvimūḍhātmā mithyācāraḥ sa ucyate ||3-6||",
       "translation": "He who remains motionless, refusing to act, but all the while brooding over sensuous object, that deluded soul is simply a hypocrite.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "discipline",
+        "attachment"
+      ]
     },
     {
       "id": "3.7",
@@ -1607,8 +1826,12 @@
       "transliteration": "yastvindriyāṇi manasā niyamyārabhate'rjuna |\nkarmendriyaiḥ karmayogamasaktaḥ sa viśiṣyate ||3-7||",
       "translation": "But, O Arjuna! All honour to him whose mind controls his senses, for he is thereby beginning to practise Karma-Yoga, the Path of Right Action, keeping himself always unattached.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "karma-duty",
+        "discipline"
+      ]
     },
     {
       "id": "3.8",
@@ -1634,8 +1857,12 @@
       "transliteration": "yajñārthātkarmaṇo'nyatra loko'yaṃ karmabandhanaḥ |\ntadarthaṃ karma kaunteya muktasaṅgaḥ samācara ||3-9||",
       "translation": "In this world people are fettered by action, unless it is performed as a sacrifice. Therefore, O Arjuna, let thy acts be done without attachment, as sacrifice only.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "attachment",
+        "purpose"
+      ]
     },
     {
       "id": "3.10",
@@ -1646,8 +1873,12 @@
       "transliteration": "sahayajñāḥ prajāḥ sṛṣṭvā purovāca prajāpatiḥ |\nanena prasaviṣyadhvameṣa vo'stviṣṭakāmadhuk ||3-10||",
       "translation": "In the beginning, when God created all beings by the sacrifice of Himself, He said unto them: Through sacrifice you can procreate, and it shall satisfy all your desires.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "relationships"
+      ]
     },
     {
       "id": "3.11",
@@ -1658,8 +1889,12 @@
       "transliteration": "devānbhāvayatānena te devā bhāvayantu vaḥ |\nparasparaṃ bhāvayantaḥ śreyaḥ paramavāpsyatha ||3-11||",
       "translation": "Worship the Powers of Nature thereby, and let them nourish you in return; thus supporting each other, you shall attain your highest welfare.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "3.12",
@@ -1670,8 +1905,12 @@
       "transliteration": "iṣṭānbhogānhi vo devā dāsyante yajñabhāvitāḥ |\ntairdattānapradāyaibhyo yo bhuṅkte stena eva saḥ ||3-12||",
       "translation": "For, fed, on sacrifice, nature will give you all the enjoyment you can desire. But he who enjoys what she gives without returning is, indeed, a robber.'",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "relationships",
+        "karma-duty"
+      ]
     },
     {
       "id": "3.13",
@@ -1682,8 +1921,12 @@
       "transliteration": "yajñaśiṣṭāśinaḥ santo mucyante sarvakilbiṣaiḥ |\nbhuñjate te tvaghaṃ pāpā ye pacantyātmakāraṇāt ||3-13||",
       "translation": "The sages who enjoy the food that remains after the sacrifice is made are freed from all sin; but the selfish who spread their feast only for themselves feed on sin only.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "relationships"
+      ]
     },
     {
       "id": "3.14",
@@ -1694,8 +1937,12 @@
       "transliteration": "annādbhavanti bhūtāni parjanyādannasambhavaḥ |\nyajñādbhavati parjanyo yajñaḥ karmasamudbhavaḥ ||3-14||",
       "translation": "All creatures are the product of food, food is the product of rain, rain comes by sacrifice, and sacrifice is the noblest form of action.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "purpose"
+      ]
     },
     {
       "id": "3.15",
@@ -1706,8 +1953,12 @@
       "transliteration": "karma brahmodbhavaṃ viddhi brahmākṣarasamudbhavam |\ntasmātsarvagataṃ brahma nityaṃ yajñe pratiṣṭhitam ||3-15||",
       "translation": "All action originates in the Supreme Spirit, which is Imperishable, and in sacrificial action the all-pervading Spirit is consciously present.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "purpose"
+      ]
     },
     {
       "id": "3.16",
@@ -1718,8 +1969,12 @@
       "transliteration": "evaṃ pravartitaṃ cakraṃ nānuvartayatīha yaḥ |\naghāyurindriyārāmo moghaṃ pārtha sa jīvati ||3-16||",
       "translation": "Thus he who does not help the revolving wheel of sacrifice, but instead leads a sinful life, rejoicing in the gratification of his senses, O Arjuna, he breathes in vain.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "purpose",
+        "self-control",
+        "karma-duty"
+      ]
     },
     {
       "id": "3.17",
@@ -1730,8 +1985,12 @@
       "transliteration": "yastvātmaratireva syādātmatṛptaśca mānavaḥ |\nātmanyeva ca santuṣṭastasya kāryaṃ na vidyate ||3-17||",
       "translation": "On the other hand, the soul who meditates on the Self is content to serve the Self and rests satisfied within the Self; there remains nothing more for him to accomplish.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "3.18",
@@ -1742,8 +2001,12 @@
       "transliteration": "naiva tasya kṛtenārtho nākṛteneha kaścana |\nna cāsya sarvabhūteṣu kaścidarthavyapāśrayaḥ ||3-18||",
       "translation": "He has nothing to gain by the performance or non-performance of action. His welfare depends not on any contribution that an earthly creature can make.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "attachment"
+      ]
     },
     {
       "id": "3.19",
@@ -1770,8 +2033,12 @@
       "transliteration": "karmaṇaiva hi saṃsiddhimāsthitā janakādayaḥ |\nlokasaṃgrahamevāpi sampaśyankartumarhasi ||3-20||",
       "translation": "King Janaka and others attained perfection through action alone. Even for the sake of enlightening the world, it is thy duty to act;",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "relationships"
+      ]
     },
     {
       "id": "3.21",
@@ -1798,8 +2065,12 @@
       "transliteration": "na me pārthāsti kartavyaṃ triṣu lokeṣu kiñcana |\nnānavāptamavāptavyaṃ varta eva ca karmaṇi ||3-22||",
       "translation": "There is nothing in this universe, O Arjuna, that I am compelled to do, nor anything for Me to attain; yet I am persistently active.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "3.23",
@@ -1810,8 +2081,12 @@
       "transliteration": "yadi hyahaṃ na varteyaṃ jātu karmaṇyatandritaḥ |\nmama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ ||3-23||",
       "translation": "For were I not to act without ceasing, O prince, people would be glad to do likewise.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "karma-duty",
+        "purpose"
+      ]
     },
     {
       "id": "3.24",
@@ -1822,8 +2097,12 @@
       "transliteration": "utsīdeyurime lokā na kuryāṃ karma cedaham |\nsaṅkarasya ca kartā syāmupahanyāmimāḥ prajāḥ ||3-24||",
       "translation": "And if I were to refrain from action, the human race would be ruined; I should lead the world to chaos, and destruction would follow.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "purpose"
+      ]
     },
     {
       "id": "3.25",
@@ -1834,8 +2113,12 @@
       "transliteration": "saktāḥ karmaṇyavidvāṃso yathā kurvanti bhārata |\nkuryādvidvāṃstathāsaktaścikīrṣurlokasaṃgraham ||3-25||",
       "translation": "As the ignorant act, because of their fondness for action, so should the wise act without such attachment, fixing their eyes, O Arjuna, only on the welfare of the world.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "attachment"
+      ]
     },
     {
       "id": "3.26",
@@ -1846,8 +2129,12 @@
       "transliteration": "na buddhibhedaṃ janayedajñānāṃ karmasaṅginām |\njoṣayetsarvakarmāṇi vidvānyuktaḥ samācaran ||3-26||",
       "translation": "But a wise man should not perturb the minds of the ignorant, who are attached to action; let him perform his own actions in the right spirit, with concentration on Me, thus inspiring all to do the same.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "patience",
+        "karma-duty"
+      ]
     },
     {
       "id": "3.27",
@@ -1874,8 +2161,12 @@
       "transliteration": "tattvavittu mahābāho guṇakarmavibhāgayoḥ |\nguṇā guṇeṣu vartanta iti matvā na sajjate ||3-28||",
       "translation": "But he, O Mighty One, who understands correctly the relation of the Qualities to action, is not attached to the act for he perceives that it is merely the action and reaction of the Qualities among themselves.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "attachment",
+        "self-control"
+      ]
     },
     {
       "id": "3.29",
@@ -1886,8 +2177,12 @@
       "transliteration": "prakṛterguṇasammūḍhāḥ sajjante guṇakarmasu |\ntānakṛtsnavido mandānkṛtsnavinna vicālayet ||3-29||",
       "translation": "Those who do not understand the Qualities are interested in the act. Still, the wise man who knows the truth should not disturb the mind of him who does not.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "knowledge",
+        "patience"
+      ]
     },
     {
       "id": "3.30",
@@ -1915,8 +2210,12 @@
       "transliteration": "ye me matamidaṃ nityamanutiṣṭhanti mānavāḥ |\nśraddhāvanto'nasūyanto mucyante te'pi karmabhiḥ ||3-31||",
       "translation": "Those who always act in accordance with My precepts, firm in faith and without cavilling, they too are freed from the bondage of action.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "discipline",
+        "inner-peace"
+      ]
     },
     {
       "id": "3.32",
@@ -1927,8 +2226,12 @@
       "transliteration": "ye tvetadabhyasūyanto nānutiṣṭhanti me matam |\nsarvajñānavimūḍhāṃstānviddhi naṣṭānacetasaḥ ||3-32||",
       "translation": "But they who ridicule My word and do not keep it, are ignorant, devoid of wisdom and blind. They seek but their own destruction.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ]
     },
     {
       "id": "3.33",
@@ -1939,8 +2242,12 @@
       "transliteration": "sadṛśaṃ ceṣṭate svasyāḥ prakṛterjñānavānapi |\nprakṛtiṃ yānti bhūtāni nigrahaḥ kiṃ kariṣyati ||3-33||",
       "translation": "Even the wise man acts in character with his nature; indeed, all creatures act according to their natures. What is the use of compulsion then?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "patience",
+        "discipline"
+      ]
     },
     {
       "id": "3.34",
@@ -1983,8 +2290,12 @@
       "transliteration": "arjuna uvāca |\natha kena prayukto'yaṃ pāpaṃ carati pūruṣaḥ |\nanicchannapi vārṣṇeya balādiva niyojitaḥ ||3-36||",
       "translation": "Arjuna asked: My Lord! Tell me, what is it that drives a man to sin, even against his will and as if by compulsion?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "anger",
+        "fear-anxiety"
+      ]
     },
     {
       "id": "3.37",
@@ -2011,8 +2322,12 @@
       "transliteration": "dhūmenāvriyate vahniryathādarśo malena ca |\nyatholbenāvṛto garbhastathā tenedamāvṛtam ||3-38||",
       "translation": "As fire is shrouded in smoke, a mirror by dust and a child by the womb, so is the universe enveloped in desire.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "self-control",
+        "knowledge"
+      ]
     },
     {
       "id": "3.39",
@@ -2023,8 +2338,12 @@
       "transliteration": "āvṛtaṃ jñānametena jñānino nityavairiṇā |\nkāmarūpeṇa kaunteya duṣpūreṇānalena ca ||3-39||",
       "translation": "It is the wise man's constant enemy; it tarnishes the face of wisdom. It is as insatiable as a flame of fire.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "self-control",
+        "discipline"
+      ]
     },
     {
       "id": "3.40",
@@ -2035,8 +2354,12 @@
       "transliteration": "indriyāṇi mano buddhirasyādhiṣṭhānamucyate |\netairvimohayatyeṣa jñānamāvṛtya dehinam ||3-40||",
       "translation": "It works through the senses, the mind and the reason; and with their help destroys wisdom and confounds the soul.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "knowledge",
+        "attachment"
+      ]
     },
     {
       "id": "3.41",
@@ -2063,8 +2386,12 @@
       "transliteration": "indriyāṇi parāṇyāhurindriyebhyaḥ paraṃ manaḥ |\nmanasastu parā buddhiryo buddheḥ paratastu saḥ ||3-42||",
       "translation": "It is said that the senses are powerful. But beyond the senses is the mind, beyond the mind is the intellect, and beyond and greater than intellect is He.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ]
     },
     {
       "id": "3.43",
@@ -2091,8 +2418,12 @@
       "transliteration": "śrībhagavānuvāca |\nimaṃ vivasvate yogaṃ proktavānahamavyayam |\nvivasvānmanave prāha manurikṣvākave'bravīt ||4-1||",
       "translation": "\"Lord Shri Krishna said: This imperishable philosophy I taught to Viwaswana, the founder of the Sun dynasty, Viwaswana gave it to Manu the lawgiver, and Manu to King Ikshwaku!",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ]
     },
     {
       "id": "4.2",
@@ -2103,8 +2434,12 @@
       "transliteration": "evaṃ paramparāprāptamimaṃ rājarṣayo viduḥ |\nsa kāleneha mahatā yogo naṣṭaḥ parantapa ||4-2||",
       "translation": "The Divine Kings knew it, for it was their tradition. Then, after a long time, at last it was forgotten.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "patience",
+        "purpose"
+      ]
     },
     {
       "id": "4.3",
@@ -2115,8 +2450,12 @@
       "transliteration": "sa evāyaṃ mayā te'dya yogaḥ proktaḥ purātanaḥ |\nbhakto'si me sakhā ceti rahasyaṃ hyetaduttamam ||4-3||",
       "translation": "It is the same ancient Path that I have now revealed to thee, since thou are My devotee and My friend. It is the supreme Secret.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "4.4",
@@ -2127,8 +2466,12 @@
       "transliteration": "arjuna uvāca |\naparaṃ bhavato janma paraṃ janma vivasvataḥ |\nkathametadvijānīyāṃ tvamādau proktavāniti ||4-4||",
       "translation": "Arjuna asked: My Lord! Viwaswana was born before Thee; how then canst Thou have revealed it to him?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "patience",
+        "relationships"
+      ]
     },
     {
       "id": "4.5",
@@ -2139,8 +2482,12 @@
       "transliteration": "śrībhagavānuvāca |\nbahūni me vyatītāni janmāni tava cārjuna |\ntānyahaṃ veda sarvāṇi na tvaṃ vettha parantapa ||4-5||",
       "translation": "Lord Shri Krishna replied: I have been born again and again, from time to time; thou too,O Arjuna! My births are known to Me, but thou knowest not thine.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.6",
@@ -2151,8 +2498,12 @@
       "transliteration": "ajo'pi sannavyayātmā bhūtānāmīśvaro'pi san |\nprakṛtiṃ svāmadhiṣṭhāya sambhavāmyātmamāyayā ||4-6||",
       "translation": "have no beginning. Though I am imperishable, as well as Lord of all that exists, yet by My own will and power do I manifest Myself.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.7",
@@ -2178,8 +2529,12 @@
       "transliteration": "paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām |\ndharmasaṃsthāpanārthāya sambhavāmi yuge yuge ||4-8||",
       "translation": "To protect the righteous, to destroy the wicked and to establish the kingdom of God, I am reborn from age to age.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "relationships"
+      ]
     },
     {
       "id": "4.9",
@@ -2190,8 +2545,12 @@
       "transliteration": "janma karma ca me divyamevaṃ yo vetti tattvataḥ |\ntyaktvā dehaṃ punarjanma naiti māmeti so'rjuna ||4-9||",
       "translation": "He who realises the divine truth concerning My birth and life is not born again; and when he leaves his body, he becomes one with Me.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.10",
@@ -2202,8 +2561,12 @@
       "transliteration": "vītarāgabhayakrodhā manmayā māmupāśritāḥ |\nbahavo jñānatapasā pūtā madbhāvamāgatāḥ ||4-10||",
       "translation": "Many have merged their existences in Mine, being freed from desire, fear and anger, filled always with Me and purified by the illuminating flame of self-abnegation.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "fear-anxiety",
+        "attachment",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.11",
@@ -2214,8 +2577,12 @@
       "transliteration": "ye yathā māṃ prapadyante tāṃstathaiva bhajāmyaham |\nmama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ ||4-11||",
       "translation": "Howsoever men try to worship Me, so do I welcome them. By whatever path they travel, it leads to Me at last.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "knowledge",
+        "patience"
+      ]
     },
     {
       "id": "4.12",
@@ -2226,8 +2593,12 @@
       "transliteration": "kāṅkṣantaḥ karmaṇāṃ siddhiṃ yajanta iha devatāḥ |\nkṣipraṃ hi mānuṣe loke siddhirbhavati karmajā ||4-12||",
       "translation": "Those who look for success, worship the Powers; and in this world their actions bear immediate fruit.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "success-failure",
+        "attachment",
+        "purpose"
+      ]
     },
     {
       "id": "4.13",
@@ -2238,8 +2609,12 @@
       "transliteration": "cāturvarṇyaṃ mayā sṛṣṭaṃ guṇakarmavibhāgaśaḥ |\ntasya kartāramapi māṃ viddhyakartāramavyayam ||4-13||",
       "translation": "The four divisions of society (the wise, the soldier, the merchant, the labourer) were created by Me, according to the natural distribution of Qualities and instincts. I am the author of them, though I Myself do no action, and am changeless.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "4.14",
@@ -2250,8 +2625,12 @@
       "transliteration": "na māṃ karmāṇi limpanti na me karmaphale spṛhā |\niti māṃ yo'bhijānāti karmabhirna sa badhyate ||4-14||",
       "translation": "My actions do not fetter Me, nor do I desire anything that they can bring. He who thus realises Me is not enslaved by action.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "attachment",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.15",
@@ -2262,8 +2641,12 @@
       "transliteration": "evaṃ jñātvā kṛtaṃ karma pūrvairapi mumukṣubhiḥ |\nkuru karmaiva tasmāttvaṃ pūrvaiḥ pūrvataraṃ kṛtam ||4-15||",
       "translation": "In the light of wisdom, our ancestors, who sought deliverance, performed their acts. Act thou also, as did our fathers of old.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "discipline"
+      ]
     },
     {
       "id": "4.16",
@@ -2274,8 +2657,12 @@
       "transliteration": "kiṃ karma kimakarmeti kavayo'pyatra mohitāḥ |\ntatte karma pravakṣyāmi yajjñātvā mokṣyase'śubhāt ||4-16||",
       "translation": "What is action and what is inaction? It is a question which has bewildered the wise. But I will declare unto thee the philosophy of action, and knowing it, thou shalt be free from evil.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ]
     },
     {
       "id": "4.17",
@@ -2286,8 +2673,12 @@
       "transliteration": "karmaṇo hyapi boddhavyaṃ boddhavyaṃ ca vikarmaṇaḥ |\nakarmaṇaśca boddhavyaṃ gahanā karmaṇo gatiḥ ||4-17||",
       "translation": "It is necessary to consider what is right action, what is wrong action, and what is inaction, for mysterious is the law of action.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "discipline",
+        "self-control"
+      ]
     },
     {
       "id": "4.18",
@@ -2313,8 +2704,12 @@
       "transliteration": "yasya sarve samārambhāḥ kāmasaṅkalpavarjitāḥ |\njñānāgnidagdhakarmāṇaṃ tamāhuḥ paṇḍitaṃ budhāḥ ||4-19||",
       "translation": "The wise call him a sage, for whatever he undertakes is free from the motive of desire, and his deeds are purified by the fire of Wisdom.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "knowledge",
+        "karma-duty"
+      ]
     },
     {
       "id": "4.20",
@@ -2325,8 +2720,12 @@
       "transliteration": "tyaktvā karmaphalāsaṅgaṃ nityatṛpto nirāśrayaḥ |\nkarmaṇyabhipravṛtto'pi naiva kiñcitkaroti saḥ ||4-20||",
       "translation": "Having surrendered all claim to the results of his actions, always contented and independent, in reality he does nothing, even though he is apparently acting.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "karma-duty"
+      ]
     },
     {
       "id": "4.21",
@@ -2337,8 +2736,12 @@
       "transliteration": "nirāśīryatacittātmā tyaktasarvaparigrahaḥ |\nśārīraṃ kevalaṃ karma kurvannāpnoti kilbiṣam ||4-21||",
       "translation": "Expecting nothing, his mind and personality controlled, without greed, doing bodily actions only; though he acts, yet he remains untainted.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "attachment",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.22",
@@ -2365,8 +2768,12 @@
       "transliteration": "gatasaṅgasya muktasya jñānāvasthitacetasaḥ |\nyajñāyācarataḥ karma samagraṃ pravilīyate ||4-23||",
       "translation": "He who is without attachment, free, his mind centered in wisdom, his actions, being done as a sacrifice, leave no trace behind.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "4.24",
@@ -2377,8 +2784,12 @@
       "transliteration": "brahmārpaṇaṃ brahma havirbrahmāgnau brahmaṇā hutam |\nbrahmaiva tena gantavyaṃ brahmakarmasamādhinā ||4-24||",
       "translation": "For him, the sacrifice itself is the Spirit; the Spirit and the oblation are one; it is the Spirit Itself which is sacrificed in Its own fire, and the man even in action is united with God, since while performing his act, his mind never ceases to be fixed on Him.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.25",
@@ -2389,8 +2800,12 @@
       "transliteration": "daivamevāpare yajñaṃ yoginaḥ paryupāsate |\nbrahmāgnāvapare yajñaṃ yajñenaivopajuhvati ||4-25||",
       "translation": "Some sages sacrifice to the Powers; others offer themselves on the alter of the Eternal.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "relationships"
+      ]
     },
     {
       "id": "4.26",
@@ -2401,8 +2816,12 @@
       "transliteration": "śrotrādīnīndriyāṇyanye saṃyamāgniṣu juhvati |\nśabdādīnviṣayānanya indriyāgniṣu juhvati ||4-26||",
       "translation": "Some sacrifice their physical senses in the fire of self-control; others offer up their contact with external objects in the sacrificial fire of their senses.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "attachment",
+        "discipline"
+      ]
     },
     {
       "id": "4.27",
@@ -2413,8 +2832,12 @@
       "transliteration": "sarvāṇīndriyakarmāṇi prāṇakarmāṇi cāpare |\nātmasaṃyamayogāgnau juhvati jñānadīpite ||4-27||",
       "translation": "Other again sacrifice their activities and their vitality in the Spiritual fire of self-abnegation, kindled by wisdom.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "knowledge",
+        "discipline"
+      ]
     },
     {
       "id": "4.28",
@@ -2425,8 +2848,12 @@
       "transliteration": "dravyayajñāstapoyajñā yogayajñāstathāpare |\nsvādhyāyajñānayajñāśca yatayaḥ saṃśitavratāḥ ||4-28||",
       "translation": "And yet others offer as their sacrifice wealth, austerities and meditation. Monks wedded to their vows renounce their scriptural learning and even their spiritual powers.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "discipline",
+        "karma-duty",
+        "patience"
+      ]
     },
     {
       "id": "4.29",
@@ -2437,8 +2864,12 @@
       "transliteration": "apāne juhvati prāṇaṃ prāṇe'pānaṃ tathāpare |\nprāṇāpānagatī ruddhvā prāṇāyāmaparāyaṇāḥ ||4-29||",
       "translation": "There are some who practise control of the Vital Energy and govern the subtle forces of Prana and Apana, thereby sacrificing their Prana unto Apana, or their Apana unto Prana.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "discipline",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.30",
@@ -2449,8 +2880,12 @@
       "transliteration": "apare niyatāhārāḥ prāṇānprāṇeṣu juhvati |\nsarve'pyete yajñavido yajñakṣapitakalmaṣāḥ ||4-30||",
       "translation": "Others, controlling their diet, sacrifice their worldly life to the spiritual fire. All understand the principal of sacrifice, and by its means their sins are washed away.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.31",
@@ -2461,8 +2896,12 @@
       "transliteration": "yajñaśiṣṭāmṛtabhujo yānti brahma sanātanam |\nnāyaṃ loko'styayajñasya kuto'nyaḥ kurusattama ||4-31||",
       "translation": "Tasting the nectar of immortality, as the reward of sacrifice, they reach the Eternal. This world is not for those who refuse to sacrifice; much less the other world.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "purpose",
+        "relationships",
+        "attachment"
+      ]
     },
     {
       "id": "4.32",
@@ -2473,8 +2912,12 @@
       "transliteration": "evaṃ bahuvidhā yajñā vitatā brahmaṇo mukhe |\nkarmajānviddhi tānsarvānevaṃ jñātvā vimokṣyase ||4-32||",
       "translation": "In this way other sacrifices too may be undergone for the Spirit's sake. Know thou that they all depend on action. Knowing this, thou shalt be free.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "4.33",
@@ -2485,8 +2928,12 @@
       "transliteration": "śreyāndravyamayādyajñājjñānayajñaḥ parantapa |\nsarvaṃ karmākhilaṃ pārtha jñāne parisamāpyate ||4-33||",
       "translation": "The sacrifice of knowledge, O terror of your foes! is superior to the sacrifice of wealth; for action, O son of Pṛthā! is wholly and entirely comprehended in knowledge.",
       "sourceId": "telang",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "karma-duty"
+      ]
     },
     {
       "id": "4.34",
@@ -2513,8 +2960,12 @@
       "transliteration": "yajjñātvā na punarmohamevaṃ yāsyasi pāṇḍava |\nyena bhūtānyaśeṣeṇa drakṣyasyātmanyatho mayi (var aśeṣāṇi) ||4-35||",
       "translation": "Having known That, thou shalt never again be confounded; and, O Arjuna, by the power of that wisdom, thou shalt see all these people as if they were thine own Self, and therefore as Me.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "relationships",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.36",
@@ -2525,8 +2976,12 @@
       "transliteration": "api cedasi pāpebhyaḥ sarvebhyaḥ pāpakṛttamaḥ |\nsarvaṃ jñānaplavenaiva vṛjinaṃ santariṣyasi ||4-36||",
       "translation": "Be thou the greatest of sinners, yet thou shalt cross over all sin by the ferryboat of wisdom.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.37",
@@ -2537,8 +2992,12 @@
       "transliteration": "yathaidhāṃsi samiddho'gnirbhasmasātkurute'rjuna |\njñānāgniḥ sarvakarmāṇi bhasmasātkurute tathā ||4-37||",
       "translation": "As the kindled fire consumes the fuel, so, O Arjuna, in the flame of wisdom the embers of action are burnt to ashes.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "discipline",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.38",
@@ -2564,8 +3023,12 @@
       "transliteration": "śraddhāvām̐llabhate jñānaṃ tatparaḥ saṃyatendriyaḥ |\njñānaṃ labdhvā parāṃ śāntimacireṇādhigacchati ||4-39||",
       "translation": "He who is full of faith attains wisdom, and he too who can control his senses, having attained that wisdom, he shall ere long attain Supreme Peace.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "patience"
+      ]
     },
     {
       "id": "4.40",
@@ -2576,8 +3039,12 @@
       "transliteration": "ajñaścāśraddadhānaśca saṃśayātmā vinaśyati |\nnāyaṃ loko'sti na paro na sukhaṃ saṃśayātmanaḥ ||4-40||",
       "translation": "But the ignorant man, and he who has no faith, and the sceptic are lost. Neither in this world nor elsewhere is there any happiness in store for him who always doubts.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.41",
@@ -2588,8 +3055,12 @@
       "transliteration": "yogasaṃnyastakarmāṇaṃ jñānasañchinnasaṃśayam |\nātmavantaṃ na karmāṇi nibadhnanti dhanañjaya ||4-41||",
       "translation": "But the man who has renounced his action for meditation, who has cleft his doubt in twain by the sword of wisdom, who remains always enthroned in his Self, is not bound by his acts.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "inner-peace"
+      ]
     },
     {
       "id": "4.42",
@@ -2600,8 +3071,12 @@
       "transliteration": "tasmādajñānasambhūtaṃ hṛtsthaṃ jñānāsinātmanaḥ |\nchittvainaṃ saṃśayaṃ yogamātiṣṭhottiṣṭha bhārata ||4-42||",
       "translation": "Therefore, cleaving asunder with the sword of wisdom the doubts of the heart, which thine own ignorance has engendered, follow the Path of Wisdom and arise!\"",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ]
     },
     {
       "id": "5.1",
@@ -5923,8 +6398,12 @@
       "transliteration": "arjuna uvāca |\nevaṃ satatayuktā ye bhaktāstvāṃ paryupāsate |\nye cāpyakṣaramavyaktaṃ teṣāṃ ke yogavittamāḥ ||12-1||",
       "translation": "\"Arjuna asked: My Lord! Which are the better devotees who worship Thee, those who try to know Thee as a Personal God, or those who worship Thee as Impersonal and Indestructible?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "relationships"
+      ]
     },
     {
       "id": "12.2",
@@ -5935,8 +6414,12 @@
       "transliteration": "śrībhagavānuvāca |\nmayyāveśya mano ye māṃ nityayuktā upāsate |\nśraddhayā parayopetāḥ te me yuktatamā matāḥ ||12-2||",
       "translation": "Lord Shri Krishna replied: Those who keep their minds fixed on Me, who worship Me always with unwavering faith and concentration; these are the very best.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "discipline",
+        "self-control",
+        "inner-peace"
+      ]
     },
     {
       "id": "12.3",
@@ -5947,8 +6430,12 @@
       "transliteration": "ye tvakṣaramanirdeśyamavyaktaṃ paryupāsate |\nsarvatragamacintyañca kūṭasthamacalandhruvam ||12-3||",
       "translation": "But those who, restraining the whole group of the senses, and with a mind at all times equable, meditate on the Indescribable, indestructible, unperceived principle which is all-pervading, unthinkable, indifferent, immovable, and constant, they, intent on the good of all beings, necessarily attain to me.",
       "sourceId": "telang",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "inner-peace"
+      ]
     },
     {
       "id": "12.4",
@@ -5959,8 +6446,12 @@
       "transliteration": "sanniyamyendriyagrāmaṃ sarvatra samabuddhayaḥ |\nte prāpnuvanti māmeva sarvabhūtahite ratāḥ ||12-4||",
       "translation": "Subduing their senses, viewing all conditions of life with the same eye, and working for the welfare of all beings, assuredly they come to Me.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "relationships",
+        "inner-peace"
+      ]
     },
     {
       "id": "12.5",
@@ -5971,8 +6462,12 @@
       "transliteration": "kleśo'dhikatarasteṣāmavyaktāsaktacetasām |\navyaktā hi gatirduḥkhaṃ dehavadbhiravāpyate ||12-5||",
       "translation": "But they who thus fix their attention on the Absolute and Impersonal encounter greater hardships, for it is difficult for those who possess a body to realise Me as without one.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "patience",
+        "knowledge",
+        "self-control"
+      ]
     },
     {
       "id": "12.6",
@@ -5983,8 +6478,12 @@
       "transliteration": "ye tu sarvāṇi karmāṇi mayi saṃnyasya matparaḥ |\nananyenaiva yogena māṃ dhyāyanta upāsate ||12-6||",
       "translation": "Verily, those who surrender their actions to Me, who muse on Me, worship Me and meditate on Me alone, with no thought save of Me,",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "purpose"
+      ]
     },
     {
       "id": "12.7",
@@ -5995,8 +6494,12 @@
       "transliteration": "teṣāmahaṃ samuddhartā mṛtyusaṃsārasāgarāt |\nbhavāmi nacirātpārtha mayyāveśitacetasām ||12-7||",
       "translation": "O Arjuna! I rescue them from the ocean of life and death, for their minds are fixed on Me.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "relationships",
+        "fear-anxiety"
+      ]
     },
     {
       "id": "12.8",
@@ -6071,8 +6574,12 @@
       "transliteration": "śreyo hi jñānamabhyāsājjñānāddhyānaṃ viśiṣyate |\ndhyānātkarmaphalatyāgastyāgācchāntiranantaram ||12-12||",
       "translation": "Knowledge is superior to blind action, meditation to mere knowledge, renunciation of the fruit of action to meditation, and where there is renunciation peace will follow.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "attachment",
+        "inner-peace"
+      ]
     },
     {
       "id": "12.13",
@@ -6132,8 +6639,12 @@
       "transliteration": "anapekṣaḥ śucirdakṣa udāsīno gatavyathaḥ |\nsarvārambhaparityāgī yo madbhaktaḥ sa me priyaḥ ||12-16||",
       "translation": "He who expects nothing, who is pure, watchful, indifferent, unruffled, and who renounces all initiative, such a one is My beloved.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "self-control",
+        "inner-peace"
+      ]
     },
     {
       "id": "12.17",
@@ -6144,8 +6655,12 @@
       "transliteration": "yo na hṛṣyati na dveṣṭi na śocati na kāṅkṣati |\nśubhāśubhaparityāgī bhaktimānyaḥ sa me priyaḥ ||12-17||",
       "translation": "He who is beyond joy and hate, who neither laments nor desires, to whom good and evil fortunes are the same, such a one is My beloved.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "anger",
+        "attachment"
+      ]
     },
     {
       "id": "12.18",
@@ -6188,8 +6703,12 @@
       "transliteration": "ye tu dharmyāmṛtamidaṃ yathoktaṃ paryupāsate |\nśraddadhānā matparamā bhaktāste'tīva me priyāḥ ||12-20||",
       "translation": "Verily those who love the spiritual wisdom as I have taught, whose faith never fails, and who concentrate their whole nature on Me, they indeed are My most beloved.\"",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "13.1",
@@ -6953,8 +7472,12 @@
       "transliteration": "śrībhagavānuvāca |\nūrdhvamūlamadhaḥśākhamaśvatthaṃ prāhuravyayam |\nchandāṃsi yasya parṇāni yastaṃ veda sa vedavit ||15-1||",
       "translation": "\"Lord Shri Krishna continued: This phenomenal creation, which is both ephemeral and eternal, is like a tree, but having its seed above in the Highest and its ramifications on this earth below. The scriptures are its leaves, and he who understands this, knows.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "15.2",
@@ -6965,8 +7488,12 @@
       "transliteration": "adhaścordhvaṃ prasṛtāstasya śākhā\nguṇapravṛddhā viṣayapravālāḥ |\nadhaśca mūlānyanusantatāni\nkarmānubandhīni manuṣyaloke ||15-2||",
       "translation": "Its branches shoot upwards and downwards, deriving their nourishment from the Qualities; its buds are the objects of sense; and its roots, which follow the Law causing man's regeneration and degeneration, pierce downwards into the soil.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "self-control",
+        "knowledge"
+      ]
     },
     {
       "id": "15.3",
@@ -6977,8 +7504,12 @@
       "transliteration": "na rūpamasyeha tathopalabhyate\nnānto na cādirna ca sampratiṣṭhā |\naśvatthamenaṃ suvirūḍhamūlaṃ\nasaṅgaśastreṇa dṛḍhena chittvā ||15-3||",
       "translation": "In this world its true form is not known, neither its origin nor its end, and its strength is not understood., until the tree with its roots striking deep into the earth is hewn down by the sharp axe of non-attachment.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "patience",
+        "discipline"
+      ]
     },
     {
       "id": "15.4",
@@ -6989,8 +7520,12 @@
       "transliteration": "tataḥ padaṃ tatparimārgitavyaṃ\nyasmingatā na nivartanti bhūyaḥ |\ntameva cādyaṃ puruṣaṃ prapadye |\nyataḥ pravṛttiḥ prasṛtā purāṇī ||15-4||",
       "translation": "Beyond lies the Path, from which, when found, there is no return. This is the Primal God from whence this ancient creation has sprung.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "purpose",
+        "knowledge",
+        "inner-peace"
+      ]
     },
     {
       "id": "15.5",
@@ -7018,8 +7553,12 @@
       "transliteration": "na tadbhāsayate sūryo na śaśāṅko na pāvakaḥ |\nyadgatvā na nivartante taddhāma paramaṃ mama ||15-6||",
       "translation": "Neither sun, moon, nor fire shines there. Those who go thither never come back. For, O Arjuna, that is my Celestial Home!",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "15.7",
@@ -7030,8 +7569,12 @@
       "transliteration": "mamaivāṃśo jīvaloke jīvabhūtaḥ sanātanaḥ |\nmanaḥṣaṣṭhānīndriyāṇi prakṛtisthāni karṣati ||15-7||",
       "translation": "It is only a very small part of My Eternal Self, which is the life of the universe, drawing round itself the six senses, the mind the last, which have their source in Nature.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ]
     },
     {
       "id": "15.8",
@@ -7042,8 +7585,12 @@
       "transliteration": "śarīraṃ yadavāpnoti yaccāpyutkrāmatīśvaraḥ |\ngṛhītvaitāni saṃyāti vāyurgandhānivāśayāt ||15-8||",
       "translation": "When the Supreme Lord enters a body or leaves it, He gathers these senses together and travels on with them, as the wind gathers perfume while passing through the flowers.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "knowledge"
+      ]
     },
     {
       "id": "15.9",
@@ -7054,8 +7601,12 @@
       "transliteration": "śrotraṃ cakṣuḥ sparśanaṃ ca rasanaṃ ghrāṇameva ca |\nadhiṣṭhāya manaścāyaṃ viṣayānupasevate ||15-9||",
       "translation": "He is the perception of the ear, the eye, the touch, the taste and the smell, yea and of the mind also; and the enjoyment the things which they perceive is also His.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "knowledge",
+        "inner-peace"
+      ]
     },
     {
       "id": "15.10",
@@ -7066,8 +7617,12 @@
       "transliteration": "utkrāmantaṃ sthitaṃ vāpi bhuñjānaṃ vā guṇānvitam |\nvimūḍhā nānupaśyanti paśyanti jñānacakṣuṣaḥ ||15-10||",
       "translation": "The ignorant do not see that it is He Who is present in life and Who departs at death or even that it is He Who enjoys pleasure through the Qualities. Only the eye of wisdom sees.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "self-control",
+        "patience"
+      ]
     },
     {
       "id": "15.11",
@@ -7078,8 +7633,12 @@
       "transliteration": "yatanto yoginaścainaṃ paśyantyātmanyavasthitam |\nyatanto'pyakṛtātmāno nainaṃ paśyantyacetasaḥ ||15-11||",
       "translation": "The saints with great effort find Him within themselves; but not the unintelligent, who in spite of every effort cannot control their minds.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "discipline",
+        "patience",
+        "self-control"
+      ]
     },
     {
       "id": "15.12",
@@ -7090,8 +7649,12 @@
       "transliteration": "yadādityagataṃ tejo jagadbhāsayate'khilam |\nyaccandramasi yaccāgnau tattejo viddhi māmakam ||15-12||",
       "translation": "Remember that the Light which, proceeding from the sun, illumines the whole world, and the Light which is in the moon, and That which is in the fire also, all are born of Me.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ]
     },
     {
       "id": "15.13",
@@ -7102,8 +7665,12 @@
       "transliteration": "gāmāviśya ca bhūtāni dhārayāmyahamojasā |\npuṣṇāmi cauṣadhīḥ sarvāḥ somo bhūtvā rasātmakaḥ ||15-13||",
       "translation": "1 enter this world and animate all My creatures with My vitality; and by My cool moonbeams I nourish the plants.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "relationships",
+        "purpose"
+      ]
     },
     {
       "id": "15.14",
@@ -7114,8 +7681,12 @@
       "transliteration": "ahaṃ vaiśvānaro bhūtvā prāṇināṃ dehamāśritaḥ |\nprāṇāpānasamāyuktaḥ pacāmyannaṃ caturvidham ||15-14||",
       "translation": "Becoming the fire of life, I pass into their bodies and, uniting with the vital streams of Prana and Apana, I digest the various kinds of food.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "self-control",
+        "knowledge"
+      ]
     },
     {
       "id": "15.15",
@@ -7142,8 +7713,12 @@
       "transliteration": "dvāvimau puruṣau loke kṣaraścākṣara eva ca |\nkṣaraḥ sarvāṇi bhūtāni kūṭastho'kṣara ucyate ||15-16||",
       "translation": "There are two aspects in Nature: the perishable and the imperishable. All life in this world belongs to the former, the unchanging element belongs to the latter.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ]
     },
     {
       "id": "15.17",
@@ -7154,8 +7729,12 @@
       "transliteration": "uttamaḥ puruṣastvanyaḥ paramātmetyudhāhṛtaḥ |\nyo lokatrayamāviśya bibhartyavyaya īśvaraḥ ||15-17||",
       "translation": "But higher than all am I, the Supreme God, the Absolute Self, the Eternal Lord, Who pervades the worlds and upholds them all.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "15.18",
@@ -7166,8 +7745,12 @@
       "transliteration": "yasmātkṣaramatīto'hamakṣarādapi cottamaḥ |\nato'smi loke vede ca prathitaḥ puruṣottamaḥ ||15-18||",
       "translation": "Beyond comparison of the Eternal with the non-eternal am I, Who am called by scriptures and sages the Supreme Personality, the Highest God.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "15.19",
@@ -7178,8 +7761,12 @@
       "transliteration": "yo māmevamasammūḍho jānāti puruṣottamam |\nsa sarvavidbhajati māṃ sarvabhāvena bhārata ||15-19||",
       "translation": "He who with unclouded vision sees Me as the Lord-God, knows all there is to be known, and always shall worship Me with his whole heart.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "relationships",
+        "purpose"
+      ]
     },
     {
       "id": "15.20",
@@ -7190,8 +7777,12 @@
       "transliteration": "iti guhyatamaṃ śāstramidamuktaṃ mayānagha |\netadbuddhvā buddhimānsyātkṛtakṛtyaśca bhārata ||15-20||",
       "translation": "Thus, O Sinless One, I have revealed to thee this most mystic knowledge. He who understands gains wisdom and attains the consummation of life.\"",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ]
     },
     {
       "id": "16.1",

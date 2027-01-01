@@ -15,7 +15,7 @@ import { SafetyCard } from '../components/SafetyCard';
 import { CardSkeleton, ErrorState } from '../components/States';
 import { ThemeBadge, ThemeMedallion } from '../components/ThemeIcon';
 import { VerseCard } from '../components/VerseCard';
-import { getTheme, themes } from '../services/data';
+import { curatedVerseIds, getTheme, themes } from '../services/data';
 import { detectCrisis, findGuidance } from '../services/verseMatching';
 import { useVerseIndex } from '../hooks/useData';
 import { pageTitle, usePageMeta } from '../hooks/usePageMeta';
@@ -393,7 +393,8 @@ export default function Guidance() {
                 <div className="mt-6 rounded-2xl border border-line bg-surface/60 p-5 text-sm leading-relaxed text-ink-soft">
                   <p>
                     <span className="font-semibold text-ink">How these were chosen.</span> Sāra compares your
-                    words with hand-written theme keyword lists and ranks a fixed set of 108 curated verses.
+                    words with hand-written theme keyword lists and ranks a fixed set of {curatedVerseIds.length}{' '}
+                    curated verses.
                     It is deterministic — the same words always give the same verses. No AI model is
                     involved.{' '}
                     <Link to="/about#how-guidance-works" className={proseLink}>

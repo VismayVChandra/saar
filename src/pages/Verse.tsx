@@ -17,6 +17,7 @@ import { ThemeBadge } from '../components/ThemeIcon';
 import {
   CHAPTER_VERSE_COUNTS,
   chapterIntroById,
+  curatedVerseIds,
   getSpeaker,
   getTheme,
   getVerseOverlay,
@@ -367,7 +368,7 @@ export default function Verse() {
                 No reflection for this verse yet
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-                Sāra includes original modern reflections for 108 of the 700 verses. This verse is shown in
+                Sāra includes original modern reflections for {curatedVerseIds.length} of the 700 verses. This verse is shown in
                 full with the Sanskrit, its transliteration and a public-domain translation, but its editors
                 have not written a reflection or practice for it — and they would rather leave the space
                 empty than pad it with filler.

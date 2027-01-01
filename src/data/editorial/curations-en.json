@@ -4,542 +4,2297 @@
   "note": "Editorial explanations and practical reflections written for Sāra. They are modern interpretations, not scripture, and are kept separate from the Sanskrit and the public-domain translations.",
   "entries": {
     "1.29": {
-      "themes": ["fear-anxiety", "self-control", "inner-peace"],
+      "themes": [
+        "fear-anxiety",
+        "self-control",
+        "inner-peace"
+      ],
       "explanation": "Arjuna describes his body's reaction to the crisis: his limbs give way, his mouth is parched, his hair stands on end. The Gita lets fear and grief show themselves in the body before any teaching begins. Trembling is not failure; it is often where honest reflection starts.",
       "application": "When anxiety shows up in your body, name what is happening without judging it. Breathe slowly, ground yourself, and only then decide the next small step."
     },
     "1.47": {
-      "themes": ["inner-peace", "fear-anxiety"],
+      "themes": [
+        "inner-peace",
+        "fear-anxiety"
+      ],
       "explanation": "Arjuna drops his bow and sinks into the chariot seat, overwhelmed by grief. The scene is a portrait of despair that has not yet found words. Yet this collapse becomes the doorway to the whole dialogue: he stays, and help arrives.",
       "application": "You do not have to fix everything while you are shaking. Let someone trustworthy sit with you in the lowest moment; clarity often comes after rest, not before."
     },
+    "2.1": {
+      "themes": [
+        "fear-anxiety",
+        "inner-peace",
+        "relationships"
+      ],
+      "explanation": "Sanjaya sees Arjuna weeping, his eyes blurred and his whole bearing sunk in despair. Before any philosophy is offered, the poem lets grief be visible and lets someone stay near him.",
+      "application": "When you are overwhelmed, let one trusted person see it. You do not have to turn your pain into an argument before asking for company."
+    },
+    "2.2": {
+      "themes": [
+        "fear-anxiety",
+        "discipline",
+        "self-control"
+      ],
+      "explanation": "Krishna's first response is a question: where did this collapse come from at the very moment courage was needed? He names the weakness without making it Arjuna's identity.",
+      "application": "When fear takes over, describe it as a state that has arrived, not as who you are. Naming it honestly is the first step toward steadying yourself."
+    },
+    "2.3": {
+      "themes": [
+        "fear-anxiety",
+        "discipline",
+        "purpose"
+      ],
+      "explanation": "Krishna calls Arjuna to stop yielding to the heaviness and to stand up. Reasons will come later; the immediate task is to stop agreeing with the collapse.",
+      "application": "When paralysis sets in, do one small physical thing that marks a beginning: stand, breathe, open the document, make the call. Action can follow action."
+    },
+    "2.4": {
+      "themes": [
+        "relationships",
+        "karma-duty",
+        "fear-anxiety"
+      ],
+      "explanation": "Arjuna cannot imagine shooting Bhishma and Drona, the elders and teacher he reveres. His protest comes from real loyalty, not from cowardice.",
+      "application": "When duty conflicts with love or gratitude, say so plainly instead of pretending the choice is simple. Honest naming is better than cold certainty."
+    },
+    "2.5": {
+      "themes": [
+        "relationships",
+        "karma-duty",
+        "attachment"
+      ],
+      "explanation": "Arjuna would rather live on alms than enjoy a kingdom bought with his teachers' blood. He is measuring success by what it would cost his soul.",
+      "application": "Before chasing a prize, ask what you would have to become to enjoy it. Some gains are not worth the guilt they carry."
+    },
+    "2.6": {
+      "themes": [
+        "fear-anxiety",
+        "success-failure",
+        "purpose"
+      ],
+      "explanation": "Arjuna admits he cannot tell which outcome is better, because both victory and defeat feel unbearable. When every option looks like loss, the frame itself may be too narrow.",
+      "application": "If every choice seems to cost too much, stop forcing a quick answer. Seek a wider view or wise counsel before deciding."
+    },
     "2.7": {
-      "themes": ["purpose", "knowledge", "fear-anxiety"],
+      "themes": [
+        "purpose",
+        "knowledge",
+        "fear-anxiety"
+      ],
       "explanation": "Arjuna admits that his heart is heavy and his mind is confused about what is right. Then he does something decisive: he asks for guidance and accepts Krishna as his teacher. Wisdom begins not in having answers, but in honestly saying, ‘I do not know.’",
       "application": "When you feel stuck, write down what you are actually confused about, then seek out a wise, trustworthy person and ask a direct question. Asking for help is a strength, not a defeat."
     },
+    "2.8": {
+      "themes": [
+        "inner-peace",
+        "success-failure",
+        "fear-anxiety"
+      ],
+      "explanation": "Even rulership of the earth or heaven would not quiet Arjuna's anguish. His words reveal that the problem is deeper than any reward can reach.",
+      "application": "Do not ask a promotion, purchase, or achievement to cure an inner ache. Address the root of the pain instead of bargaining with its symptoms."
+    },
+    "2.9": {
+      "themes": [
+        "inner-peace",
+        "purpose",
+        "discipline"
+      ],
+      "explanation": "Arjuna declares that he will not fight and then falls silent. The battlefield around him is loud, but inside he has reached a stopping point where teaching can begin.",
+      "application": "Notice the difference between a quiet pause and a closed mind. Let silence make room for listening, not just for repeating your decision."
+    },
+    "2.10": {
+      "themes": [
+        "inner-peace",
+        "relationships",
+        "knowledge"
+      ],
+      "explanation": "Krishna looks at the despondent Arjuna with a calm smile and begins to speak. His steadiness is not mockery; it is the presence of someone who can see clearly without being pulled under.",
+      "application": "When someone you care about is drowning in distress, stay calm and kind. Your steadiness can give them room to breathe."
+    },
+    "2.11": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "attachment"
+      ],
+      "explanation": "Krishna asks why Arjuna grieves as if wisdom and sorrow could comfortably coexist. The correction is not to feel nothing, but to see what has really been lost.",
+      "application": "Separate genuine love and sadness from the demand that things should not change. Ask what you are actually mourning before you act from it."
+    },
+    "2.12": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ],
+      "explanation": "Krishna points to something in himself, Arjuna, and the gathered kings that existed before this moment and will outlast it. A person is not exhausted by one body's span.",
+      "application": "When a single season feels like your whole identity, remember that your life is larger than this role, body, or crisis."
+    },
     "2.13": {
-      "themes": ["knowledge", "patience", "fear-anxiety"],
+      "themes": [
+        "knowledge",
+        "patience",
+        "fear-anxiety"
+      ],
       "explanation": "The body passes through childhood, youth and old age, while the Self within remains the same witness through every change. Krishna uses this everyday observation to point to continuity beyond the body. Change is not proof that everything is lost; it is the way life carries us forward.",
       "application": "When a phase of life ends — a role, a place, a version of yourself — remind yourself that you are not only the change. Let the awareness that observes the change become your steady point."
     },
     "2.14": {
-      "themes": ["patience", "fear-anxiety", "inner-peace"],
+      "themes": [
+        "patience",
+        "fear-anxiety",
+        "inner-peace"
+      ],
       "explanation": "Pleasure and pain, heat and cold, come and go. Krishna calls them temporary contacts and asks Arjuna to endure them with steadiness. Feelings are real, but they are weather, not climate; they can be felt without being obeyed.",
       "application": "Next time a strong feeling arrives, say to yourself: ‘This is passing through.’ Delay one big decision until the wave has settled, then revisit it."
     },
+    "2.15": {
+      "themes": [
+        "self-control",
+        "inner-peace",
+        "patience"
+      ],
+      "explanation": "The person who meets pleasure and pain without being knocked off balance is called steady and fit for the deathless. Both are still felt; neither is allowed to rule.",
+      "application": "Practise staying even through small swings of praise and frustration. Little steadinesses prepare you for larger ones."
+    },
+    "2.16": {
+      "themes": [
+        "knowledge",
+        "inner-peace"
+      ],
+      "explanation": "Krishna distinguishes what is real and enduring from what only appears and passes. This is not a denial of loss, but a refusal to treat the changing as the whole of reality.",
+      "application": "When a worry grips you, ask what part of this situation is passing and what part is enduring. Let that question steady your next step."
+    },
+    "2.17": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "fear-anxiety"
+      ],
+      "explanation": "The indestructible reality pervades everything and has no outside where it could be destroyed. Knowing this changes what we think can finally be taken from us.",
+      "application": "In moments of fear, pause and remember that the deepest life in you is not fragile the way possessions and status are."
+    },
+    "2.18": {
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "The bodies that carry that indestructible presence are finite, and Krishna tells Arjuna to do his duty on that basis. Fear of death cannot be used as an excuse to abandon responsibility.",
+      "application": "Do not let fear of loss stop you from doing the right thing. Let mortality clarify what matters rather than paralyze you."
+    },
+    "2.19": {
+      "themes": [
+        "knowledge",
+        "fear-anxiety",
+        "self-control"
+      ],
+      "explanation": "Krishna closes off two mistakes at once: the Self is neither the killer nor the killed. Neither the ego's pride in acting nor its terror of dying describes what we truly are.",
+      "application": "When you are caught between arrogance and fear, remember that your deepest self is neither the hero nor the victim of the story. Act without claiming the role."
+    },
     "2.20": {
-      "themes": ["knowledge", "fear-anxiety"],
+      "themes": [
+        "knowledge",
+        "fear-anxiety"
+      ],
       "explanation": "The Self is never born and never dies; it is unborn, eternal and ever-enduring. Death belongs to the body, not to the deepest reality in us. Contemplating this frees a person from the grip of fear around loss and endings.",
       "application": "When fear of loss feels overwhelming, sit quietly and remember what in you has remained through every change so far. Let that deeper continuity steady you."
     },
+    "2.21": {
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "inner-peace"
+      ],
+      "explanation": "If the Self is unborn and undecaying, how could one who sees it still think in terms of killing or being killed? The question is meant to loosen the ego's grip on the action, not to excuse cruelty.",
+      "application": "Do the task in front of you without feeding the story that you are its ultimate controller. Responsibility remains, but the panic around it can ease."
+    },
+    "2.22": {
+      "themes": [
+        "knowledge",
+        "attachment",
+        "inner-peace"
+      ],
+      "explanation": "Krishna compares the body to worn-out clothes that are set aside for new ones. The image is homely, not grim: it asks us to notice what wears out and what does not.",
+      "application": "Hold your body and roles with care, but do not mistake them for the whole of who you are. Let change be part of your picture of life."
+    },
+    "2.23": {
+      "themes": [
+        "knowledge",
+        "fear-anxiety",
+        "inner-peace"
+      ],
+      "explanation": "Weapons, fire, water, and wind can harm the body, but Krishna says none of them reaches the Self. He does not pretend these forces are harmless; he separates their reach from the indestructible core.",
+      "application": "When fear of physical or financial harm floods you, take practical precautions while remembering that the deepest self is not reducible to what can be damaged."
+    },
+    "2.24": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ],
+      "explanation": "The Self is described as eternal, all-pervading, steady, unmoving, and ancient. These words widen our sense of the person from a fragile body to a reality that cannot be contained by it.",
+      "application": "Let this wider description steady you when you feel small or disposable. The ground of your life is older and firmer than today's circumstance."
+    },
+    "2.25": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "attachment"
+      ],
+      "explanation": "Krishna calls the Self unmanifest, unthinkable, and unchanging, then concludes that knowing this leaves no ground for grief. Sorrow may still visit, but it no longer rests on the belief that the whole person has been destroyed.",
+      "application": "Grieve what you have lost without treating death or change as the final word about the person. Let the unknown be held with trust rather than despair."
+    },
+    "2.26": {
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ],
+      "explanation": "Even if Arjuna cannot accept the eternal Self and supposes life is only endless birth and death, Krishna says grief is still misplaced. On either view, death belongs to the pattern rather than being an exception.",
+      "application": "If a teaching or comfort feels too big to accept, start where you are. Ask whether your fear is really helped by resisting what you cannot control."
+    },
+    "2.27": {
+      "themes": [
+        "knowledge",
+        "attachment",
+        "inner-peace"
+      ],
+      "explanation": "Birth brings death, and death brings birth; this is the plain pattern of embodied life. Krishna does not say loss is unreal, but asks Arjuna to stop grieving as though the unavoidable were a mistake.",
+      "application": "Let the inevitability of change soften your grip on outcomes. Plan, love, and care for what is here while accepting that nothing stays fixed."
+    },
+    "2.28": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "patience"
+      ],
+      "explanation": "Beings are unseen before they appear, visible for a while, and unseen again. We see only the middle stretch, and that is enough for joy and action without pretending to own the whole story.",
+      "application": "When you feel the need to know the full beginning and end of everything, remember that you are asked to live well in the part you can see."
+    },
+    "2.29": {
+      "themes": [
+        "knowledge",
+        "discipline",
+        "patience"
+      ],
+      "explanation": "People hear of the Self with wonder, speak of it with wonder, and still many do not understand it. Listening and knowing are not the same; understanding deepens only with attention and practice.",
+      "application": "Do not confuse having heard a truth with having absorbed it. Return to the teaching, ask honest questions, and let it slowly shape your life."
+    },
+    "2.30": {
+      "themes": [
+        "knowledge",
+        "fear-anxiety",
+        "inner-peace"
+      ],
+      "explanation": "The one who dwells in every body cannot be killed, and that holds for all the people on both sides. Krishna's conclusion asks Arjuna to stop seeing others as finally destroyable.",
+      "application": "Let respect for the imperishable core in every person shape how you speak and act, even in conflict. You never deal with merely disposable bodies."
+    },
+    "2.31": {
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "discipline"
+      ],
+      "explanation": "Krishna asks Arjuna to look at his own duty as a warrior. Once he has seen that the fight is righteous, his trembling is not wisdom but a failure to act on what he knows.",
+      "application": "Check whether your hesitation comes from conscience or from fear. If you already know the right step, do not let nerves masquerade as moral doubt."
+    },
+    "2.32": {
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "patience"
+      ],
+      "explanation": "A righteous struggle that arrives unsought is described as a rare opening, not a curse. Krishna asks Arjuna to see the crisis as a moment his duty has been waiting for.",
+      "application": "When a hard opportunity appears, ask what it might be inviting you to become. Some duties open doors that comfort would keep closed."
+    },
+    "2.33": {
+      "themes": [
+        "karma-duty",
+        "fear-anxiety",
+        "purpose"
+      ],
+      "explanation": "Krishna warns that abandoning a known duty would cost Arjuna both his integrity and his good name. Walking away is still a choice, and it carries its own weight.",
+      "application": "Do not imagine that avoiding a difficult responsibility leaves you neutral. Name the real cost of withdrawal before you decide."
+    },
+    "2.34": {
+      "themes": [
+        "relationships",
+        "fear-anxiety",
+        "success-failure"
+      ],
+      "explanation": "People will keep repeating the story of a retreat, and for someone who values honor that sting can feel worse than death. Krishna makes Arjuna face the social cost in his own terms.",
+      "application": "Consider how your choice will be told and remembered, not to become a slave to opinion, but to see its full consequence."
+    },
+    "2.35": {
+      "themes": [
+        "relationships",
+        "fear-anxiety",
+        "success-failure"
+      ],
+      "explanation": "The great warriors will read Arjuna's withdrawal as fear rather than principle. The verse shows how a community's code can interpret an action in a way we did not intend.",
+      "application": "Recognize that others will often read your choices through their own values. Act from clarity, and do not be surprised when some misread it."
+    },
+    "2.36": {
+      "themes": [
+        "relationships",
+        "fear-anxiety",
+        "inner-peace"
+      ],
+      "explanation": "Krishna adds that enemies will mock Arjuna's courage. The rhetorical question is meant to stir his sense of honor, not to make gossip the ruler of his life.",
+      "application": "Let criticism wake you up to what you value, but do not hand it the keys to your self-worth. Choose your response carefully."
+    },
+    "2.37": {
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "success-failure"
+      ],
+      "explanation": "Krishna lays both outcomes side by side: death in a righteous cause leads to heaven, while victory brings the kingdom. Neither result is a reason to freeze.",
+      "application": "When a decision matters, consider both success and failure honestly. If both can be met with integrity, you are free to act."
+    },
     "2.38": {
-      "themes": ["success-failure", "inner-peace", "fear-anxiety"],
+      "themes": [
+        "success-failure",
+        "inner-peace",
+        "fear-anxiety"
+      ],
       "explanation": "Krishna tells Arjuna to treat pleasure and pain, gain and loss, victory and defeat with an equal mind, and then to enter the battle. Equanimity is not indifference; it is the freedom to act without being blackmailed by the outcome.",
       "application": "Before a performance, interview or difficult conversation, set your intention on giving your best rather than on winning. Your dignity need not depend on which result arrives."
     },
+    "2.39": {
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "discipline"
+      ],
+      "explanation": "Krishna calls the first teaching the path of knowledge and now announces the path of action. They are not rivals: clear seeing must be yoked to how we live.",
+      "application": "Do not stop at understanding a good idea. Ask how it changes what you do today, and let action complete your insight."
+    },
     "2.40": {
-      "themes": ["patience", "fear-anxiety", "discipline"],
+      "themes": [
+        "patience",
+        "fear-anxiety",
+        "discipline"
+      ],
       "explanation": "On this path, no sincere effort is wasted and no setback destroys what has been gained. Even a little practice gives real protection. This is one of the Gita's most encouraging promises: the work you do on yourself is never lost.",
       "application": "Five honest minutes of practice today counts. When you have fallen off a habit, return with a small step instead of waiting for the perfect restart."
     },
     "2.41": {
-      "themes": ["discipline", "purpose"],
+      "themes": [
+        "discipline",
+        "purpose"
+      ],
       "explanation": "A resolute mind is single-pointed and moves toward one clear aim, while the irresolute mind branches endlessly into distraction. Clarity of purpose is not rigidity; it is the decision to stop letting every passing option pull you apart.",
       "application": "Choose one priority for the day and one for the season. Write it where you will see it, and let smaller choices be judged by whether they serve it."
     },
+    "2.42": {
+      "themes": [
+        "knowledge",
+        "attachment",
+        "discipline"
+      ],
+      "explanation": "People full of desire speak beautifully about scripture and say there is nothing deeper. Krishna does not reject learning; he warns against a mind that thinks its favorite words are the whole truth.",
+      "application": "Enjoy what you have learned, but hold it loosely enough to keep listening. A closed certainty can block deeper understanding."
+    },
+    "2.43": {
+      "themes": [
+        "attachment",
+        "success-failure",
+        "self-control"
+      ],
+      "explanation": "Desire-driven religion multiplies elaborate rites to gain pleasure and power, and its fruit is further rebirth. The problem is not ritual itself but the craving that turns it into a bargain.",
+      "application": "Check whether your practices are aimed only at getting something. Let them also train your character and loosen your grip on results."
+    },
+    "2.44": {
+      "themes": [
+        "self-control",
+        "discipline",
+        "attachment"
+      ],
+      "explanation": "When the mind is absorbed in pleasure and power, it cannot gather into steady discrimination. Attention has been captured, and a captured mind cannot see clearly.",
+      "application": "Notice what has captured your attention today. Reduce one source of noise so your mind has room to settle on what matters."
+    },
+    "2.45": {
+      "themes": [
+        "inner-peace",
+        "self-control",
+        "knowledge"
+      ],
+      "explanation": "Krishna tells Arjuna to rise beyond the three guṇas, the pairs of opposites, and restless anxiety, and to stand firm in the Self. The instruction describes a person rather than a theory.",
+      "application": "When praise and blame or comfort and discomfort pull you back and forth, return to a steadier centre. Let your values outlast your moods."
+    },
+    "2.46": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ],
+      "explanation": "A person who has found water everywhere does not depend on one well alone. Likewise, one who knows the Self can draw the truth from any scripture without clinging to one vessel.",
+      "application": "Learn from many sources without making any single one an idol. Focus on the living truth the words point toward."
+    },
     "2.47": {
-      "themes": ["karma-duty", "discipline", "success-failure"],
+      "themes": [
+        "karma-duty",
+        "discipline",
+        "success-failure"
+      ],
       "explanation": "Krishna gives Arjuna the heart of karma yoga: you have a right to your actions, not to their fruits. Do not let the result be your motive, and do not let it make you withdraw from action. Effort is yours; outcomes are shaped by many forces beyond you.",
       "application": "Before you begin a task, separate your part from the part you cannot control. Give your full attention to the first, then release the second. This is not less ambition; it is cleaner effort."
     },
     "2.48": {
-      "themes": ["karma-duty", "success-failure", "inner-peace", "discipline"],
+      "themes": [
+        "karma-duty",
+        "success-failure",
+        "inner-peace",
+        "discipline"
+      ],
       "explanation": "Act with your mind steady, letting go of attachment and treating success and failure with the same calm. This evenness of mind is what Krishna calls yoga. Equanimity lets you bring your whole self to the work without being consumed by it.",
       "application": "When you notice yourself rehearsing the outcome, return your attention to the next action in front of you. Calm focus is a skill you can practise in small, ordinary moments."
     },
+    "2.49": {
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "attachment"
+      ],
+      "explanation": "Action done merely for a reward is lower than action rooted in clear understanding. Krishna asks Arjuna to take refuge in discernment, not in the payoff he hopes to receive.",
+      "application": "Before your next task, ask whether you are working for the reward or from clarity. Let understanding guide the effort."
+    },
     "2.50": {
-      "themes": ["karma-duty", "success-failure", "knowledge"],
+      "themes": [
+        "karma-duty",
+        "success-failure",
+        "knowledge"
+      ],
       "explanation": "One whose understanding is clear lets go of attachment to the fruits of good and bad deeds alike and turns to right action itself. Krishna calls this skill in action, the real art of living. Freedom comes from doing well what is yours to do, not from calculating rewards.",
       "application": "Ask not only ‘What will I get?’ but ‘What is the right thing to do here?’ Then do it as well as you can, for its own sake."
     },
+    "2.51": {
+      "themes": [
+        "karma-duty",
+        "inner-peace",
+        "attachment"
+      ],
+      "explanation": "The wise who act from clear understanding let go of the fruits of their deeds. That release unties the knot of rebirth and leads to deep freedom.",
+      "application": "Do the work well, then release your grip on how it must be received. Freedom grows in the space between effort and outcome."
+    },
+    "2.52": {
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ],
+      "explanation": "When the intellect has passed through the tangle of delusion, it is no longer hungry for every new teaching or old opinion. Wisdom reaches a place of enough.",
+      "application": "Notice when more information is becoming an escape from acting. At some point, stop reading and live what you have understood."
+    },
+    "2.53": {
+      "themes": [
+        "inner-peace",
+        "discipline",
+        "knowledge"
+      ],
+      "explanation": "The mind no longer torn between many conflicting claims becomes still in contemplation of the Infinite. That steadiness, Krishna says, is the sign that yoga has arrived.",
+      "application": "Cultivate a few minutes of quiet attentiveness each day. Let the mind settle rather than constantly collecting opinions."
+    },
+    "2.54": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "self-control"
+      ],
+      "explanation": "Arjuna asks how to recognize a person of steady wisdom in ordinary life: how they speak, sit, and move. The question shows that he wants a truth he can see embodied, not just argued.",
+      "application": "Look for teachers whose daily conduct matches their words. Let your own practice be visible in how you speak and carry yourself."
+    },
     "2.55": {
-      "themes": ["self-control", "attachment", "inner-peace"],
+      "themes": [
+        "self-control",
+        "attachment",
+        "inner-peace"
+      ],
       "explanation": "When a person lets go of the desires that churn in the heart and finds contentment in the Self, Krishna calls that the highest state. This does not mean owning nothing; it means not being owned by wanting.",
       "application": "Notice one desire you are chasing today. Ask whether it is a genuine need or a restless ‘more’. Spend five quiet minutes with what is already enough."
     },
     "2.56": {
-      "themes": ["inner-peace", "fear-anxiety", "attachment"],
+      "themes": [
+        "inner-peace",
+        "fear-anxiety",
+        "attachment"
+      ],
       "explanation": "The steady sage is not shaken by sorrow, does not chase pleasure, and is free from attachment, anger and fear. These are not callouses; they are signs that the heart is no longer easily hijacked. Equanimity is the ability to feel fully without being ruled by the feeling.",
       "application": "When a strong emotion hits, name it, feel it in the body, and wait before acting from it. Steadiness grows each time you choose response over reaction."
     },
+    "2.57": {
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "relationships"
+      ],
+      "explanation": "The steady person clings to no person or place and meets good and bad without being tossed around. Krishna locates wisdom in how we receive what comes, not in what happens to us.",
+      "application": "Practice holding relationships and plans with open hands. Care deeply without making your peace depend on keeping everything the same."
+    },
     "2.58": {
-      "themes": ["self-control", "discipline"],
+      "themes": [
+        "self-control",
+        "discipline"
+      ],
       "explanation": "Like a tortoise drawing its limbs into its shell, the disciplined person can withdraw the senses from whatever pulls them. Mastery is not never feeling attraction; it is the ability to pull your attention back when you choose.",
       "application": "Make one small withdrawal today — mute a notification, leave the phone in another room, or step away from a craving for ten minutes. You are training the muscle of return."
     },
+    "2.59": {
+      "themes": [
+        "self-control",
+        "attachment",
+        "knowledge"
+      ],
+      "explanation": "A person may abstain from something while the taste for it remains alive inside. Krishna says the appetite itself falls away only when one sees and values the Truth.",
+      "application": "Do not be discouraged if restraint still feels like white-knuckling. Keep seeking deeper understanding; changed love is stronger than mere suppression."
+    },
     "2.60": {
-      "themes": ["self-control", "discipline"],
+      "themes": [
+        "self-control",
+        "discipline"
+      ],
       "explanation": "Krishna warns that even a sincere person who is trying to master the mind can be swept away by turbulent senses. Effort alone is not enough; the senses need structure, not just willpower. The warning is honest, not shaming.",
       "application": "Design your environment so the senses have less to grab at: remove temptation from easy reach, keep your phone at a distance while you work, and choose your company carefully."
     },
     "2.61": {
-      "themes": ["self-control", "fear-anxiety", "inner-peace"],
+      "themes": [
+        "self-control",
+        "fear-anxiety",
+        "inner-peace"
+      ],
       "explanation": "The way through is to gather the senses under restraint and keep the mind steady in the Divine. Then the senses serve the person instead of ruling them. Focus is not achieved by fighting every thought, but by giving the mind one worthy centre.",
       "application": "Choose one anchor for your attention today — a mantra, the breath, or a single task — and gently return to it each time you notice you have wandered."
     },
     "2.62": {
-      "themes": ["attachment", "anger", "self-control"],
+      "themes": [
+        "attachment",
+        "anger",
+        "self-control"
+      ],
       "explanation": "When the mind dwells on an object of desire, attraction grows; attraction hardens into craving, and craving turns into anger when it is blocked. Krishna traces the whole chain so we can see where it starts. What the mind repeatedly dwells on becomes the heart's master.",
       "application": "Pay attention to what you repeatedly dwell on — a scroll, a fantasy, a grievance. Interrupt the chain at the first step by turning from brooding to a concrete action or a simple distraction."
     },
     "2.63": {
-      "themes": ["anger", "self-control", "knowledge"],
+      "themes": [
+        "anger",
+        "self-control",
+        "knowledge"
+      ],
       "explanation": "From anger comes delusion; from delusion, a clouded memory; from a clouded memory, the ruin of judgement; and when judgement collapses, a person falls. Anger is shown here as a cascade, not a single spark. The earlier it is noticed, the shorter the fall.",
       "application": "If you feel anger rising, step away before you speak or decide. A short pause, a walk, or a glass of water can protect your memory and your judgement."
     },
     "2.64": {
-      "themes": ["self-control", "inner-peace", "attachment"],
+      "themes": [
+        "self-control",
+        "inner-peace",
+        "attachment"
+      ],
       "explanation": "The self-controlled person moves among sense objects without attraction or aversion and finds peace. Freedom lies not in avoiding the world but in loosening the pulls of like and dislike. With that loosening comes a quiet that does not depend on circumstances.",
       "application": "Notice the moment your ‘I love this’ or ‘I hate this’ tightens. Take a breath and see the object simply as an object, without letting it decide how you will act."
     },
     "2.65": {
-      "themes": ["inner-peace", "knowledge", "fear-anxiety"],
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "fear-anxiety"
+      ],
       "explanation": "When the mind is peaceful, sorrow loses its sting and right understanding becomes clear. Peace is not only a reward after the work; it is part of the work itself. A settled mind sees better.",
       "application": "When you feel stuck or confused, check whether you are dysregulated before solving the problem. Sleep, breathe, walk, then look again — clarity often returns with calm."
     },
     "2.66": {
-      "themes": ["self-control", "inner-peace", "discipline"],
+      "themes": [
+        "self-control",
+        "inner-peace",
+        "discipline"
+      ],
       "explanation": "Without the ability to gather the mind, there is no steady meditation; without meditation, no peace; without peace, no lasting happiness. Krishna presents a chain of cause and effect. Focus is the first link worth strengthening.",
       "application": "Protect a few minutes of undistracted attention each day. Start with two minutes of sitting with your breath; consistency matters more than length."
     },
     "2.67": {
-      "themes": ["self-control", "discipline", "knowledge"],
+      "themes": [
+        "self-control",
+        "discipline",
+        "knowledge"
+      ],
       "explanation": "A mind carried away by the senses is like a ship driven off course by the wind. Even a strong vessel loses its way when the storm takes over. Attention is the rudder of life.",
       "application": "Before checking your phone or opening an app, pause and ask what you are intending to do. One deliberate pause can keep the ship on course."
     },
+    "2.68": {
+      "themes": [
+        "self-control",
+        "discipline",
+        "inner-peace"
+      ],
+      "explanation": "When the senses are held back from their objects, the understanding becomes purified. Krishna points to the direction of our attention as evidence of inner clarity.",
+      "application": "Choose one small boundary around distraction today. A little restraint creates room for a steadier mind."
+    },
+    "2.69": {
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "discipline"
+      ],
+      "explanation": "The sage is awake to what the world sleeps through, and indifferent to what keeps the world busy. This is not about bedtime but about what we consider worth being alert to.",
+      "application": "Ask which of your daily preoccupations would look small from a wider view. Give some quiet attention to what truly matters."
+    },
     "2.70": {
-      "themes": ["inner-peace", "attachment", "self-control"],
+      "themes": [
+        "inner-peace",
+        "attachment",
+        "self-control"
+      ],
       "explanation": "Rivers keep flowing into the ocean, yet the ocean remains full and still. So the peaceful person receives desires without being swept away by them. Fullness is not the absence of currents; it is the capacity to hold them.",
       "application": "When a craving or worry arises, let it come and let it pass without feeding it. You can feel the pull without swimming after it."
     },
     "2.71": {
-      "themes": ["inner-peace", "attachment", "self-control"],
+      "themes": [
+        "inner-peace",
+        "attachment",
+        "self-control"
+      ],
       "explanation": "One who lets go of desire, moves through life without clinging, is free of ‘mine’ and of pride, and so attains peace. This is the inner simplicity the Gita points to. Less claiming of things as ‘mine’ makes room for a deeper sense of being.",
       "application": "Choose one area where you can loosen your grip — a possession, an expectation, or the need to be right. Notice how much lighter life feels."
     },
+    "2.72": {
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "Krishna closes the chapter by naming this settled state as standing in Brahman. Once reached it is not lost, and one who remains in it even at death finds final freedom.",
+      "application": "Let your practice aim at a steadiness that can stay with you through every change, including the hardest ones."
+    },
+    "3.1": {
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "fear-anxiety"
+      ],
+      "explanation": "Arjuna asks why Krishna praises wisdom yet pushes him toward a terrible battle. The question exposes the tension between understanding what is true and doing what is required.",
+      "application": "When your ideals and your responsibilities seem to collide, name the tension honestly. A real answer must hold both, not just one."
+    },
+    "3.2": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ],
+      "explanation": "Arjuna says Krishna's words have left his mind tangled and asks for one clear path to his highest good. He is not demanding a slogan; he wants a way he can actually walk.",
+      "application": "When advice leaves you more confused, ask for the next clear step instead of collecting more theories. A path becomes clear by walking it."
+    },
+    "3.3": {
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "Krishna says there are two temperaments on the spiritual path: one suited to reflection and one to engaged action. Neither is a rejection of the other; each begins where the person actually is.",
+      "application": "Notice whether you lean toward contemplation or activity, and commit to the practice that fits you. Respect the different path others need."
+    },
+    "3.4": {
+      "themes": [
+        "karma-duty",
+        "discipline",
+        "attachment"
+      ],
+      "explanation": "Simply refusing to act does not make a person free, and a gesture of renunciation does not create perfection. Freedom depends on the inner stance from which action is done.",
+      "application": "Do not confuse avoidance with spirituality. Look at what you are resisting and ask whether you are avoiding a duty or releasing an attachment."
+    },
+    "3.5": {
+      "themes": [
+        "karma-duty",
+        "self-control",
+        "discipline"
+      ],
+      "explanation": "Even when the body is still, nature keeps producing thoughts, breath, and impulses. Complete inactivity is not an option for an embodied person.",
+      "application": "Stop waiting for a moment when you will have no inner movement before you begin. Work with the mind you have, right where it is."
+    },
+    "3.6": {
+      "themes": [
+        "self-control",
+        "discipline",
+        "attachment"
+      ],
+      "explanation": "A person who restrains the body while brooding on sense pleasures is called a hypocrite. External stillness without inner reorientation is only a performance.",
+      "application": "Check whether your outward discipline matches what your mind is feeding on. Change what you dwell on, not just how you look."
+    },
+    "3.7": {
+      "themes": [
+        "self-control",
+        "karma-duty",
+        "discipline"
+      ],
+      "explanation": "The person who governs the senses with the mind and acts without clinging begins real karma-yoga. Inner control and engaged action belong together.",
+      "application": "Choose one task today and do it with full attention, without chasing praise or a payoff. Let the quality of the action be enough."
+    },
     "3.8": {
-      "themes": ["karma-duty", "discipline"],
+      "themes": [
+        "karma-duty",
+        "discipline"
+      ],
       "explanation": "Krishna tells Arjuna to do his duty, for action is better than inaction; even keeping the body alive would be impossible without action. This is no licence for busyness, but a call to engage with life as it stands. The spiritual path does not require leaving the world.",
       "application": "Do the next practical duty in front of you — the email, the chore, the honest conversation. Daily life, done with care, is itself part of the path."
     },
+    "3.9": {
+      "themes": [
+        "karma-duty",
+        "attachment",
+        "purpose"
+      ],
+      "explanation": "Action binds unless it is offered as sacrifice. The difference is not the size of the deed but whether it is done with attachment or as a gift beyond the ego.",
+      "application": "Before a task, silently offer it to someone or something larger than yourself. Work as a gift rather than as a transaction."
+    },
+    "3.10": {
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "relationships"
+      ],
+      "explanation": "Krishna recalls the beginning, when beings were created with sacrifice as the pattern for flourishing. Giving is woven into how life sustains itself.",
+      "application": "Look at one area where you only receive and ask how you can contribute. Giving back is part of how a life becomes fruitful."
+    },
+    "3.11": {
+      "themes": [
+        "relationships",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "The sustaining powers of life are nourished by offering and nourish us in return. Life is a shared cycle, not a private hoard.",
+      "application": "Treat the food, air, work, and care you receive as gifts that ask for reciprocity. Give something back with gratitude."
+    },
+    "3.12": {
+      "themes": [
+        "attachment",
+        "relationships",
+        "karma-duty"
+      ],
+      "explanation": "Those who enjoy what nature gives without returning anything are called thieves. The image challenges the illusion that we are isolated consumers.",
+      "application": "Notice one resource you use freely and contribute to the people or systems that keep it available. Gratitude should show up as sharing."
+    },
+    "3.13": {
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "relationships"
+      ],
+      "explanation": "Those who eat what remains after offering are freed from selfishness, while those who feast only for themselves feed on their own greed. The meal becomes a mirror of the heart.",
+      "application": "Before eating or receiving something good, pause to remember those who made it possible. Let that awareness make you more generous."
+    },
+    "3.14": {
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "purpose"
+      ],
+      "explanation": "Krishna traces a chain from beings to food, rain, sacrifice, and action. Every ordinary survival depends on a much wider order of giving.",
+      "application": "Remember that your daily life rests on countless contributions you did not create. Let that fact make your own actions more responsible."
+    },
+    "3.15": {
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "purpose"
+      ],
+      "explanation": "All action originates in the imperishable Brahman, and sacrificial action makes the all-pervading Spirit consciously present. Work can become a place of awareness.",
+      "application": "Turn one routine task into a moment of attention. Offer the action to the whole rather than doing it only for yourself."
+    },
+    "3.16": {
+      "themes": [
+        "purpose",
+        "self-control",
+        "karma-duty"
+      ],
+      "explanation": "One who ignores the wheel of sacrifice and lives only for sense pleasure is said to breathe in vain. A life that only consumes misses its own purpose.",
+      "application": "Ask where you are taking without giving back. Add one act of service this week to keep your life in step with the world that sustains you."
+    },
+    "3.17": {
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "The person who delights in the Self and rests satisfied within it has nothing left to accomplish. Contentment is not laziness; it is freedom from needing the world to complete you.",
+      "application": "Practise enjoying one quiet moment without turning it into a task. Let your worth rest in awareness rather than achievement."
+    },
+    "3.18": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "attachment"
+      ],
+      "explanation": "For one established in the Self, action and inaction bring no personal gain or loss, and no creature can add to or subtract from that welfare. The person no longer depends on results for completeness.",
+      "application": "When you notice yourself needing a result to feel whole, pause and return to the deeper ground of your being. Act from sufficiency, not need."
+    },
     "3.19": {
-      "themes": ["karma-duty", "success-failure", "discipline"],
+      "themes": [
+        "karma-duty",
+        "success-failure",
+        "discipline"
+      ],
       "explanation": "Therefore, do your duty without attachment to its results; acting in this way, a person reaches the highest. Work done for its own sake is not wasted energy; it refines the one who does it. Detachment is what turns labour into yoga.",
       "application": "Choose one task today and do it thoroughly without checking whether anyone notices. Let the quality of the doing be your reward."
     },
+    "3.20": {
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "relationships"
+      ],
+      "explanation": "King Janaka and other sages reached perfection through action, not withdrawal. Krishna adds that even for the world's welfare, Arjuna must act.",
+      "application": "Let your work serve something beyond self-interest. A responsible life can be a spiritual path and a gift to others at the same time."
+    },
     "3.21": {
-      "themes": ["karma-duty", "relationships", "purpose"],
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "purpose"
+      ],
       "explanation": "Whatever a person of standing does, others follow; people imitate the standard they see lived out. Influence is a responsibility, because our actions quietly teach those around us. Leadership begins with the example of our own conduct.",
       "application": "Notice the example you set at home, at work or online. Choose one small habit you want others to learn from you, and practise it visibly."
     },
+    "3.22": {
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "Krishna has nothing he must gain or attain, yet he keeps acting. His activity flows from freedom and care rather than from need or compulsion.",
+      "application": "Let some of your effort come from fullness rather than lack. Do good because it is yours to do, not only to fill a gap."
+    },
+    "3.23": {
+      "themes": [
+        "relationships",
+        "karma-duty",
+        "purpose"
+      ],
+      "explanation": "If Krishna stopped acting, others would eagerly follow his example and stop too. Those who are looked up to carry a special responsibility.",
+      "application": "Remember that people around you learn from what you actually do. Choose one good habit to model visibly."
+    },
+    "3.24": {
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "purpose"
+      ],
+      "explanation": "Krishna says his withdrawal would ruin the human race and bring chaos. Selfless action sustains a world that depends on everyone's participation.",
+      "application": "Do not underestimate the social impact of stepping away from your responsibilities. Others rely on the order your effort helps maintain."
+    },
+    "3.25": {
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "attachment"
+      ],
+      "explanation": "The wise person acts with the same activity as others but without attachment, fixing their eyes on the welfare of the world. The goal is not to act less, but to act for a wider good.",
+      "application": "Before a task, ask how it serves the people around you. Let the common good steady your effort."
+    },
+    "3.26": {
+      "themes": [
+        "relationships",
+        "patience",
+        "karma-duty"
+      ],
+      "explanation": "The wise should not unsettle those still attached to action. Instead they should keep their own practice steady and inspire others through patient example.",
+      "application": "Share what you have learned without forcing it on people who are not ready. Let your conduct teach more than your arguments."
+    },
     "3.27": {
-      "themes": ["knowledge", "self-control", "success-failure"],
+      "themes": [
+        "knowledge",
+        "self-control",
+        "success-failure"
+      ],
       "explanation": "Actions are performed by the qualities of nature, yet the deluded ego thinks, ‘I am the doer.’ This is not a denial of responsibility; it is a cure for pride. We are participants in a vast web of causes, not isolated authors of everything.",
       "application": "When you succeed, acknowledge the many hands and conditions that helped. When you fail, do not make it your whole identity. This keeps effort humble and steady."
     },
+    "3.28": {
+      "themes": [
+        "knowledge",
+        "attachment",
+        "self-control"
+      ],
+      "explanation": "One who understands the guṇas sees that qualities are acting upon qualities, not a separate ego doing everything. That vision loosens attachment to the deed.",
+      "application": "When you take a result too personally, remember how many conditions contributed to it. Act well without claiming to be the sole author."
+    },
+    "3.29": {
+      "themes": [
+        "relationships",
+        "knowledge",
+        "patience"
+      ],
+      "explanation": "People still governed by the guṇas remain attached to action, and the wise person should not disturb them. Clarity does not make someone careless with another's readiness.",
+      "application": "Meet people where they are. Offer help only in ways they can receive, without making them feel small for not seeing yet."
+    },
     "3.30": {
-      "themes": ["fear-anxiety", "karma-duty", "inner-peace", "attachment"],
+      "themes": [
+        "fear-anxiety",
+        "karma-duty",
+        "inner-peace",
+        "attachment"
+      ],
       "explanation": "Offer your actions to the Divine, keep your mind on the Supreme, act without selfishness or craving for reward, and let go of your inner fever. Then step into your work. Surrender does not mean paralysis; it means acting without the tremors of ego.",
       "application": "Before something you dread, say quietly: ‘I offer this action and its outcome.’ Then take the next concrete step; the fever of self-concern loosens a little."
     },
+    "3.31": {
+      "themes": [
+        "knowledge",
+        "discipline",
+        "inner-peace"
+      ],
+      "explanation": "Those who follow Krishna's teaching with faith and without envy are freed from the bondage of action. Trust and generosity of spirit turn practice into liberation.",
+      "application": "Bring both commitment and a non-resentful heart to your practice. Do the work without comparing yourself to others."
+    },
+    "3.32": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ],
+      "explanation": "Those who mock the teaching and refuse to live it are described as confused and bent on their own loss. The warning targets a habit of contempt that closes the mind.",
+      "application": "If you feel cynical about a practice, examine whether the doubt is honest or just protective. Stay open enough to learn."
+    },
+    "3.33": {
+      "themes": [
+        "self-control",
+        "patience",
+        "discipline"
+      ],
+      "explanation": "Even the wise act according to their deep nature, and every creature follows its own conditioning. Force alone cannot override what we are from the inside.",
+      "application": "Work with your actual temperament rather than forcing yourself into someone else's mold. Discipline should guide your nature, not crush it."
+    },
     "3.34": {
-      "themes": ["self-control", "attachment", "anger"],
+      "themes": [
+        "self-control",
+        "attachment",
+        "anger"
+      ],
       "explanation": "Attraction and aversion for sense objects arise from nature. Krishna says not to yield to them, for they block the path. Liking and disliking are information, not instructions.",
       "application": "When you notice a strong ‘I want’ or ‘I can't stand this’, step back and ask whether acting on it will serve you. You can choose a different response."
     },
     "3.35": {
-      "themes": ["purpose", "karma-duty", "success-failure"],
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "success-failure"
+      ],
       "explanation": "It is better to do your own duty imperfectly than another's perfectly; better to fail at your own path than to succeed at someone else's. Krishna names the danger of wearing another person's life. Authenticity is not arrogance; it is alignment.",
       "application": "Stop measuring your path against someone else's. Ask what your own situation, gifts and responsibilities genuinely ask of you today, and do that."
     },
+    "3.36": {
+      "themes": [
+        "self-control",
+        "anger",
+        "fear-anxiety"
+      ],
+      "explanation": "Arjuna asks what drives a person to do wrong even against their own will. The question names the human experience of feeling carried by a force stronger than intention.",
+      "application": "When you act against your better judgment, look for the force behind it. Name the craving, fear, or anger instead of merely feeling ashamed."
+    },
     "3.37": {
-      "themes": ["anger", "self-control", "attachment"],
+      "themes": [
+        "anger",
+        "self-control",
+        "attachment"
+      ],
       "explanation": "Krishna names desire and anger, born of the quality of passion, as the great enemies. Habitual craving clouds judgement and destroys peace. The first step is to recognise the force for what it is.",
       "application": "When you feel a strong urge or a flash of anger, name it: ‘This is craving’ or ‘This is anger.’ Naming it creates a small gap between the feeling and your next action."
     },
+    "3.38": {
+      "themes": [
+        "attachment",
+        "self-control",
+        "knowledge"
+      ],
+      "explanation": "Desire covers the mind the way smoke covers fire, dust covers a mirror, and the womb surrounds a child. It is a covering that distorts what we see and want.",
+      "application": "Notice when a strong wanting is coloring your judgment. Pause before acting so the covering can thin a little."
+    },
+    "3.39": {
+      "themes": [
+        "attachment",
+        "self-control",
+        "discipline"
+      ],
+      "explanation": "Desire is called the constant enemy of wisdom, tarnishing its face and burning insatiably. Even thoughtful people are not automatically safe from it.",
+      "application": "Treat your strongest craving as a signal to slow down, not an instruction to obey. Wisdom requires ongoing vigilance."
+    },
+    "3.40": {
+      "themes": [
+        "self-control",
+        "knowledge",
+        "attachment"
+      ],
+      "explanation": "Desire works through the senses, mind, and intellect, turning our own instruments of knowing against us. It confuses understanding and leaves the person unsure of what they are doing.",
+      "application": "Check what your attention is consuming. Guard the inputs that shape your thinking and your choices."
+    },
     "3.41": {
-      "themes": ["self-control", "anger", "knowledge"],
+      "themes": [
+        "self-control",
+        "anger",
+        "knowledge"
+      ],
       "explanation": "Control the senses first, then deal with desire. Desire is said to destroy both knowledge and wisdom. Discipline begins at the gates of the senses, not only in the mind.",
       "application": "To change a behaviour, change what your senses are exposed to: what you watch, where you scroll, and what you keep in reach. Then the inner work has a chance."
     },
+    "3.42": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ],
+      "explanation": "The senses are powerful, but the mind is higher; the intellect is higher than the mind, and the Supreme is higher still. The path is to keep locating a deeper ground.",
+      "application": "When a sense impulse or passing thought feels absolute, step back to a wider perspective. Do not let the loudest part of you make the decision."
+    },
     "3.43": {
-      "themes": ["self-control", "anger", "knowledge"],
+      "themes": [
+        "self-control",
+        "anger",
+        "knowledge"
+      ],
       "explanation": "Knowing the Self to be higher than the intellect, steady the mind by the Self and overcome desire, which is so hard to defeat. The Gita does not pretend that mastering the mind is easy. It says there is a deeper ‘you’ than the urge you are facing.",
       "application": "When a craving strikes, step back and ask, ‘Who is aware of this craving?’ Stay as the watcher for a minute instead of the one who obeys."
     },
+    "4.1": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ],
+      "explanation": "Krishna traces this yoga back through the Sun, Manu, and Ikshvaku. The teaching is presented as a tested inheritance rather than a private opinion of the moment.",
+      "application": "Receive wisdom as something carried by others before you. Honour the teachers and traditions that kept a truth alive long enough to reach you."
+    },
+    "4.2": {
+      "themes": [
+        "knowledge",
+        "patience",
+        "purpose"
+      ],
+      "explanation": "The old kings knew this path, but over a long stretch of time it fell out of living memory. A teaching can be forgotten without becoming false.",
+      "application": "Notice where a good practice has lapsed in your own life or family. You do not have to start from scratch; you can help restore what was lost."
+    },
+    "4.3": {
+      "themes": [
+        "relationships",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "Krishna offers the ancient yoga afresh to Arjuna because he is both friend and devotee. The truth is old, but the relationship that carries it is alive now.",
+      "application": "Share what matters most with the people you trust, as a friend rather than a lecturer. Let trust make room for honest questions."
+    },
+    "4.4": {
+      "themes": [
+        "knowledge",
+        "patience",
+        "relationships"
+      ],
+      "explanation": "Arjuna politely points at an apparent contradiction: how could Krishna teach someone who lived long before him? He asks because he wants to understand, not to win.",
+      "application": "Ask your sincere questions out loud instead of quietly dismissing a teaching. Respectful puzzlement is often the doorway to deeper understanding."
+    },
+    "4.5": {
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ],
+      "explanation": "Krishna shifts the scale: both of them have passed through many births, but only he remembers them all. The difference is one of vision, not of age.",
+      "application": "When a problem seems impossible, widen the frame. Some confusion clears only when you consider a longer story than the one you are telling."
+    },
+    "4.6": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "Though unborn and imperishable, Krishna appears in the world by his own free power. Birth does not reduce him to a body forced by past karma.",
+      "application": "Remember that you are more than the circumstance that produced you. Let your actions flow from freedom and intent, not only from compulsion."
+    },
     "4.7": {
-      "themes": ["knowledge", "purpose"],
+      "themes": [
+        "knowledge",
+        "purpose"
+      ],
       "explanation": "Whenever goodness declines and its opposite rises, the Divine comes forth. Krishna presents the Divine as responsive to the state of the world. This verse is about restoration: when things darken, a corrective force is promised.",
       "application": "You cannot fix the whole age, but you can refuse to let goodness decline in your own corner. Ask what one form of restoration is yours to offer today."
     },
+    "4.8": {
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "relationships"
+      ],
+      "explanation": "Krishna names one threefold work: shelter the good, stop evildoing, and set dharma back on its feet. Protection, correction, and rebuilding belong together.",
+      "application": "When something good is declining around you, do not only complain. Protect what remains, resist what harms, and help rebuild what is broken."
+    },
+    "4.9": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "To know Krishna's birth and work for what they truly are is to stop being reborn and to arrive at him. Recognition is meant to change your direction.",
+      "application": "Let what you understand about the Divine shape your life, not merely your vocabulary. Knowledge becomes real when it turns you toward what you value."
+    },
+    "4.10": {
+      "themes": [
+        "fear-anxiety",
+        "attachment",
+        "inner-peace"
+      ],
+      "explanation": "Many have become free of attraction, fear, and anger, turned toward the Lord, and purified by knowledge until they shared his being. They show the goal is possible.",
+      "application": "Look at one habit of craving, fear, or anger that narrows you. Offer it up patiently and let clearer understanding slowly purify your inner life."
+    },
+    "4.11": {
+      "themes": [
+        "relationships",
+        "knowledge",
+        "patience"
+      ],
+      "explanation": "Krishna says he meets each person according to the way they approach him, and every path finally leads to him. Sincerity shapes the relationship.",
+      "application": "Notice how you approach the sacred or the good. Bring honesty and care to your path, and respect the different ways others sincerely walk."
+    },
+    "4.12": {
+      "themes": [
+        "success-failure",
+        "attachment",
+        "purpose"
+      ],
+      "explanation": "People eager for success turn to higher powers, and worldly rewards come quickly through action. Krishna names the pull of quick results without forbidding effort.",
+      "application": "Ask what you want so badly that you would trade depth for speed. Let quick success serve your larger purpose rather than hijack it."
+    },
+    "4.13": {
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "Krishna describes the fourfold social order as arising from qualities and actions, while he remains its author yet untouched by it. The teaching concerns ordering and freedom.",
+      "application": "Understand differences of temperament and work without turning them into contempt or pride. Serve where your qualities fit and leave room for others."
+    },
+    "4.14": {
+      "themes": [
+        "karma-duty",
+        "attachment",
+        "inner-peace"
+      ],
+      "explanation": "Actions do not bind Krishna because he craves nothing from their fruits, and whoever knows him this way is freed from that binding too.",
+      "application": "Do your work fully, then release your need for a particular reward. Freedom grows when effort is not a bargain for applause."
+    },
+    "4.15": {
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "discipline"
+      ],
+      "explanation": "Ancient seekers of liberation acted with this understanding, and Krishna tells Arjuna to act likewise. Knowledge is not an excuse to withdraw.",
+      "application": "Let what you know show up in how you work today. Understanding that does not reach your actions is still incomplete."
+    },
+    "4.16": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ],
+      "explanation": "Even the wise are puzzled about what counts as action and inaction. Krishna promises to explain, because clear understanding frees a person from error.",
+      "application": "Do not assume that busyness equals doing or stillness equals wisdom. Pause to look beneath the surface of your daily activity."
+    },
+    "4.17": {
+      "themes": [
+        "knowledge",
+        "discipline",
+        "self-control"
+      ],
+      "explanation": "Krishna names three things to understand: right action, wrong action, and inaction. The workings of action are subtle and deserve patient attention.",
+      "application": "Before judging a decision, ask what kind of action it really is. Go beneath the obvious label and examine its motive and effect."
+    },
     "4.18": {
-      "themes": ["knowledge", "karma-duty"],
+      "themes": [
+        "knowledge",
+        "karma-duty"
+      ],
       "explanation": "The wise see inaction in action and action in inaction. Outer busyness is not the same as real doing, and outward stillness is not the same as wisdom. The verse invites us to look beyond appearances to the inner freedom behind an act.",
       "application": "Look at your calendar: which activities are truly purposeful, and which are restless motion? Which quiet moments are actually avoidance? Choose accordingly."
     },
+    "4.19": {
+      "themes": [
+        "attachment",
+        "knowledge",
+        "karma-duty"
+      ],
+      "explanation": "The sage acts without the resolve born of craving, and knowledge burns away what the deed might have bound. Action itself is not the problem.",
+      "application": "Check the motive underneath a task you are about to begin. If craving is driving it, take a breath and reorient before you act."
+    },
+    "4.20": {
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "karma-duty"
+      ],
+      "explanation": "Having released any claim on results and resting content without outer props, the person still acts yet is said to do nothing. The ego's ownership has dissolved.",
+      "application": "Do the work in front of you without clutching its outcome. Notice how much lighter effort feels when your identity is not staked on the result."
+    },
+    "4.21": {
+      "themes": [
+        "self-control",
+        "attachment",
+        "inner-peace"
+      ],
+      "explanation": "With no expectations, a restrained mind, and no sense of grasping, such a person moves and acts in the body yet remains unstained.",
+      "application": "Practice one task today with fewer expectations and less mental commentary. Let calm attention do the work rather than restless wanting."
+    },
     "4.22": {
-      "themes": ["attachment", "inner-peace", "success-failure"],
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "success-failure"
+      ],
       "explanation": "Content with what comes naturally, rising above pleasure and pain, free from envy, and balanced in success and failure, such a person acts without being bound. Contentment and equilibrium are shown as the marks of inner freedom.",
       "application": "Catch one moment of comparison today. Instead of measuring yourself against someone else, name one thing you are content with right now and one thing you can improve without envy."
     },
+    "4.23": {
+      "themes": [
+        "attachment",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "For one free of clinging, settled in wisdom, and offering every act as sacrifice, actions leave no trace behind. Freedom transforms what action is.",
+      "application": "Offer your next ordinary task as a gift to something larger. Acting as sacrifice loosens the knot of self-concern."
+    },
+    "4.24": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "In the perfect sacrifice, the offering, the fire, the offerer, and the goal are all Brahman. The Divine is not a destination added at the end.",
+      "application": "Try seeing one routine action as wholly sacred: the doer, the means, and the result held together in awareness."
+    },
+    "4.25": {
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "relationships"
+      ],
+      "explanation": "Some sages offer sacrifices to the deities; others pour their whole sacrifice into the fire that is Brahman. What is offered and where it is placed vary.",
+      "application": "Recognise that people worship through many forms. Let your own practice be sincere rather than comparing whose offering looks better."
+    },
+    "4.26": {
+      "themes": [
+        "self-control",
+        "attachment",
+        "discipline"
+      ],
+      "explanation": "Some restrain their senses as an offering; others receive sense objects as offerings in the fire of the senses. The inner life has its own forms of worship.",
+      "application": "Turn one sensory habit into a practice: either restrain it deliberately or receive it with gratitude instead of grasping."
+    },
+    "4.27": {
+      "themes": [
+        "self-control",
+        "knowledge",
+        "discipline"
+      ],
+      "explanation": "Others offer all the activities of the senses and the life-breaths into the fire of self-governance, kindled by knowledge. The whole body-mind becomes the offering.",
+      "application": "Include your body and breath in your practice rather than treating them as obstacles. Let steady attention govern your whole self."
+    },
+    "4.28": {
+      "themes": [
+        "discipline",
+        "karma-duty",
+        "patience"
+      ],
+      "explanation": "Some offer wealth, austerity, yogic practice, or study with understanding, keeping their vows firm. A whole way of life can become an offering.",
+      "application": "Choose one discipline you can keep steadily, whether giving, study, or simplicity. Let persistence turn it into a genuine offering."
+    },
+    "4.29": {
+      "themes": [
+        "self-control",
+        "discipline",
+        "inner-peace"
+      ],
+      "explanation": "Some practise governing the vital breaths, offering prana into apana and apana into prana. Even the body's rhythm becomes a form of worship.",
+      "application": "Take a few slow, conscious breaths today and treat the breath as a quiet offering. Steadiness of breath can steady the mind."
+    },
+    "4.30": {
+      "themes": [
+        "self-control",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "Others eat in measure and offer their life-breaths as sacrifice. All these are called knowers of sacrifice, and their stains are worn away.",
+      "application": "Bring awareness to one daily appetite, such as eating or scrolling, and choose moderation as a form of respect for your life."
+    },
+    "4.31": {
+      "themes": [
+        "purpose",
+        "relationships",
+        "attachment"
+      ],
+      "explanation": "Those who sacrifice taste the nectar of immortality and reach the Eternal. A life that only consumes lacks direction in this world and beyond.",
+      "application": "Make sure your week includes some genuine giving, not only taking. Offering something breaks the closed loop of consumption."
+    },
+    "4.32": {
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "All these sacrifices arise from action and come from Brahman; knowing this, a person becomes free. Many practices share one source.",
+      "application": "Hold your chosen practice without claiming it is the only path. See it as one expression of a larger truth."
+    },
+    "4.33": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "karma-duty"
+      ],
+      "explanation": "Krishna ranks the sacrifice of knowledge above the sacrifice of wealth, because all action is completed in understanding. Knowing changes the giver.",
+      "application": "Pair your giving with reflection: ask what your action is teaching you, not only what it buys or achieves."
+    },
     "4.34": {
-      "themes": ["knowledge", "purpose", "discipline"],
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ],
       "explanation": "This knowledge is to be gained by approaching a teacher with humility, by asking sincere questions and by serving. Those who have seen the truth will guide you. The path of learning is relational: reverence, inquiry and practice.",
       "application": "Find someone who knows what you want to learn. Come with a real question, listen without arguing, and offer something in return — time, help or appreciation."
     },
+    "4.35": {
+      "themes": [
+        "knowledge",
+        "relationships",
+        "inner-peace"
+      ],
+      "explanation": "Knowledge received in the right spirit ends confusion and lets a person see all beings in the Self, and the Self in Krishna. Nothing is left outside the vision.",
+      "application": "Let learning change how you see other people. Try looking for the same deeper reality in someone you find difficult."
+    },
+    "4.36": {
+      "themes": [
+        "knowledge",
+        "patience",
+        "inner-peace"
+      ],
+      "explanation": "Even the greatest wrongdoer can cross over sin on the boat of knowledge. A heavy past is not a final barrier to beginning.",
+      "application": "Do not let past mistakes convince you that practice is not for you. Start where you are and let understanding carry you forward."
+    },
+    "4.37": {
+      "themes": [
+        "knowledge",
+        "discipline",
+        "inner-peace"
+      ],
+      "explanation": "As fire consumes its fuel, the flame of knowledge burns the binding effects of action to ashes. Wisdom is a transforming force, not just an idea.",
+      "application": "Keep feeding your understanding through study and reflection. Over time, clarity can dissolve habits that effort alone could not fix."
+    },
     "4.38": {
-      "themes": ["knowledge", "purpose"],
+      "themes": [
+        "knowledge",
+        "purpose"
+      ],
       "explanation": "Nothing in this world purifies like wisdom. One who is mature discovers this in time within themselves. Knowledge cleanses our seeing, and a cleaner seeing changes how we live.",
       "application": "Make a small commitment to learning that shapes your character, not just your CV. Read, reflect and apply one insight at a time."
     },
+    "4.39": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "patience"
+      ],
+      "explanation": "A person full of faith, dedicated, and able to restrain the senses gains knowledge and soon reaches deep peace. Readiness is described, not bought.",
+      "application": "Nurture trust, focus, and self-restraint together. Where those grow, insight follows naturally."
+    },
+    "4.40": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "inner-peace"
+      ],
+      "explanation": "The ignorant, the faithless, and the doubting person miss the path, and the verse says lasting happiness is not found in endless doubt. Honest questions need resolution.",
+      "application": "Distinguish genuine inquiry from hardened cynicism. If doubt is blocking your growth, seek answers rather than letting it become an identity."
+    },
+    "4.41": {
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "inner-peace"
+      ],
+      "explanation": "One who offers actions in yoga and cuts doubt with the sword of wisdom, remaining centred in the Self, is not bound by action.",
+      "application": "When you have done the work and the doubt persists, return to what you understand and act from it. Let clarity cut through hesitation."
+    },
+    "4.42": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ],
+      "explanation": "Krishna closes the chapter by telling Arjuna to cut the doubt born of ignorance with the sword of wisdom, stand in yoga, and rise. Insight must become a decision.",
+      "application": "Identify one doubt that keeps you from acting on what you already know. Take one concrete step that puts your understanding into practice."
+    },
     "5.3": {
-      "themes": ["attachment", "self-control", "inner-peace"],
+      "themes": [
+        "attachment",
+        "self-control",
+        "inner-peace"
+      ],
       "explanation": "The true renunciate neither craves nor hates, is free of the pairs of opposites and is easily released from bondage. Renunciation is inner freedom from the push and pull of like and dislike. It can be practised in the middle of life.",
       "application": "Pick one thing you strongly want or strongly avoid today. Try holding it more lightly, and see what changes in how you feel and choose."
     },
     "5.7": {
-      "themes": ["relationships", "self-control", "inner-peace", "knowledge"],
+      "themes": [
+        "relationships",
+        "self-control",
+        "inner-peace",
+        "knowledge"
+      ],
       "explanation": "One who is pure, self-controlled and has seen the Self in all beings is not bound even while acting. Spiritual growth shows up as a wide, steady heart. You can be fully engaged and still be free.",
       "application": "While doing something ordinary today — a meeting, a meal, a commute — look for the living being on the other side of every interaction. Let that awareness soften your response."
     },
     "5.10": {
-      "themes": ["karma-duty", "attachment", "inner-peace"],
+      "themes": [
+        "karma-duty",
+        "attachment",
+        "inner-peace"
+      ],
       "explanation": "One who offers actions to the Divine, letting go of attachment, is untouched by them, as a lotus leaf is untouched by water. You can be in the world without being stained by it. Detachment is the protective coating, not a wall.",
       "application": "Do what needs doing, and afterwards release it. Notice how often you replay a conversation or task; practise wiping the water off the leaf and moving on."
     },
     "5.16": {
-      "themes": ["knowledge", "inner-peace"],
+      "themes": [
+        "knowledge",
+        "inner-peace"
+      ],
       "explanation": "When ignorance is dispelled by the knowledge of the Self, wisdom shines like the sun and reveals the highest truth. Darkness is not defeated by fighting it but by letting light in. Understanding transforms perception.",
       "application": "When confusion clouds a situation, seek a clearer view rather than forcing a decision. Ask a wise person, read something rooted, or write out the facts until the fog lifts."
     },
     "5.18": {
-      "themes": ["relationships", "knowledge", "inner-peace"],
+      "themes": [
+        "relationships",
+        "knowledge",
+        "inner-peace"
+      ],
       "explanation": "Sages look with equal eyes on a learned scholar, an outsider, a cow, an elephant and a dog. Equal vision is not saying everything is identical; it is refusing to let status decide who deserves respect. At the deepest level, the same life runs through all.",
       "application": "Notice whom you instinctively dismiss or over-elevate. Offer the same basic courtesy today to the person who is easiest to overlook."
     },
     "5.19": {
-      "themes": ["inner-peace", "success-failure", "knowledge"],
+      "themes": [
+        "inner-peace",
+        "success-failure",
+        "knowledge"
+      ],
       "explanation": "Even here and now, those whose minds are fixed on the Supreme and who remain balanced conquer their worldly existence. The Supreme has neither blemish nor bias. Steady equality of mind already tastes freedom.",
       "application": "When praise or blame comes your way today, let it land without inflating or crushing you. Your peace need not depend on which one arrives."
     },
     "5.21": {
-      "themes": ["inner-peace", "attachment", "self-control"],
+      "themes": [
+        "inner-peace",
+        "attachment",
+        "self-control"
+      ],
       "explanation": "The person who does not cling to external pleasures finds happiness in the Self and enjoys lasting joy. External pleasures are not condemned, but they are shown to be unreliable as a foundation. Inner connection is the deeper well.",
       "application": "Notice how quickly the glow of a new purchase, like or distraction fades. Spend ten minutes with something that nourishes you from within — quiet, music, prayer, nature or honest writing."
     },
     "5.22": {
-      "themes": ["attachment", "self-control", "inner-peace"],
+      "themes": [
+        "attachment",
+        "self-control",
+        "inner-peace"
+      ],
       "explanation": "Pleasures that come from contact with external things bring pain and have a beginning and an end. The wise do not delight in them as if they were permanent. Enjoyment is welcomed, but it is not asked to carry the weight of your happiness.",
       "application": "Enjoy good things without asking them to complete you. When a pleasure ends, let it end cleanly instead of chasing the afterglow."
     },
     "5.23": {
-      "themes": ["self-control", "anger", "inner-peace"],
+      "themes": [
+        "self-control",
+        "anger",
+        "inner-peace"
+      ],
       "explanation": "The person who can withstand the surge of desire and anger while still in this body is a yogi and is happy. The battlefield is here and now, in the moment of impulse. Happiness is on the other side of that small victory.",
       "application": "When the surge comes, wait, breathe, and let the wave peak before you act. Every time you do, you weaken the old groove."
     },
     "5.29": {
-      "themes": ["inner-peace", "fear-anxiety", "purpose"],
+      "themes": [
+        "inner-peace",
+        "fear-anxiety",
+        "purpose"
+      ],
       "explanation": "Knowing the Divine as the receiver of all sacrifice and austerity, the great Lord of all worlds and the friend of every being, a person attains peace. Here peace is rooted in trust: reality is not hostile at its heart. To know the Lord as a friend is to stop bracing against life.",
       "application": "When anxiety makes the world feel like an enemy, try saying: ‘I am held by something larger than this moment.’ Let the next small act be done from trust rather than fear."
     },
     "6.1": {
-      "themes": ["karma-duty", "attachment"],
+      "themes": [
+        "karma-duty",
+        "attachment"
+      ],
       "explanation": "The true renunciate is not the one who does nothing, but the one who does their duty without depending on results. Renunciation is an inner stance, not merely an outer one. Action and freedom are not opposites.",
       "application": "Pick one responsibility today and do it without expecting praise or a reward. Notice the freedom in doing it simply because it is yours to do."
     },
     "6.5": {
-      "themes": ["self-control", "success-failure", "fear-anxiety"],
+      "themes": [
+        "self-control",
+        "success-failure",
+        "fear-anxiety"
+      ],
       "explanation": "Lift yourself by the Self; do not let yourself fall. Each person has to become their own ally. Self-respect is not arrogance; it is the refusal to abandon yourself.",
       "application": "Speak to yourself as you would to someone you love. Choose one small act of self-care or self-discipline that lifts you today."
     },
     "6.6": {
-      "themes": ["self-control", "discipline"],
+      "themes": [
+        "self-control",
+        "discipline"
+      ],
       "explanation": "For one who has trained the self, the self is a friend; for one untrained, the same self acts as an enemy. The mind is not the enemy by nature; it becomes one when neglected. Training turns inner conflict into inner companionship.",
       "application": "Treat your practice — sleep, exercise, focus, honesty with yourself — as building a friendship. What would a good friend ask you to do today?"
     },
     "6.9": {
-      "themes": ["relationships", "inner-peace"],
+      "themes": [
+        "relationships",
+        "inner-peace"
+      ],
       "explanation": "The mature devotee looks with equal goodwill on the honest friend, the enemy, the stranger, the relative, the virtuous and the sinner. This is not naive approval of harm; it is the refusal to let resentment or favouritism distort the heart. Goodwill becomes a steady atmosphere.",
       "application": "Is there someone you have reduced to a label? Try separating the person from their behaviour in your mind, and choose one fair, kind action toward them or toward someone like them."
     },
     "6.16": {
-      "themes": ["discipline", "self-control"],
+      "themes": [
+        "discipline",
+        "self-control"
+      ],
       "explanation": "Meditation is not for one who overeats or starves, nor for one who sleeps too much or too little. The mind and body are one system. Extremes unsettle the very steadiness we are trying to build.",
       "application": "Look at your sleep and eating patterns this week. Choose one small correction toward moderation — a consistent bedtime or a lighter meal — and notice the effect on your focus."
     },
     "6.17": {
-      "themes": ["discipline", "inner-peace", "patience"],
+      "themes": [
+        "discipline",
+        "inner-peace",
+        "patience"
+      ],
       "explanation": "For one who is moderate in food and recreation, measured in work, and balanced in sleep and waking, practice destroys all sorrow. Moderation is the quiet foundation of a steady mind. The path is supported by a well-ordered life.",
       "application": "Choose one area where you tend to swing between excess and collapse — late nights, screens, work or meals. Set a modest, repeatable rhythm and keep it for a week."
     },
     "6.26": {
-      "themes": ["self-control", "discipline"],
+      "themes": [
+        "self-control",
+        "discipline"
+      ],
       "explanation": "Wherever the restless mind wanders, bring it back and place it again under the Self. This is the whole practice in one verse. The return, not the wandering, is the repetition that matters.",
       "application": "Each time you notice you have drifted, return without scolding yourself. The noticing itself is the beginning of concentration."
     },
     "6.35": {
-      "themes": ["discipline", "self-control", "patience"],
+      "themes": [
+        "discipline",
+        "self-control",
+        "patience"
+      ],
       "explanation": "The mind is restless and hard to restrain — Krishna agrees with Arjuna — but it can be steadied by repeated practice and by letting go of craving. Practice is the engine; detachment is the lightness. Together they make the impossible gradual.",
       "application": "Pair a small practice with a small letting-go: ten minutes of focus alongside ten minutes of not checking your phone. Do both together, daily."
     },
     "6.40": {
-      "themes": ["patience", "fear-anxiety", "success-failure"],
+      "themes": [
+        "patience",
+        "fear-anxiety",
+        "success-failure"
+      ],
       "explanation": "No one who does good is destroyed — not in this life, not in the next. Krishna reassures the sincere seeker who is afraid of having failed. Sincere effort leaves a trace that cannot be erased.",
       "application": "If you have fallen short, do not write yourself off. Remember the progress you have made, begin again gently, and trust that the effort counts."
     },
     "6.47": {
-      "themes": ["inner-peace", "purpose"],
+      "themes": [
+        "inner-peace",
+        "purpose"
+      ],
       "explanation": "Among yogis, the one who worships the Divine with faith and rests in the Divine is considered most united. Devotion is shown as the warmest and simplest path. The heart's loving attention is itself a form of yoga.",
       "application": "Pick one simple act of devotion today — a prayer, a moment of gratitude, a line of scripture remembered — and do it with your whole heart."
     },
     "7.14": {
-      "themes": ["inner-peace", "knowledge", "fear-anxiety"],
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "fear-anxiety"
+      ],
       "explanation": "This divine illusion of nature's qualities is hard to cross; only those who take refuge in the Divine get through. Krishna does not pretend the struggle is easy. Surrender is presented as the way beyond what willpower alone cannot lift.",
       "application": "When you feel stuck in patterns larger than yourself, combine your effort with trust: do what you can, and hand the rest over in prayer or in a simple act of letting go."
     },
     "7.19": {
-      "themes": ["knowledge", "patience", "purpose"],
+      "themes": [
+        "knowledge",
+        "patience",
+        "purpose"
+      ],
       "explanation": "After many lives of seeking, the wise person takes refuge in the Divine, knowing the Divine as all. Such a great soul is rare. The verse is a call to perseverance: understanding ripens slowly, and humility is its final mark.",
       "application": "Value the slow ripening of your understanding. Keep asking, keep practising, and let the questions deepen rather than forcing quick answers."
     },
     "8.7": {
-      "themes": ["purpose", "karma-duty", "discipline"],
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "discipline"
+      ],
       "explanation": "Remember the Divine at every moment and still fight your battle; with mind and intellect fixed on the Divine, you will come to the Divine. Spirituality is not an escape from action. It is the art of acting while remembering.",
       "application": "Before starting a task, silently remember your highest intention. Let that remembrance be with you while you work, not only before or after."
     },
     "8.15": {
-      "themes": ["inner-peace", "fear-anxiety", "purpose"],
+      "themes": [
+        "inner-peace",
+        "fear-anxiety",
+        "purpose"
+      ],
       "explanation": "Those who come to the Divine no longer return to this world of sorrow and impermanence; they have reached the highest state. The verse looks beyond transient comforts to something that does not end. Its hope is not escapism; it is perspective.",
       "application": "When temporary troubles loom large, lift your eyes to what matters most and does not pass. Let that long view steady your next step."
     },
     "9.22": {
-      "themes": ["fear-anxiety", "inner-peace", "purpose"],
+      "themes": [
+        "fear-anxiety",
+        "inner-peace",
+        "purpose"
+      ],
       "explanation": "For those who think of the Divine alone and worship with steady love, Krishna promises to carry what they lack and preserve what they have. This is one of the Gita's tenderest promises. Trust is met by support.",
       "application": "Name what feels like it is missing right now. Do what is yours to do, then leave the gap in larger hands — through prayer, journaling, or simply a slow breath of trust."
     },
     "9.26": {
-      "themes": ["inner-peace", "purpose", "relationships"],
+      "themes": [
+        "inner-peace",
+        "purpose",
+        "relationships"
+      ],
       "explanation": "A leaf, a flower, a fruit, a little water — whatever is offered with devotion is accepted. The value of an offering is not in its price but in the love with which it is given. No one is too small or too poor to worship.",
       "application": "Offer something today with care rather than out of excess: a simple meal, a glass of water, a few minutes of attention. The smallness is not the point; the sincerity is."
     },
     "9.29": {
-      "themes": ["relationships", "inner-peace", "knowledge"],
+      "themes": [
+        "relationships",
+        "inner-peace",
+        "knowledge"
+      ],
       "explanation": "The Divine is the same toward all beings, partial to none and hating none; yet those who worship with love live in the Divine and the Divine lives in them. Love creates a mutual indwelling. Divine evenness is the foundation of our own evenness.",
       "application": "Let the evenness you trust in be something you practise: treat one person today with the same warmth you would show someone you are trying to impress."
     },
     "9.30": {
-      "themes": ["inner-peace", "success-failure", "purpose"],
+      "themes": [
+        "inner-peace",
+        "success-failure",
+        "purpose"
+      ],
       "explanation": "Even a person with a troubled past who turns wholeheartedly to the Divine is to be regarded as righteous, for they have set out on the right path. The Gita is radical about fresh starts. Your history does not disqualify you from turning.",
       "application": "If shame about the past is keeping you from change, let today be the turning point. Make one honest choice in the direction you want to go."
     },
     "9.31": {
-      "themes": ["fear-anxiety", "inner-peace", "patience"],
+      "themes": [
+        "fear-anxiety",
+        "inner-peace",
+        "patience"
+      ],
       "explanation": "Such a person soon becomes righteous and attains lasting peace; the devotee is never lost. The promise is both immediate and long-term. Turning toward good is itself the beginning of peace.",
       "application": "If you have just made a fresh start, protect it with small daily choices. Do not demand instant perfection; look for the peace that comes from being on the right road."
     },
     "9.34": {
-      "themes": ["purpose", "inner-peace", "discipline"],
+      "themes": [
+        "purpose",
+        "inner-peace",
+        "discipline"
+      ],
       "explanation": "Fix your mind on the Divine, be devoted, offer your actions, bow down — and you will come to the Divine. Krishna ends with a wholehearted call to love. The path is personal and complete: thought, action and feeling all turn in one direction.",
       "application": "Choose one reminder of the Divine to carry through the day — an image, a word, a breath — and return to it whenever your mind scatters."
     },
     "10.10": {
-      "themes": ["knowledge", "purpose", "inner-peace"],
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
       "explanation": "To those who are steadily devoted and worship with love, Krishna gives the discerning intelligence by which they come to the Divine. Understanding is shown as a gift that ripens in a loving relationship, not just as a personal achievement. Grace meets sincerity.",
       "application": "When you need clarity, combine your own honest effort with trust: study the situation, ask for guidance in prayer or reflection, and act on the light you are given."
     },
     "10.41": {
-      "themes": ["knowledge", "success-failure", "purpose"],
+      "themes": [
+        "knowledge",
+        "success-failure",
+        "purpose"
+      ],
       "explanation": "Whatever is glorious, beautiful, prosperous or powerful is a spark of Divine splendour. Krishna gives Arjuna a way to see the infinite through the excellent. Admiration can become a doorway to reverence rather than to envy.",
       "application": "Next time something or someone truly impresses you, pause and appreciate it without shrinking yourself. Let excellence point you toward its source, and toward your own best effort."
     },
     "11.33": {
-      "themes": ["fear-anxiety", "karma-duty", "success-failure"],
+      "themes": [
+        "fear-anxiety",
+        "karma-duty",
+        "success-failure"
+      ],
       "explanation": "Rise, win glory, conquer your enemies and enjoy a flourishing kingdom: the outcome is already held in the larger order. Arjuna is told to become an instrument. This is a call to act with courage because the battle is larger than his private fear.",
       "application": "When fear tells you to shrink, remember you are part of something larger than yourself. Take the next brave step and let yourself be an instrument of good."
     },
     "11.55": {
-      "themes": ["karma-duty", "relationships", "inner-peace", "purpose"],
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "inner-peace",
+        "purpose"
+      ],
       "explanation": "The one who works for the Divine, holds the Divine as the goal, loves the Divine and is free from hatred toward any being comes to the Divine. The verse ties action, love and non-hostility together. Devotion is proven by how we act.",
       "application": "Offer one task today for a purpose larger than yourself, and do it without ill will toward anyone involved. Work, love and goodwill become one practice."
     },
+    "12.1": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "relationships"
+      ],
+      "explanation": "Arjuna asks which devotees are better: those who worship the personal Lord with steady devotion, or those who seek the imperishable, formless reality. He is asking a practical question about which path a person can actually walk.",
+      "application": "Do not be ashamed to ask which practice fits you. A sincere question about method is part of finding a path you can live."
+    },
+    "12.2": {
+      "themes": [
+        "discipline",
+        "self-control",
+        "inner-peace"
+      ],
+      "explanation": "Krishna answers that those who fix their minds on him and worship with steady faith and concentration are most united in yoga. Attention and trust are named together.",
+      "application": "Pick one object of devotion or value and return your mind to it faithfully. Consistency of attention matters more than intensity of feeling."
+    },
+    "12.3": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "inner-peace"
+      ],
+      "explanation": "Krishna describes those who seek the indescribable, all-pervading, unthinkable, unchanging reality. The long list of attributes shows how unlike any familiar object this goal is.",
+      "application": "Let yourself sit with mystery without forcing it into a neat picture. Some truths are approached through reverence more than definition."
+    },
+    "12.4": {
+      "themes": [
+        "self-control",
+        "relationships",
+        "inner-peace"
+      ],
+      "explanation": "The worshippers of the formless restrain their senses, see all beings with an even mind, and work for the welfare of all. Their path is proven in conduct.",
+      "application": "Let your inner ideals show in how evenly and kindly you treat people. Contemplation and care for others belong together."
+    },
+    "12.5": {
+      "themes": [
+        "patience",
+        "knowledge",
+        "self-control"
+      ],
+      "explanation": "Krishna acknowledges that those focused on the unmanifest face greater difficulty, because the formless is hard for embodied beings to hold. He honours the path and speaks honestly about it.",
+      "application": "Choose a practice that suits the person you actually are right now. Ambitious methods that leave you discouraged may not be the wisest start."
+    },
+    "12.6": {
+      "themes": [
+        "karma-duty",
+        "relationships",
+        "purpose"
+      ],
+      "explanation": "Krishna asks the devotee to offer all actions to him, hold him as the highest aim, and rest the mind in him alone. Action and devotion become one movement.",
+      "application": "Offer one ordinary task today to something you revere. Let the work be done carefully because it is dedicated, not merely because it is watched."
+    },
+    "12.7": {
+      "themes": [
+        "inner-peace",
+        "relationships",
+        "fear-anxiety"
+      ],
+      "explanation": "Krishna promises to lift from the ocean of birth and death those whose minds are fixed on him. The path is not a lonely climb; the Lord responds and carries.",
+      "application": "When life feels too large to cross alone, remember you are not required to save yourself by willpower. Turn toward what you trust and let yourself be supported."
+    },
     "12.8": {
-      "themes": ["inner-peace", "purpose", "self-control"],
+      "themes": [
+        "inner-peace",
+        "purpose",
+        "self-control"
+      ],
       "explanation": "Fix your mind on the Divine and let your intellect rest there; then you will live in the Divine. This is the highest and simplest instruction. Concentration is not strained effort; it is steady love.",
       "application": "Pick one phrase, image or feeling of the Divine and return your attention to it during the day's ordinary tasks. Let your thoughts learn the way home."
     },
     "12.9": {
-      "themes": ["discipline", "patience", "self-control"],
+      "themes": [
+        "discipline",
+        "patience",
+        "self-control"
+      ],
       "explanation": "If you cannot fix your mind steadily on the Divine, then train it by constant practice. Krishna meets different temperaments where they are. Even a wandering mind can be trained by patient repetition.",
       "application": "If deep focus feels out of reach, commit to a tiny daily practice at the same time each day. Show up even when it feels dry; repetition is the teacher."
     },
     "12.10": {
-      "themes": ["karma-duty", "patience", "purpose"],
+      "themes": [
+        "karma-duty",
+        "patience",
+        "purpose"
+      ],
       "explanation": "If you are not yet able to practise contemplation, dedicate your actions to the Divine and do your work for that sake; even this will bring you to the goal. Devotion can begin with what you already do. Ordinary work becomes the training ground.",
       "application": "Offer one ordinary task today to a larger good — serving your family, your community, or your own growth. Do it with the same care you would give a sacred act."
     },
     "12.11": {
-      "themes": ["attachment", "fear-anxiety", "karma-duty"],
+      "themes": [
+        "attachment",
+        "fear-anxiety",
+        "karma-duty"
+      ],
       "explanation": "If even that feels too hard, take refuge in the Divine, restrain yourself, and let go of the fruits of your actions. The path bends all the way down to where you are. Renunciation of results is possible even for the exhausted.",
       "application": "If you are overwhelmed, stop trying to fix everything. Do one small right action, and release your grip on how it turns out."
     },
+    "12.12": {
+      "themes": [
+        "knowledge",
+        "attachment",
+        "inner-peace"
+      ],
+      "explanation": "Krishna ranks knowledge above mechanical practice, meditation above knowledge, and letting go of the fruits of action above meditation, because peace follows such release. The ladder leads to inner freedom.",
+      "application": "Do not mistake more activity or more information for progress. Ask where you can genuinely release a result and let peace do its work."
+    },
     "12.13": {
-      "themes": ["relationships", "inner-peace", "self-control"],
+      "themes": [
+        "relationships",
+        "inner-peace",
+        "self-control"
+      ],
       "explanation": "The beloved of the Divine is free from hatred toward any being, friendly and compassionate, without possessiveness or pride, equal in pleasure and pain, and forgiving. This is the Gita's portrait of love in action. Each quality is a practice, not a mood.",
       "application": "Choose one of these qualities today — compassion, forgiveness or non-possessiveness — and practise it deliberately in one interaction."
     },
     "12.14": {
-      "themes": ["inner-peace", "discipline", "self-control"],
+      "themes": [
+        "inner-peace",
+        "discipline",
+        "self-control"
+      ],
       "explanation": "Content, self-controlled, resolute, with mind and intellect dedicated to the Divine — such a person is dear. Contentment here is not passivity; it is the ground from which steady effort grows. Inner order makes outer devotion possible.",
       "application": "Start the day by naming what is already enough. Then choose one disciplined action and do it steadily, without needing the day to go your way."
     },
     "12.15": {
-      "themes": ["relationships", "anger", "fear-anxiety", "inner-peace"],
+      "themes": [
+        "relationships",
+        "anger",
+        "fear-anxiety",
+        "inner-peace"
+      ],
       "explanation": "The beloved does not agitate others and is not agitated by them, free from the sway of joy, anger and fear. This is a portrait of a person whose presence calms rather than disturbs. Peacefulness is relational.",
       "application": "Notice how your words and mood land on others today. Before reacting, take one breath and choose a response that will not spread the agitation."
     },
+    "12.16": {
+      "themes": [
+        "attachment",
+        "self-control",
+        "inner-peace"
+      ],
+      "explanation": "The beloved devotee expects nothing, is pure, skilful, unruffled, and has ceased starting things from self-importance. Calm competence replaces anxious striving.",
+      "application": "Do your work well and then stop demanding that it turn out a certain way. Let skill and steadiness matter more than credit."
+    },
+    "12.17": {
+      "themes": [
+        "inner-peace",
+        "anger",
+        "attachment"
+      ],
+      "explanation": "The devotee neither rejoices wildly nor hates, neither grieves nor craves, and meets good and bad fortune with the same steadiness. This is equanimity, not emotional numbness.",
+      "application": "Notice a recent high or low that pulled you off centre. Practise meeting the next one with a steadier heart, without suppressing how you feel."
+    },
     "12.18": {
-      "themes": ["inner-peace", "relationships", "attachment"],
+      "themes": [
+        "inner-peace",
+        "relationships",
+        "attachment"
+      ],
       "explanation": "The beloved is the same toward friend and enemy, in honour and dishonour, in cold and heat, pleasure and pain, free from attachment. Evenness is not coldness; it is love that is not swayed by preference or flattery. To see the same Self in all is to be unshakeable.",
       "application": "When someone treats you unfairly or flatters you excessively, try to stay the same inside. Respond from your values, not from the pressure of the moment."
     },
     "12.19": {
-      "themes": ["success-failure", "inner-peace", "attachment"],
+      "themes": [
+        "success-failure",
+        "inner-peace",
+        "attachment"
+      ],
       "explanation": "The beloved is the same in praise and blame, silent, content with whatever comes, without a fixed home, steady in mind and full of devotion. Freedom from praise and blame is a mark of deep inner security. Contentment frees the heart from needing the world's approval.",
       "application": "When you receive feedback, praise or criticism, ask: ‘What is true here?’ Take what is useful, leave the rest, and do not let either one own you."
     },
+    "12.20": {
+      "themes": [
+        "relationships",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "Krishna closes by saying those who follow this teaching with faith and hold him as the highest aim are exceedingly dear to him. The chapter ends with an invitation, not a demand.",
+      "application": "Treat the path as a relationship built on trust. Keep returning to what you have understood, and trust that steady affection will grow."
+    },
     "13.7": {
-      "themes": ["relationships", "discipline", "self-control", "knowledge"],
+      "themes": [
+        "relationships",
+        "discipline",
+        "self-control",
+        "knowledge"
+      ],
       "explanation": "Humility, sincerity, harmlessness, forgiveness, straightforwardness, service of one's teacher, purity, steadiness and self-control are named as knowledge. These qualities are not just moral decorations; they are how wisdom shows up in a person. Character and understanding grow together.",
       "application": "Pick one quality from this list you would like to strengthen, and look for a small, real opportunity to practise it today."
     },
     "13.8": {
-      "themes": ["attachment", "knowledge", "inner-peace"],
+      "themes": [
+        "attachment",
+        "knowledge",
+        "inner-peace"
+      ],
       "explanation": "Renunciation of sense-pleasures, absence of pride, and clear awareness of the pain in birth, aging, disease and death are also called knowledge. Seeing life clearly, without denial, loosens craving. Wisdom includes a sober look at what is fragile.",
       "application": "When you are tempted to chase a quick pleasure, briefly remember how fleeting it is. Choose what you would still value in ten years."
     },
     "13.28": {
-      "themes": ["relationships", "inner-peace", "knowledge"],
+      "themes": [
+        "relationships",
+        "inner-peace",
+        "knowledge"
+      ],
       "explanation": "The one who sees the same Lord dwelling equally in all beings, the imperishable within the perishable, truly sees. Equal vision is the practical form of knowledge. Whoever sees the Divine everywhere cannot be careless about how they treat others.",
       "application": "Look for the presence of the same life in someone you find difficult. Let that recognition change one concrete action today."
     },
     "13.34": {
-      "themes": ["knowledge", "purpose", "inner-peace"],
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
       "explanation": "Those who see with the eye of wisdom the difference between the field (matter) and its knower (Spirit), and understand liberation from the field, attain the Supreme. The verse sums up the whole chapter. Discernment between the unchanging knower and changing experience is the door to freedom.",
       "application": "When life's changes overwhelm you, step back and notice the awareness that is watching the change. You are not only the weather; you are also the sky."
     },
     "14.26": {
-      "themes": ["inner-peace", "purpose", "self-control"],
+      "themes": [
+        "inner-peace",
+        "purpose",
+        "self-control"
+      ],
       "explanation": "One who serves the Divine with unswerving devotion crosses beyond the three qualities of nature and becomes one with the Divine. Devotion is presented as a way to rise above the changing moods of the mind. Steadfast love is a force stronger than temperament.",
       "application": "When your mood is heavy or restless, do not build your identity on it. Return to one simple act of devotion or service, and let it steady you."
     },
+    "15.1": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "Krishna pictures the world as an upside-down tree whose roots are above and whose branches spread below, with scripture as its leaves. The image turns our usual view of where life comes from.",
+      "application": "When you look at the visible world, remember it is not the whole story. Ask where your life is rooted, not only what its branches display."
+    },
+    "15.2": {
+      "themes": [
+        "attachment",
+        "self-control",
+        "knowledge"
+      ],
+      "explanation": "The tree's branches are fed by the three qualities of nature, its buds are sense objects, and its roots trail down through karma. Desire and action keep the world-tree growing.",
+      "application": "Notice what feeds your own branches: which desires and habits keep you circling? See the pattern before trying to change it."
+    },
+    "15.3": {
+      "themes": [
+        "attachment",
+        "patience",
+        "discipline"
+      ],
+      "explanation": "The tree's form, origin, and end are hard to see, so Krishna says to cut it at the root with the strong axe of non-attachment. It is clinging that is cut, not the world itself.",
+      "application": "Pick one attachment that keeps pulling you back into the same worry or craving. Practice loosening it a little each day with steady discipline."
+    },
+    "15.4": {
+      "themes": [
+        "purpose",
+        "knowledge",
+        "inner-peace"
+      ],
+      "explanation": "After cutting the tree, the seeker looks for the path of no return and takes refuge in the Primal Person from whom the world came forth. Letting go has a destination.",
+      "application": "Letting go is not emptiness. When you release a lesser attachment, turn toward the source or value that makes your life meaningful."
+    },
     "15.5": {
-      "themes": ["attachment", "self-control", "inner-peace", "knowledge"],
+      "themes": [
+        "attachment",
+        "self-control",
+        "inner-peace",
+        "knowledge"
+      ],
       "explanation": "Freed from pride and delusion, with the craving for sense-contact overcome, ever dwelling in the Self, with desires gone and freed from the pairs of pleasure and pain, the wise reach the imperishable state. Freedom is described as a series of lettings-go. The destination is beyond opposites.",
       "application": "Choose one craving or one pair of opposites (praise and blame, comfort and discomfort) that runs you. Practise loosening your grip on it today."
     },
+    "15.6": {
+      "themes": [
+        "inner-peace",
+        "knowledge",
+        "purpose"
+      ],
+      "explanation": "The supreme abode is not lit by sun, moon, or fire, and those who reach it do not return. It is the source of light, beyond the senses.",
+      "application": "Set aside a quiet moment to remember that the deepest light is not something you produce or control. Rest in that source with reverence."
+    },
+    "15.7": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "purpose"
+      ],
+      "explanation": "The eternal self in every living being is a portion of Krishna, yet it is caught up through the senses and mind in nature. We come from the Lord and still struggle with desire.",
+      "application": "Honour the dignity in yourself and others while acknowledging the pull of the senses. Practice seeing the deeper self behind the passing mood."
+    },
+    "15.8": {
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "knowledge"
+      ],
+      "explanation": "As the wind carries a flower's fragrance, the self carries the mind and senses from one body to the next. What we shape inwardly travels with us.",
+      "application": "Pay attention to the mental atmosphere you carry from day to day. Cultivate a fragrance of calm and kindness that can travel with you."
+    },
+    "15.9": {
+      "themes": [
+        "self-control",
+        "knowledge",
+        "inner-peace"
+      ],
+      "explanation": "The self perceives through ear, eye, touch, taste, smell, and mind, and experiences their objects. You are the one who experiences, not merely the senses themselves.",
+      "application": "When a sense impression is strong, remember there is a witness behind it. Pause and notice the one who is aware."
+    },
+    "15.10": {
+      "themes": [
+        "knowledge",
+        "self-control",
+        "patience"
+      ],
+      "explanation": "The deluded do not see the self as it stays, departs, or enjoys through the qualities; only those with the eye of knowledge see it. Not everyone notices the experiencer.",
+      "application": "Do not assume that everyone perceives the same depth. Cultivate the kind of attention that looks beneath the surface of experience."
+    },
+    "15.11": {
+      "themes": [
+        "discipline",
+        "patience",
+        "self-control"
+      ],
+      "explanation": "Yogis who strive with a purified self and discernment see the self within, while those without inner formation do not, even when they try. Effort needs a prepared instrument.",
+      "application": "Pair effort with inner purification and honest self-observation. How you live shapes your ability to see clearly."
+    },
+    "15.12": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ],
+      "explanation": "The light in the sun, moon, and fire belongs to Krishna. The Divine is not absent from the visible world but shines through it.",
+      "application": "When sunlight, moonlight, or firelight catches your attention, let it remind you of the source behind all light. Receive ordinary beauty as a gift."
+    },
+    "15.13": {
+      "themes": [
+        "inner-peace",
+        "relationships",
+        "purpose"
+      ],
+      "explanation": "Krishna enters the earth and sustains all beings, and as the moon of life-giving sap nourishes plants. Soil, food, and water are expressions of divine support.",
+      "application": "Before eating or working with the earth's gifts, pause in gratitude. Remember that your life is sustained by energies you did not create."
+    },
+    "15.14": {
+      "themes": [
+        "inner-peace",
+        "self-control",
+        "knowledge"
+      ],
+      "explanation": "Becoming the fire of digestion and joining with the vital breaths, Krishna digests all food in every body. The sacred is present in the most ordinary bodily processes.",
+      "application": "Treat your breath and digestion as gifts rather than background noise. Care for your body with respect, for the Divine is present even there."
+    },
     "15.15": {
-      "themes": ["knowledge", "purpose", "inner-peace"],
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
       "explanation": "The Divine is seated in every heart; from the Divine come memory, knowledge and their loss; the Divine is what the scriptures point to. This verse makes the inner search personal. The intelligence you use to seek is already a gift.",
       "application": "Before study or reflection, pause and bow inwardly to the source of intelligence. Ask for clarity, then do the work with a humble mind."
     },
+    "15.16": {
+      "themes": [
+        "knowledge",
+        "inner-peace",
+        "purpose"
+      ],
+      "explanation": "Krishna names two kinds of beings: the perishable (all changing life) and the imperishable (the unchanging). This distinction prepares for a higher truth.",
+      "application": "Distinguish between what in you is changing and what is enduring. Do not confuse your passing conditions with your deepest ground."
+    },
+    "15.17": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "Beyond both the perishable and the imperishable stands the Supreme Self, who pervades and sustains the worlds. The highest reality is a living Lord, not an abstraction.",
+      "application": "Let your understanding reach beyond opposites to a steady source. Seek a ground that holds both change and stillness together."
+    },
+    "15.18": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ],
+      "explanation": "Because Krishna surpasses both the perishable and the imperishable, the scriptures call him Purushottama, the Supreme Person. The title answers the chapter's question.",
+      "application": "Remember that the deepest reality is not a theory but a presence. Let your study of scripture lead you toward relationship and reverence."
+    },
+    "15.19": {
+      "themes": [
+        "knowledge",
+        "relationships",
+        "purpose"
+      ],
+      "explanation": "Whoever sees Krishna as the Supreme Person, free from delusion, knows all and worships him wholeheartedly. Truth about the Lord is meant to be lived.",
+      "application": "Let what you learn about the Divine turn your whole life toward it. Knowledge matures when it becomes devotion and service."
+    },
+    "15.20": {
+      "themes": [
+        "knowledge",
+        "purpose",
+        "discipline"
+      ],
+      "explanation": "Krishna calls this the most profound teaching and says whoever understands it becomes wise and fulfilled. The chapter ends with a plain promise of completion.",
+      "application": "Return to the deepest things you have learned and let them shape your life. Understanding becomes fulfillment only when you live it."
+    },
     "16.1": {
-      "themes": ["fear-anxiety", "discipline", "knowledge"],
+      "themes": [
+        "fear-anxiety",
+        "discipline",
+        "knowledge"
+      ],
       "explanation": "Fearlessness, purity of heart, steadiness in knowledge and yoga, generosity, self-control, sacrifice, study of scripture, austerity and straightforwardness are the marks of a divine nature. Fearlessness comes first in the list. These qualities are presented as a treasury to cultivate.",
       "application": "Pick one quality from this verse and make it your quiet theme for the week. Fearlessness can begin with one small honest action."
     },
     "16.2": {
-      "themes": ["relationships", "anger", "inner-peace"],
+      "themes": [
+        "relationships",
+        "anger",
+        "inner-peace"
+      ],
       "explanation": "Non-violence, truthfulness, absence of anger, renunciation, peacefulness, refusal to slander, compassion for beings, absence of greed, gentleness, modesty and steadiness are divine qualities. The list is intensely practical. Each quality is about how we hold other people.",
       "application": "Choose one of these today: speak the truth kindly, refuse to gossip, or let go of one resentment. Small acts build a gentle character."
     },
     "16.3": {
-      "themes": ["patience", "relationships", "anger", "inner-peace"],
+      "themes": [
+        "patience",
+        "relationships",
+        "anger",
+        "inner-peace"
+      ],
       "explanation": "Vigour, forgiveness, fortitude, purity, freedom from hatred and from pride belong to one with a divine nature. Strength and gentleness are held together here. Forgiveness is not weakness; it is inner strength that refuses to carry poison.",
       "application": "If you are holding a grudge, ask what carrying it costs you. Forgiveness does not mean excusing harm; it means releasing the weight so you can move freely."
     },
     "16.21": {
-      "themes": ["self-control", "anger", "attachment"],
+      "themes": [
+        "self-control",
+        "anger",
+        "attachment"
+      ],
       "explanation": "Desire, anger and greed are the three gates to self-destruction. Krishna says plainly: abandon them. These three forces pull a person away from clarity and peace. Naming them as gates gives us something concrete to guard.",
       "application": "Notice which of the three — craving, anger or grasping — is loudest in you today. When it appears at the gate, pause and choose not to walk through."
     },
     "17.15": {
-      "themes": ["relationships", "anger", "discipline"],
+      "themes": [
+        "relationships",
+        "anger",
+        "discipline"
+      ],
       "explanation": "Speech that does not agitate, that is truthful, kind and beneficial, together with regular study, is called austerity of speech. The Gita gives a practical test for our words. Truth and kindness are meant to work together.",
       "application": "Before speaking, especially in a tense moment, run your words through four gates: Is it true? Is it kind? Is it useful? Is it the right time?"
     },
     "17.16": {
-      "themes": ["inner-peace", "self-control", "discipline"],
+      "themes": [
+        "inner-peace",
+        "self-control",
+        "discipline"
+      ],
       "explanation": "Serenity of mind, gentleness, silence, self-control and purity of intention are called austerity of the mind. Inner discipline is quieter than outer discipline. A calm, kind mind is a form of tapas.",
       "application": "Set aside two minutes of silence today. Let your mind settle, and choose one gentle response you will carry into your next conversation."
     },
     "18.30": {
-      "themes": ["knowledge", "purpose", "fear-anxiety"],
+      "themes": [
+        "knowledge",
+        "purpose",
+        "fear-anxiety"
+      ],
       "explanation": "The pure intellect knows what to do and what not to do, what is to be feared and what is not, and what binds and what liberates. Wisdom here is practical discernment, not abstract cleverness. It is the ability to see clearly when choosing.",
       "application": "When facing a decision, write down: What is the right action? What am I afraid of, and is that fear reasonable? What frees me, and what traps me?"
     },
     "18.37": {
-      "themes": ["patience", "discipline", "inner-peace"],
+      "themes": [
+        "patience",
+        "discipline",
+        "inner-peace"
+      ],
       "explanation": "The joy that seems like poison at first but becomes nectar in the end, born of clarity of the Self, is said to be pure. Worthwhile things often begin with difficulty. Delayed gratification is a sign of clarity.",
       "application": "Choose one good thing that feels hard now — study, exercise, an honest conversation — and remember that its sweetness often arrives later. Give it ten more minutes today."
     },
     "18.45": {
-      "themes": ["purpose", "karma-duty", "success-failure"],
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "success-failure"
+      ],
       "explanation": "Everyone who is devoted to their own work attains perfection. Krishna then promises to explain how. The verse dignifies ordinary labour: your duty, done wholeheartedly, is a path to growth.",
       "application": "Do the work in front of you today as if it mattered — because it does. Give it real attention rather than waiting for a more important task."
     },
     "18.46": {
-      "themes": ["karma-duty", "purpose", "inner-peace"],
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "inner-peace"
+      ],
       "explanation": "By worshipping through one's own work the source of all beings, who pervades everything, a person attains perfection. Work becomes worship when it is offered to the whole. The sacred is not only in temples; it is in the purpose behind your labour.",
       "application": "Ask who your work serves beyond yourself. Dedicate today's main task to that person or purpose, and do it with care."
     },
     "18.47": {
-      "themes": ["purpose", "karma-duty", "success-failure"],
+      "themes": [
+        "purpose",
+        "karma-duty",
+        "success-failure"
+      ],
       "explanation": "Better one's own duty, even if imperfect, than another's duty performed well. One who does the work that fits their nature incurs no fault. Authenticity matters more than comparison. Your path may look less impressive, but it is yours.",
       "application": "Stop comparing your behind-the-scenes with someone else's highlight reel. Ask what your own nature and situation truly call for, and honour it."
     },
     "18.48": {
-      "themes": ["karma-duty", "patience", "purpose"],
+      "themes": [
+        "karma-duty",
+        "patience",
+        "purpose"
+      ],
       "explanation": "Do not abandon the work that has fallen to you simply because it has flaws; all undertakings are shadowed by defects, as fire is veiled by smoke. Krishna normalises imperfection. A flawed but sincere effort is still the right path.",
       "application": "If you have been waiting to start until you can do something perfectly, start imperfectly today. Smoke does not mean there is no fire."
     },
     "18.53": {
-      "themes": ["inner-peace", "anger", "attachment"],
+      "themes": [
+        "inner-peace",
+        "anger",
+        "attachment"
+      ],
       "explanation": "Letting go of selfishness, violence, arrogance, desire, anger and possessiveness, peaceful and free of ‘mine’, a person becomes fit for union with the Divine. Peace is shown as the fruit of releasing these heavy possessions of the ego. Inner freedom is prepared by how we hold power and desire.",
       "application": "Choose one form of ‘mine’ to loosen today — a grudge, a need to control, or a possession you cling to. Notice the peace that follows."
     },
     "18.58": {
-      "themes": ["fear-anxiety", "self-control", "success-failure"],
+      "themes": [
+        "fear-anxiety",
+        "self-control",
+        "success-failure"
+      ],
       "explanation": "Fix your mind on the Divine and by grace you will cross all obstacles; but if pride makes you refuse to listen, you will stumble. The verse pairs trust with humility. Obstacles are crossed not by force alone but by a mind that stays connected and teachable.",
       "application": "When you hit a wall, pause and ask: Am I forcing this from pride, or am I open to guidance? Then take one step from trust."
     },
     "18.63": {
-      "themes": ["purpose", "knowledge", "inner-peace"],
+      "themes": [
+        "purpose",
+        "knowledge",
+        "inner-peace"
+      ],
       "explanation": "Krishna says he has revealed the deepest truth, and then tells Arjuna to reflect on it fully and do as he chooses. The Gita ends its teaching with freedom, not coercion. You are given the map; the walk is yours.",
       "application": "Before an important decision, give yourself time to think it through completely. Then choose freely and take responsibility for the choice."
     },
     "18.66": {
-      "themes": ["fear-anxiety", "inner-peace", "purpose"],
+      "themes": [
+        "fear-anxiety",
+        "inner-peace",
+        "purpose"
+      ],
       "explanation": "Abandoning all other refuges, take refuge in the Divine alone; Krishna promises to free the devotee from all sins, and adds: do not grieve. This is the Gita's final invitation to trust. Release is not earned by perfect performance; it is received by surrender.",
       "application": "When you have done what you can and anxiety still remains, say a simple prayer of surrender: ‘I have done my part; I leave the rest to you.’ Then rest."
     },
     "18.73": {
-      "themes": ["purpose", "knowledge", "fear-anxiety"],
+      "themes": [
+        "purpose",
+        "knowledge",
+        "fear-anxiety"
+      ],
       "explanation": "Arjuna says his delusion is gone, his memory has returned by grace, his doubts are dispelled, and he is ready to act. The dialogue ends with a changed person. Wisdom works when it brings us back to our senses and our resolve.",
       "application": "After reflecting on something that helped you today, name one doubt that feels lighter and one action you are now ready to take."
     },
     "18.78": {
-      "themes": ["success-failure", "inner-peace", "karma-duty"],
+      "themes": [
+        "success-failure",
+        "inner-peace",
+        "karma-duty"
+      ],
       "explanation": "Wherever Krishna, the Lord of Yoga, and Arjuna, the archer, are together, there will surely be prosperity, victory, well-being and firm wisdom. The verse is a closing promise about alignment: grace and human effort together. It is also an invitation to keep good company and good counsel.",
       "application": "Ask whether your effort is aligned with the highest wisdom you know. Pair your action with good counsel, and walk on with confidence."
     }
