@@ -1,0 +1,1507 @@
+{
+  "locale": "en",
+  "languageName": "English",
+  "chapter": 5,
+  "note": "Original Sāra editorial study notes (Level 3). Written for Sāra; not a translation and not the words of any traditional commentator.",
+  "entries": {
+    "5.1": {
+      "context": "Chapter 4 ends by telling Arjuna to cut his doubt and arise. Along the way Krishna praised letting go and praised acting without attachment. Arjuna hears two directions and cannot tell which one is meant for him. So he asks directly for a single, decisive answer before the battle.",
+      "wordMeanings": [
+        {
+          "term": "संन्यासम्",
+          "transliteration": "saṃnyāsam",
+          "meaning": "renunciation, giving up",
+          "significance": "Here it is specifically the giving up of actions; Krishna’s answer will show that the word also names an inner freedom from craving and hate."
+        },
+        {
+          "term": "कर्मणाम्",
+          "transliteration": "karmaṇām",
+          "meaning": "of actions",
+          "significance": "A genitive plural tied to renunciation. Arjuna is asking about leaving duties and work, not merely giving up possessions or comfort."
+        },
+        {
+          "term": "योगम्",
+          "transliteration": "yogam",
+          "meaning": "the path of disciplined action",
+          "significance": "In this context it means karma-yoga, doing one’s work with steadiness and without clinging, not the later eight-limbed system."
+        },
+        {
+          "term": "शंससि",
+          "transliteration": "śaṃsasi",
+          "meaning": "you praise, recommend",
+          "significance": "From the root śaṃs, to praise or declare. Arjuna’s complaint is that Krishna keeps commending both, so he cannot tell what to follow."
+        },
+        {
+          "term": "श्रेयः",
+          "transliteration": "śreyaḥ",
+          "meaning": "the better, the higher good",
+          "significance": "Not merely the easier option. Arjuna wants to know which choice leads to his highest welfare, so the question is about salvation, not convenience."
+        },
+        {
+          "term": "सुनिश्चितम्",
+          "transliteration": "suniścitam",
+          "meaning": "definitively, with certainty",
+          "significance": "The prefix su- strengthens niścita, settled or decided. Arjuna asks for a clear verdict, not a balanced survey that leaves him where he started."
+        }
+      ],
+      "deeperMeaning": "Arjuna is not asking a scholarly question about the meaning of a word. He has heard Krishna praise work done without clinging (2.47–48) and then praise the person who seems to do nothing at all (4.20) and the sacrifice of knowledge (4.33). Both sound worthwhile; he needs to know which one he is supposed to live. His question gives the chapter its shape.\n\n‘Renunciation of actions’ can mean leaving a householder’s duties for a renunciant’s life, and the chapter will keep testing how far that is what Krishna means. Arjuna assumes the two are alternatives and wants one of them. His demand for certainty is honest: he does not want a diplomatic answer that honours both. The teacher takes the question seriously and answers, but his reply also widens the terms of the question. Commentators note that the whole of chapter 5 unfolds from this one request.",
+      "krishnaTeaching": "Before any new teaching, the text shows a student naming his confusion in plain words and asking his teacher for a definite answer. The listener is invited to see honest bewilderment as a beginning for learning, not a failure. Nothing is answered yet; the question itself trains us to ask precisely.",
+      "everydayApplication": "A common strain is deciding between two pieces of good advice. One mentor says leave the job that is eating you; another says stay and learn to do it well. One book says let go of people; another says stay and love them. Arjuna shows the right move: when teachings seem to conflict, ask someone you trust which one applies to the situation in front of you, rather than collecting more contradictory opinions. Naming exactly what is confusing turns a fog of worry into something a teacher can answer. It takes humility not to pick whichever reply you already wanted.",
+      "reflectionQuestions": [
+        "Where do you hear yourself asking which of two good things you should actually do?",
+        "Who could you ask for a specific, settled answer instead of more opinions?",
+        "What would it mean to name your confusion as plainly as Arjuna does here?"
+      ]
+    },
+    "5.2": {
+      "context": "Krishna answers in one verse, and the answer has two halves. He does not tell Arjuna that one path is safe and the other dangerous. Both, he says, bring the highest good. Yet he also gives a ranking, with a small ‘but’ between the two halves. The rest of the chapter explains why he ranks them so.",
+      "wordMeanings": [
+        {
+          "term": "निःश्रेयसकरौ",
+          "transliteration": "niḥśreyasakarau",
+          "meaning": "both leading to the highest good",
+          "significance": "A compound of niḥśreyasa, highest welfare or liberation, and kara, making. Both paths are effective, so the ranking that follows is not about one succeeding and the other failing."
+        },
+        {
+          "term": "उभौ",
+          "transliteration": "ubhau",
+          "meaning": "both",
+          "significance": "The dual form refuses to let praise of one path become a dismissal of the other. Arjuna’s either/or is already being loosened before Krishna chooses."
+        },
+        {
+          "term": "तु",
+          "transliteration": "tu",
+          "meaning": "but, however",
+          "significance": "A small particle that marks the turn from equality to ranking. It signals that a real comparison is coming, not a contradiction of the first half."
+        },
+        {
+          "term": "कर्मसंन्यासात्",
+          "transliteration": "karmasaṃnyāsāt",
+          "meaning": "than renunciation of action",
+          "significance": "An ablative of comparison. The contrast is specifically with leaving actions behind, not with the inner freedom that 5.3 will call true renunciation."
+        },
+        {
+          "term": "कर्मयोगः",
+          "transliteration": "karmayogaḥ",
+          "meaning": "the yoga of action",
+          "significance": "Doing one’s duty with a steady and unattached mind, the path Krishna has urged since chapter 2. It is activity, but activity that disciplines the heart."
+        },
+        {
+          "term": "विशिष्यते",
+          "transliteration": "viśiṣyate",
+          "meaning": "is better, excels, stands higher",
+          "significance": "From viśiṣ, to distinguish or surpass. Krishna states a judgment of superiority for Arjuna’s situation, not a verdict that renunciation is worthless."
+        }
+      ],
+      "deeperMeaning": "Two things are said together, and neither should be dropped. First, both renunciation and the path of action lead to the highest human good. The dual ‘both’ matters: Krishna is not warning that renunciants miss the goal. Second, he still ranks karma-yoga above leaving action. Arjuna asked for one, and he is given one.\n\nWhy the ranking? The next verse redefines renunciation as freedom from craving and aversion, and 5.6 adds that renunciation is hard to reach without yoga in the sense of disciplined action. On that reading, action performed with an unattached mind is itself a training in renunciation; walking away from duties can be an escape when the push and pull inside have not been loosened. Traditional teachers stress different sides of this: some hold that formal renunciation remains a valid path for a mature person, while others emphasise that the Gita makes inner non-attachment the heart of sannyāsa. The verse does not settle which lifestyle all listeners should adopt; it tells Arjuna which path is better for one in his position.",
+      "krishnaTeaching": "Krishna shows that ‘both are valid’ and ‘this one is better for you’ need not conflict. The listener is asked to hold two truths together: renunciation leads to the highest good, and yet for Arjuna the discipline of action is the stronger path. The change of understanding is to stop expecting a single verdict that makes the other path worthless.",
+      "everydayApplication": "A young professional wonders whether to quit a demanding job and go and serve somewhere quiet, or to stay in the office and learn to work differently. Friends split over which is more spiritual. Krishna’s answer is neither a romantic yes to quitting nor a blanket no. He values both destinations, then weighs which road forms the person better where he stands. The practical check arrives in the next verse: is the urge to leave a wish to be free, or is it aversion dressed as renunciation? Staying and doing the work cleanly can untie the same knot. Leaving can also be right, at the right time.",
+      "reflectionQuestions": [
+        "Which of your current decisions is really a choice between two forms of good?",
+        "When you think of renouncing something, how much is freedom and how much is avoidance?",
+        "What would change if you treated your present duties as training in letting go?"
+      ]
+    },
+    "5.3": {
+      "context": "Krishna has just called the active path better for Arjuna than giving up action. That could sound as if he values work more than renunciation. This verse corrects the impression by describing who is truly a renouncer: not the person who walks away, but the one who no longer hates or craves. From here the chapter builds its case that inner freedom is the real issue.",
+      "wordMeanings": [
+        {
+          "term": "नित्यसंन्यासी",
+          "transliteration": "nityasaṃnyāsī",
+          "meaning": "the constant renouncer, renouncer at all times",
+          "significance": "Nitya means always, constant. Renunciation here is not a single ceremony or a change of dress, but a settled way of being that holds through every kind of day."
+        },
+        {
+          "term": "द्वेष्टि",
+          "transliteration": "dveṣṭi",
+          "meaning": "hates, dislikes, shrinks from",
+          "significance": "The movement of the heart away from what is unpleasant. In this definition of renunciation, aversion is named first, showing that letting go is as much about dislike as about desire."
+        },
+        {
+          "term": "काङ्क्षति",
+          "transliteration": "kāṅkṣati",
+          "meaning": "craves, longs for, desires",
+          "significance": "From kāṅkṣ, to wish or expect. Paired with hatred, it describes the whole push and pull of a mind that measures everything by what it wants."
+        },
+        {
+          "term": "निर्द्वन्द्वः",
+          "transliteration": "nirdvandvaḥ",
+          "meaning": "free from the pairs of opposites",
+          "significance": "Dvandva means a pair, such as pleasure and pain, praise and blame. To be nirdvandva is not to have no feelings, but not to be torn and driven by them."
+        },
+        {
+          "term": "सुखम्",
+          "transliteration": "sukham",
+          "meaning": "easily, smoothly, without strain",
+          "significance": "An adverb here, not the noun for pleasure. The released person is freed with ease — not by wrenching oneself loose, but because the hold was already loosening."
+        },
+        {
+          "term": "प्रमुच्यते",
+          "transliteration": "pramucyate",
+          "meaning": "is released, freed",
+          "significance": "The prefix pra- intensifies muc, to loose or let go. The passive voice presents freedom from bondage as something that happens to such a person, not as another achievement."
+        }
+      ],
+      "deeperMeaning": "The verse quietly widens what it means to renounce. The true renouncer is not identified by robes, a forest, or a farewell to responsibility, but by two absences: no hatred and no craving. And the renouncer is ‘constant’ — this is not a mood for retreats but an established way of being. Once renunciation is defined from within, the earlier ranking makes sense. If the heart free from the push and pull of like and dislike is what renunciation means, then doing one’s work while free of those pulls is renunciation in practice. 2.55–56 describes a similar person, one who has put down craving and aversion.\n\n‘Nirdvandva’ means beyond the pairs, such as pleasure and pain, praise and blame, success and failure. It does not mean having no preferences or no feelings; it means not being split and driven by them. Only then, the verse says, is one released from bondage easily: the rope was loosening all along. Commentators differ on whether this absence of desire and aversion is complete in this life or a direction of maturity. The verse presents a description to recognise, not a switch to flip, and it does not ask anyone to deny what they like or dislike.",
+      "krishnaTeaching": "Krishna moves the test of renunciation from appearance to the heart. Anyone who is free from hating and craving is a renouncer already, whatever they do for a living. The listener is asked to see that the freedom worth having is not the absence of activity, but release from the pull of like and dislike within it.",
+      "everydayApplication": "Evidence of this teaching sits in ordinary days. Someone moves cities to leave behind a stressful role, only to find the same irritation returning at the new desk. Another person keeps a demanding job and a difficult family situation, but gradually stops needing the day to go their way. The first change is external renunciation; the second, says Krishna, is the renunciation that frees. That does not make the first meaningless, nor does it mean staying where you are is always wise. It suggests a searching question when the urge to leave rises: am I going to be free, or to stop feeling dislike?",
+      "reflectionQuestions": [
+        "When you have removed something you strongly disliked from your life, did the dislike itself go with it?",
+        "What is one like or dislike you would like to stop driving your decisions this week?",
+        "Which person do you know who seems free without withdrawing from ordinary life?"
+      ]
+    },
+    "5.4": {
+      "context": "Krishna has defined the true renouncer by inner freedom, not an outer change of role. Now he turns to the apparent split in his own teaching, the one that prompted Arjuna’s question. He uses two names for the paths, sāṅkhya and yoga, and says that only the immature separate them. The wise see one thing, as the next verses explain.",
+      "wordMeanings": [
+        {
+          "term": "साङ्ख्ययोगौ",
+          "transliteration": "sāṅkhyayogau",
+          "meaning": "the paths of knowledge and of action",
+          "significance": "A dual compound. Here sāṅkhya names the way of knowledge and renunciation, and yoga the way of disciplined action; it does not refer to the later philosophical school called Sāṅkhya."
+        },
+        {
+          "term": "बालाः",
+          "transliteration": "bālāḥ",
+          "meaning": "the immature, the unwise",
+          "significance": "Not children by age, but people who have not looked deeply. The label describes a way of seeing that splits what belongs together, not a class of persons to despise."
+        },
+        {
+          "term": "पण्डिताः",
+          "transliteration": "paṇḍitāḥ",
+          "meaning": "the wise, the learned",
+          "significance": "In the Gita a paṇḍita is not mainly a person with book-learning but one who sees things as they are. The verse contrasts two kinds of perception."
+        },
+        {
+          "term": "एकम्",
+          "transliteration": "ekam",
+          "meaning": "one, even one",
+          "significance": "Emphasises that a person does not need to master both paths separately. Standing in even one of them brings the whole fruit, because the two are not divided at the root."
+        },
+        {
+          "term": "आस्थितः",
+          "transliteration": "āsthitaḥ",
+          "meaning": "one established in, having taken a stand in",
+          "significance": "From sthā with ā-, to stand or settle in. This is not knowing about a path from outside but being placed in it through practice."
+        },
+        {
+          "term": "सम्यक्",
+          "transliteration": "samyak",
+          "meaning": "rightly, properly, completely",
+          "significance": "The adverb that guards the promise. A cold study, or a busy activism, that does not reach the root is not what the verse calls being established rightly."
+        },
+        {
+          "term": "उभयोः फलम्",
+          "transliteration": "ubhayor phalam",
+          "meaning": "the fruit of both",
+          "significance": "The result is singular even though the paths are two. This is the verse’s central claim: the fruit of knowledge and the fruit of action are not rival prizes."
+        }
+      ],
+      "deeperMeaning": "Here sāṅkhya and yoga are two paths, not two arguments. Sāṅkhya names the way of knowledge, especially knowledge that leads to giving up action; yoga names the way of disciplined action without attachment. Krishna has spoken of both in the same breath, and now he says that only the immature separate them; the wise see them as one. The word for fool is not a reference to children but to a person who has not looked deeply.\n\nWhat joins them? Not the same outer form, since one gives up and one acts. What is one is the fruit: 5.5 will call it a single standing place. And what is the same beneath the form is the inner freedom from craving and aversion just described. A person established rightly in one path receives the result of both. ‘Rightly’ matters: study without change of heart, or busy work without clarity, is not what the verse defends. Teachers read the pair differently — some as knowledge of the Self completed by action, others as knowledge and action each dependent on devotion to the Lord. The verse itself does not settle their philosophy; it denies that the two are rivals.",
+      "krishnaTeaching": "Krishna is correcting Arjuna’s habit of dividing paths into rivals. The listener is asked to stop measuring knowledge against action as though one had to win. Whoever is established in either, truly, receives the fruit of both; the wise treat them as one.",
+      "everydayApplication": "Arguments about how to live often take this shape. In a university, some students gather only to understand a subject; others want only practical training. Krishna would not say the two are the same activity. He would ask whether each has entered the task deeply enough to meet at the same place. A person who truly understands a field can act in it; a person who serves with attention begins to understand people. That is the pattern behind ‘the fruit of both’. It is not permission to skip one discipline while feeling spiritual about the other. Its force is to cool the heat of comparison, especially when you measure yourself against someone who seems to take the other road.",
+      "reflectionQuestions": [
+        "Which dispute — at work, in study or in your family — divides knowledge from practical action?",
+        "Where have you quietly treated one way of learning as inferior to the other?",
+        "What does being established in a path rightly mean in your own present practice?"
+      ]
+    },
+    "5.5": {
+      "context": "The previous verse said that the wise do not split knowledge and action. This one gives the reason: both paths reach the same goal. It repeats the point with two different words for reaching it, then ends with a doubled verb for seeing. Whoever truly sees this oneness is the person who truly sees. A claim about paths becomes a portrait of wisdom.",
+      "wordMeanings": [
+        {
+          "term": "स्थानम्",
+          "transliteration": "sthānam",
+          "meaning": "standing place, level, goal",
+          "significance": "From sthā, to stand. The goal is pictured as a place one comes to stand in, a stable state of being, which the verse says is a single destination for both paths."
+        },
+        {
+          "term": "प्राप्यते",
+          "transliteration": "prāpyate",
+          "meaning": "is reached, is obtained",
+          "significance": "A passive form: the goal is reached by the followers of sāṅkhya. It names arrival rather than the effort of walking, though the effort is assumed."
+        },
+        {
+          "term": "गम्यते",
+          "transliteration": "gamyate",
+          "meaning": "is gone to, is reached",
+          "significance": "The passive of gam, to go. A different verb for the second group, but with the same object: the verse changes the wording to show the goal does not change."
+        },
+        {
+          "term": "साङ्ख्यैः",
+          "transliteration": "sāṅkhyaiḥ",
+          "meaning": "by the followers of sāṅkhya",
+          "significance": "Instrumental plural, meaning those who practise the path of knowledge and renunciation described in 5.4. It refers to people on a path, not to theorists of a school."
+        },
+        {
+          "term": "एकम्",
+          "transliteration": "ekam",
+          "meaning": "one, unified",
+          "significance": "The word that carries the verse’s claim. Knowledge and action are not two parallel roads to two similar goals; they are one in what they lead to and in how the wise regard them."
+        },
+        {
+          "term": "पश्यति",
+          "transliteration": "paśyati",
+          "meaning": "sees",
+          "significance": "Used twice in the line: whoever sees the two as one, that one sees. The repetition defines spiritual sight as perceiving unity where the unwise perceive a quarrel."
+        }
+      ],
+      "deeperMeaning": "Two sentences, and one argument. The first says that the same sthāna, a standing place or abode, is reached by those who follow sāṅkhya and by those who follow yoga. The verbs differ — one says ‘is obtained’, the other ‘is gone to’ — but the destination is one. This is not two roads running side by side toward two goals that happen to be similar. It is one goal, approached by people whose practices differ.\n\nThe second sentence plays on the word paśyati, ‘sees’. One who sees sāṅkhya and yoga as one, that one sees. In the Gita, seeing is never only the work of the eyes; it is how the mind grasps reality. Ultimate vision is therefore defined as the ability to perceive unity where the unwise perceive a quarrel. Traditional teachers differ about the final shape of that unity: some identify the goal with knowledge of the Self, some with the Lord known through action offered in love, others hold knowledge and action as complementary stages. The verse does not name the goal in those terms; it calls it a standing place both reach, and it does not claim that methods are all the same.",
+      "krishnaTeaching": "Krishna asks the listener to judge a path by where it leads and to recognise the same destination behind different practices. The change of understanding is in the middle of the verse: seeing the unity of knowledge and action is not a matter of cleverness but of true spiritual sight.",
+      "everydayApplication": "Think of two people learning to make music. One works from theory and scores; the other plays by ear, copying a teacher. They may argue, but the point of both is music that is true. Or think of a family where one member prays and another quietly carries the burdens of the house. Krishna’s sentence gives such pairs a shared centre without pretending their tasks are identical. The test is not whether the other method matches yours, but whether it reaches the same standing place. Still, unity of goal is no excuse for drifting; one must follow some method honestly and well.",
+      "reflectionQuestions": [
+        "Whose path have you judged without asking what place it actually leads to?",
+        "What would true ‘seeing’ of unity look like in a disagreement you are part of now?",
+        "Why might it matter to Krishna that the goal is one rather than many?"
+      ]
+    },
+    "5.6": {
+      "context": "Arjuna asked in 5.1 whether renunciation of action or action itself is better. Krishna answered that both reach the highest good, but action joined to yoga is preferable (5.2), and that the two are not really separate (5.4–5.5). Verse 6 supports that preference: renunciation without yoga is hard to reach, while the sage yoked in yoga reaches Brahman before long.",
+      "wordMeanings": [
+        {
+          "term": "संन्यासः",
+          "transliteration": "saṃnyāsaḥ",
+          "meaning": "renunciation, letting go",
+          "significance": "From ni-as with sam-, to cast down together. Here it is the renunciation of actions that Arjuna asked about in 5.1, not merely a change of clothes, address or occupation."
+        },
+        {
+          "term": "दुःखम् आप्तुम्",
+          "transliteration": "duḥkham āptum",
+          "meaning": "hard to reach, difficult to attain",
+          "significance": "Literally ‘reached with difficulty’. The point is not that renunciation is painful but that it is hard to arrive at when nothing steadies the mind."
+        },
+        {
+          "term": "अयोगतः",
+          "transliteration": "ayogataḥ",
+          "meaning": "without yoga, lacking discipline",
+          "significance": "The word locates the problem in the absence of yoga, not in renunciation itself. What fails is renunciation cut loose from inner training and steadiness."
+        },
+        {
+          "term": "योगयुक्तः",
+          "transliteration": "yoga-yuktaḥ",
+          "meaning": "joined to yoga, established in discipline",
+          "significance": "Yukta gives yoga its name: yoked, harnessed, joined. The contrast is therefore not renunciation against action, but unyoked renunciation against a person held together by yoga."
+        },
+        {
+          "term": "मुनिः",
+          "transliteration": "muniḥ",
+          "meaning": "sage, one whose mind is stilled",
+          "significance": "A muni is a thinker or sage whose attention has been gathered and quieted. The word names a person who has trained the mind, not simply someone who has left home."
+        },
+        {
+          "term": "ब्रह्म",
+          "transliteration": "brahma",
+          "meaning": "Brahman, the Absolute",
+          "significance": "The one goal that 5.5 said both paths reach. The verse names the destination plainly: the yoked sage arrives at Brahman itself."
+        },
+        {
+          "term": "नचिरेण",
+          "transliteration": "na cireṇa",
+          "meaning": "before long, without much delay",
+          "significance": "Literally ‘not after a long time’. It is sober encouragement: the fruit is not endlessly postponed for someone genuinely yoked in yoga, though the timing is not a promise of instant results."
+        }
+      ],
+      "deeperMeaning": "The verse is a practical diagnosis, not a rejection of renunciation. Verse 2 already said that both renunciation and action reach the highest good. What verse 6 adds is that renunciation unsupported by yoga is duḥkham āptum — difficult to attain. The problem is not the goal but the lack of a steadying practice. A mind that has not learned to hold still cannot simply let go of action; it keeps producing restlessness and calling it freedom.\n\nSo the verse turns on yogayuktaḥ. It does not praise busyness as such, nor promise that any action will do. It praises a person joined to yoga, and 5.7 will spell out what that person is like. The translation on this page says the sage ‘is always meditating on the Divine’, which catches the contemplative sense of yoga; other readings stress disciplined action offered without attachment. In practice the Gita treats these as one path: steadiness of mind learned through work, and steadiness of work learned through a gathered mind.\n\nWhat the verse does not mean: it does not say that monks or those who genuinely renounce are failing, nor that outward withdrawal is useless. Nor does it say that restless action reaches Brahman. Its claim is narrower: inner yoga makes letting go workable. The Gita makes a similar point in 3.4, where Krishna says a person does not reach actionlessness simply by declining to act.",
+      "krishnaTeaching": "Krishna explains his preference for disciplined action. Renunciation attempted without yoga is hard to reach, while the sage who is yoked in yoga arrives at Brahman before long. The listener is asked to stop measuring outer forms alone and ask whether yoga — steadiness, discipline, a trained mind — is present, since that is what makes either renunciation or action fruitful.",
+      "everydayApplication": "People often try renouncing something without building a structure to hold the change: quitting a distracting habit with empty hours ahead, leaving a job before knowing what to move toward, or deciding to ‘be more detached’ with no daily practice. The verse suggests why these attempts feel hard — not because the person is weak, but because the mind has been left unmoored. A supporting yoga might be a fixed routine, a place set aside, or a friend who asks how it is going. Routine done rigidly is not yoga either; ask whether your discipline actually gathers the mind.",
+      "reflectionQuestions": [
+        "Where have you tried to give something up without putting any steadying practice in its place?",
+        "What daily discipline actually makes your mind more settled rather than more tense?",
+        "How would you know whether your letting go was genuine renunciation or merely avoidance?"
+      ]
+    },
+    "5.7": {
+      "context": "Verse 6 spoke of the sage yoked in yoga who reaches Brahman before long. Verse 7 now paints that sage in detail: yoked in yoga, pure of self, having conquered the self, having conquered the senses, and having become the self of all beings. The verse ends with the promise that such a person is not bound even while acting. It prepares for 5.8–5.9, where the sage explains how he acts without acting.",
+      "wordMeanings": [
+        {
+          "term": "विशुद्धात्मा",
+          "transliteration": "viśuddhātmā",
+          "meaning": "one whose self is thoroughly pure",
+          "significance": "Viśuddha means completely cleansed. The purity here is inward — honesty of motive and intention — not merely ritual cleanliness or a spotless public record."
+        },
+        {
+          "term": "विजितात्मा",
+          "transliteration": "vijitātmā",
+          "meaning": "one who has conquered the self",
+          "significance": "The self in view is the lower, unruly self with its impulses. ‘Conquered’ is not ‘crushed’; it is like a trained horse whose strength now carries the rider."
+        },
+        {
+          "term": "जितेन्द्रियः",
+          "transliteration": "jitendriyaḥ",
+          "meaning": "one who has conquered the senses",
+          "significance": "Indriya are the senses and their organs. The sage governs eyes, ears and tongue not by shutting them off but by no longer being dragged wherever they pull."
+        },
+        {
+          "term": "सर्वभूतात्मभूतात्मा",
+          "transliteration": "sarva-bhūtātmabhūtātmā",
+          "meaning": "whose self has become the self of all beings",
+          "significance": "A compressed compound readable two ways: the self of all beings has become his self, or his self has become the self of all. Both point to the shared vision of life that 5.18 will describe."
+        },
+        {
+          "term": "कुर्वन् अपि",
+          "transliteration": "kurvan api",
+          "meaning": "even while acting",
+          "significance": "The phrase keeps action fully in view. The promise is not that the sage stops doing things; it is that doing them no longer leaves a stain on him."
+        },
+        {
+          "term": "न लिप्यते",
+          "transliteration": "na lipyate",
+          "meaning": "is not bound, is not stained",
+          "significance": "From lip, to smear or stick. The same image of being untouched by action returns with the lotus leaf in 5.10."
+        }
+      ],
+      "deeperMeaning": "The five descriptions are not unrelated virtues. They form one portrait of a person whose outward doing rests on an inward state: yoked in yoga, clean in motive, governing the impulses of self and senses, and seeing his own self in every being. The clause that matters most comes last: kurvann api na lipyate — even while acting, he is not bound. Bondage is not in the deed itself but in the inner posture of the one who does it.\n\nCommentators differ on sarvabhūtātmabhūtātmā. Non-dual teachers read it as the sage’s realisation that his own self is the self of every creature; devotional teachers read it as his seeing the Lord present in all beings, so that he becomes dear to all and at home everywhere. The grammar permits both, and both agree on the ethic: one who sees the same life in all does not treat others as mere means. Sense-mastery and a clean heart are not the price of that vision; they belong to the same transformation.\n\nWhat the verse does not mean: it does not say that once one has ‘knowledge’, purity and self-control no longer matter. Nor does ‘not bound while acting’ mean actions have no consequences. The sage still acts and is still responsible; what has gone is the inner knot that turns each act into a claim about oneself. This is why 5.8 can follow: the sage acts, yet no longer carries the act as ‘mine’.",
+      "krishnaTeaching": "Krishna describes what a person yoked in yoga actually looks like: clean in motive, governing the self and the senses, and seeing his own self in all beings. Such a person is said not to be bound even while acting. The listener is asked to locate freedom in this inner formation rather than in leaving activity behind, and to see purity, self-mastery and a wide heart as one portrait.",
+      "everydayApplication": "Some of the most active people carry an unusual lightness. A doctor in a crowded clinic, a parent holding a household together, a shopkeeper who deals honestly all day — they act constantly, yet they do not seem eaten by it. Often their motives are not tangled up with self-importance, and they treat each person as fully real rather than as a nuisance or a tool. The verse suggests a practical order: look at motive, govern the senses in small ways like the complaint you do not post, and practice seeing the same person under the uniform or the accent. This does not excuse you from action; it changes who is acting, and so the action stops sticking.",
+      "reflectionQuestions": [
+        "Which of the five qualities in this verse is strongest in you, and which is least developed?",
+        "When have you done something for others but noticed your self-image quietly feeding on it?",
+        "Where could you practice seeing ‘the self of all beings’ in someone you usually overlook?"
+      ]
+    },
+    "5.8": {
+      "context": "Verse 5.7 said the sage is not bound even while acting. Now Krishna gives, so to speak, the sage’s own inner sentence: ‘I do nothing at all.’ The verse then lists a run of ordinary verbs — seeing, hearing, touching, smelling, eating, moving, sleeping, breathing — to show the range of this conviction. Verse 9 finishes the sentence with talk, giving, taking and blinking. Together they explain how a person can act fully and not claim the act.",
+      "wordMeanings": [
+        {
+          "term": "नैव किञ्चित् करोमि",
+          "transliteration": "naiva kiñcit karomi",
+          "meaning": "I do nothing at all",
+          "significance": "The words are not spoken aloud; iti shows they are the sage’s inner recognition. ‘At all’ is strong: not even a little do I do."
+        },
+        {
+          "term": "युक्तः",
+          "transliteration": "yuktaḥ",
+          "meaning": "one joined in yoga",
+          "significance": "The statement belongs to a person in yoga, not to any casual onlooker. Only trained awareness can say this without self-deception or laziness."
+        },
+        {
+          "term": "मन्येत",
+          "transliteration": "manyeta",
+          "meaning": "would think, would hold in mind",
+          "significance": "The optative mood marks a settled understanding rather than a passing mood. It is what the sage consistently holds to be true."
+        },
+        {
+          "term": "तत्त्ववित्",
+          "transliteration": "tattvavit",
+          "meaning": "knower of truth, one who knows reality",
+          "significance": "Tattva is the real nature of a thing; vid is one who knows. The ground of the sage’s statement is knowledge of what the self is and is not."
+        },
+        {
+          "term": "पश्यन् शृण्वन्",
+          "transliteration": "paśyan śṛṇvan",
+          "meaning": "seeing, hearing (and the rest)",
+          "significance": "A string of participles — seeing, hearing, touching, smelling, eating, moving, sleeping, breathing — covers an ordinary day. The list deliberately reaches down to the most pedestrian act."
+        },
+        {
+          "term": "श्वसन्",
+          "transliteration": "śvasan",
+          "meaning": "breathing",
+          "significance": "Breathing is constant and involuntary. Even this most basic sign of being alive is listed as something the knower does not claim as ‘my act’."
+        }
+      ],
+      "deeperMeaning": "‘I do nothing at all’ is a strange sentence in a chapter that insists the sage keeps acting. The Gita is not denying activity. It is loosening the identification that turns activity into ‘I am the doer’. The knower of truth sees the body and senses doing what they naturally do — seeing, hearing, eating, sleeping, breathing — and no longer treats their work as the self’s own achievement or burden. This is close to 3.27, where the deluded think ‘I am the doer’ while actions are actually carried out by the workings of nature.\n\nHow this is explained depends on the school. A non-dual reading says the self is ever actionless and all action belongs to body, mind and senses. A theistic reading says the individual self acts only as an instrument dependent on the Lord. Others stress that this awareness must be rooted in the yoga and sense-mastery of 5.7. The verse places the claim in the mouth of the tattvavit and surrounds it with bodily functions — as if this were simply how a clear person experiences a day.\n\nThe verse does not mean a person may dodge responsibility by saying ‘my body did it’. That is the delusion the Gita criticises, and it ignores 5.7’s conquered senses. Nor is it a command to stop acting. Freed from the claim ‘I am the doer’, the sage still walks, eats and breathes — and 5.10 shows that he also acts and offers.",
+      "krishnaTeaching": "Krishna shows the inner side of the sage’s freedom. While seeing, hearing, eating, sleeping and breathing, the knower of reality holds that he does nothing at all — not because he has stopped acting, but because he no longer mistakes the work of the self’s instruments for the self. The listener is asked to understand the difference between doing something and claiming the doer’s throne.",
+      "everydayApplication": "Much of our exhaustion comes from carrying the ‘I’ in everything. A student thinks ‘I saw the whole syllabus’, a manager thinks ‘I delivered the project’, a caregiver thinks ‘I kept everyone going’. There is truth in each, but how much of the day simply happens: we breathe, see, hear and blink without deciding to. Pausing to notice this can loosen the ego’s grip on achievements — and, just as usefully, on failures. The honesty the verse requires is that this cannot be used to dodge duty: the sage described has mastered his senses and will offer his actions in 5.10. Practise it as a check on pride and shame, not as an excuse to drift.",
+      "reflectionQuestions": [
+        "When did you last notice how many of your daily actions happen without a deliberate ‘I’ behind them?",
+        "Which achievements do you most strongly claim as your own, and what changes if you hold them more lightly?",
+        "How could you tell real insight from using ‘I did nothing’ to avoid responsibility?"
+      ]
+    },
+    "5.9": {
+      "context": "This verse completes the sentence begun in 5.8. The sage has just said, while seeing, hearing, sleeping and breathing, that he does nothing. Verse 9 adds the social and small physical acts that fill a day — talking, giving, taking, opening and closing the eyes — and supplies the reason behind the earlier claim: the senses are simply moving among their objects. It shows how the knowledge described in 5.8 is maintained outside meditation.",
+      "wordMeanings": [
+        {
+          "term": "प्रलपन्",
+          "transliteration": "pralapan",
+          "meaning": "speaking, chatting",
+          "significance": "Pralāpa is talk, including easy or idle talk. Speech is the most personal and social of acts, so it strongly tests whether the sense of being the doer has really loosened."
+        },
+        {
+          "term": "विसृजन् गृह्णन्",
+          "transliteration": "visṛjan gṛhṇan",
+          "meaning": "giving and receiving",
+          "significance": "From sṛj with vi-, to send out, and grah, to take. The pair covers exchange both ways; giving is where the ego most likes to feel like the giver, taking where it feels most like an owner."
+        },
+        {
+          "term": "उन्मिषन् निमिषन्",
+          "transliteration": "unmiṣan nimiṣan",
+          "meaning": "opening and closing the eyes",
+          "significance": "From un-mis, to open the eyes, and ni-mis, to close them. The verse descends to the smallest movement of a body to show that nothing is too small to be seen rightly."
+        },
+        {
+          "term": "इन्द्रियाणि",
+          "transliteration": "indriyāṇi",
+          "meaning": "the senses",
+          "significance": "The five senses and their organs. The verse says plainly that they, not the self, are what moves among their objects; this is the key to the earlier ‘I do nothing’."
+        },
+        {
+          "term": "इन्द्रियार्थेषु",
+          "transliteration": "indriyārtheṣu",
+          "meaning": "among the objects of the senses",
+          "significance": "Indriya-artha means the objects that answer to each sense — sights for the eyes, sounds for the ears, and so on. The phrase marks the natural field where sensation occurs."
+        },
+        {
+          "term": "वर्तन्ते",
+          "transliteration": "vartante",
+          "meaning": "they move, operate, turn about",
+          "significance": "From vṛt, to turn or be active. The present tense describes ordinary, ongoing activity — senses at work as they naturally are, not something sinister needing suppression."
+        },
+        {
+          "term": "इति धारयन्",
+          "transliteration": "iti dhārayan",
+          "meaning": "holding this understanding",
+          "significance": "Dhārayan comes from dhṛ, to hold or sustain. The insight is not a one-time flash but something carried and kept in place through talk, exchange and blinking."
+        }
+      ],
+      "deeperMeaning": "With 5.8, this verse gives the full grammar of the sage’s freedom: activity continues, while the sense of ownership is released. The list is deliberately unheroic. Seeing and breathing are joined by talking, giving, taking and blinking. Nothing here is a trance; the sage is still in conversation, still handing things over and receiving them. What has changed is the understanding held throughout: indriyāṇi indriyārtheṣu vartante — the senses are operating among the objects that suit them. The self is not reduced to a bundle of sensations.\n\nThe participle dhārayan matters: the recognition must be held, not merely visited. Non-dual teachers see the self as a pure witness untouched by the senses; theistic teachers see it acting only through powers lent by the Lord, so the senses are instruments. All agree that the practical shape is a mind no longer swelling or collapsing with each sensory event.\n\nWhat the verse does not mean: it is not licence for irresponsibility — ‘my senses did it’ is the excuse of the deluded in 3.27, not of the sage. Nor does it teach indifference to others while one ‘watches one’s senses’. The person described has already conquered the senses and is not stained by action (5.7). Setting the senses upon their objects is what a free person does, not what an undisciplined one claims. And the verse does not ask anyone to stop talking or giving — only to do so with a clear view.",
+      "krishnaTeaching": "Krishna fills in the sage’s inner stance from 5.8. Whether talking, giving, taking, or opening and closing the eyes, the sage holds steadily to the understanding that the senses are at work among their own objects. The listener is asked to see that this freedom is a sustained understanding carried through ordinary activity, not an escape from activity.",
+      "everydayApplication": "Try watching an ordinary half-hour as 5.9 describes it: you speak to a colleague, hand someone a cup, take a message, blink against the light. Most of it is a body and its senses doing their jobs, while the ‘I’ arrives afterwards to take the credit or the blame. That shift can cool a hot exchange — an angry sentence is partly a tongue and breath responding before the self has rehearsed its grievance. It can also lighten shame after a clumsy moment; a sense slipped, not your whole being. The word ‘holding’ is the instruction: return to this view again and again, especially in conversation, where ego is most awake. The sage still gives and receives, so do not use the insight to withdraw from people.",
+      "reflectionQuestions": [
+        "During an ordinary conversation today, how often were you simply hearing and speaking rather than ‘performing yourself’?",
+        "In what situations does your sense of being the giver or receiver most inflate your self-importance?",
+        "What small cue — a breath, a blink — could remind you to hold this understanding in a busy hour?"
+      ]
+    },
+    "5.10": {
+      "context": "Verses 5.8–5.9 gave the sage’s inner recognition that the senses, not the self, carry on the day’s activity. Verse 10 now names the outward practice that matches it: placing actions in Brahman and letting go of attachment. It closes this unit with the image of a lotus leaf that water does not soak, and verse 11 will describe the yogi’s actions offered for purification of the self.",
+      "wordMeanings": [
+        {
+          "term": "ब्रह्मणि आधाय",
+          "transliteration": "brahmaṇy ādhāya",
+          "meaning": "having placed in Brahman",
+          "significance": "From dhā with ā-, to put down or set in place. Actions are not merely left to a vague good; they are laid in the Absolute, so their ownership and direction change."
+        },
+        {
+          "term": "सङ्गम्",
+          "transliteration": "saṅgam",
+          "meaning": "attachment, clinging contact",
+          "significance": "Saṅga is a sticking or touching. It names the inner grip of ‘mine’ and ‘for me’ that makes an action leave a trace; the chapter returns to it in 5.11–12."
+        },
+        {
+          "term": "त्यक्त्वा",
+          "transliteration": "tyaktvā",
+          "meaning": "having let go, abandoned",
+          "significance": "What is let go is the clinging, not the work. Placing actions in Brahman and releasing attachment are two halves of one movement, seen from above and from inside."
+        },
+        {
+          "term": "करोति",
+          "transliteration": "karoti",
+          "meaning": "he acts, he does",
+          "significance": "A plain present-tense verb. Nothing here says the sage has stopped working or left the world; his action is assumed, and the question is only what it does to him."
+        },
+        {
+          "term": "पापेन",
+          "transliteration": "pāpena",
+          "meaning": "by sin, by wrongdoing",
+          "significance": "Pāpa is wrong action and its corroding effect. The claim is specific: the dedicated act leaves no stain. It is not a general promise that bad actions do no harm."
+        },
+        {
+          "term": "पद्मपत्रम् इव अम्भसा",
+          "transliteration": "padma-patram ivāmbhasā",
+          "meaning": "like a lotus leaf with water",
+          "significance": "The leaf rests on water, yet droplets roll off it. The comparison is not to something kept away from water, but to something that touches it fully without being soaked."
+        }
+      ],
+      "deeperMeaning": "Verse 10 gives the positive counterpart to the ‘I do nothing’ of 5.8–5.9. The sage is not passive or detached from what happens. He places his actions in Brahman and lets go of saṅga. The two halves belong together: placing actions in the Absolute removes the claim that they are privately owned, and releasing attachment removes the grip that made them stick. The lotus leaf is the exact image. It is in contact with the water, not isolated from it; the drops simply do not soak in. So the verse recommends not distance from the world but a way of being in it without absorption.\n\nSchools read ‘Brahman’ differently. Non-dual teachers take the term as the formless Absolute, so the offering is made by seeing that act, agent and result are not separate from it; theistic teachers take it as the Supreme Lord, so dedicated action becomes a gift of love, echoing 4.24. Both affirm the same double gesture — giving up ownership and clinging — and both see the lotus leaf as a picture of engaged freedom. The Gita applied this to Krishna in 4.14 and asks it of Arjuna in 3.30.\n\nWhat the verse does not mean: that dedicated action can excuse a wrong deed. It is pāpa above all that cannot stain, and the person in view is the pure, sense-governed sage of 5.7. Nor is the lotus leaf a wall; it is a surface that stays clean while remaining in contact. The verse also does not teach that consequences vanish. Actions still bear fruit; what changes is that the actor is not left clinging to it.",
+      "krishnaTeaching": "Krishna describes the sage’s outward practice: he places his actions in Brahman and lets go of attachment, and so sin does not stain him, as water does not soak a lotus leaf. The listener is asked to see that the freedom described in the preceding verses is not withdrawal from action but a way of acting — offering the deed to something greater and releasing the claim of ‘mine’.",
+      "everydayApplication": "This gives a workable test for any ordinary task: before beginning, decide for whom or what it is offered; after finishing, let go of the score. A nurse at the end of a long shift, a teacher marking papers, a parent cooking — the same work can be done as a private claim or as an offering, and the difference shows in how they carry it home. Releasing attachment does not mean not caring about quality, and the lotus leaf does not mean putting up a wall. It means working with full attention and then letting the droplets of praise, blame and outcome roll off. One safeguard: the offering does not make a harmful action good. Check that it is worth dedicating, then do it honestly and release it.",
+      "reflectionQuestions": [
+        "Which recurring task in your week could be offered deliberately rather than carried as a private claim?",
+        "What have you been replaying at night that you could let roll off like water from the lotus leaf?",
+        "How do you tell the difference between genuine non-attachment and simply not caring about your work?"
+      ]
+    },
+    "5.11": {
+      "context": "Verses 8 to 10 described the knower of truth who sees, hears and acts while knowing the self is not the doer; the last image was the lotus leaf untouched by water. Now Krishna gives the positive side of that picture: the yogi’s body, mind, intellect and senses are all fully employed. The verse names the aim of such work — purification of the self — before the next verse contrasts the disciplined and the undisciplined.",
+      "wordMeanings": [
+        {
+          "term": "कायेन",
+          "transliteration": "kāyena",
+          "meaning": "with the body",
+          "significance": "The body is included, not despised. The yogi does not withdraw from physical work; the body becomes one of the instruments through which non-attached action flows."
+        },
+        {
+          "term": "मनसा",
+          "transliteration": "manasā",
+          "meaning": "with the mind",
+          "significance": "The mind is the seat of intention and feeling. It too is used, but without the grasping that usually accompanies it."
+        },
+        {
+          "term": "बुद्ध्या",
+          "transliteration": "buddhyā",
+          "meaning": "with the intellect",
+          "significance": "The discerning intelligence plans and decides. Krishna does not ask for a blank mind; he asks for intelligence that acts without possessiveness."
+        },
+        {
+          "term": "केवलैः",
+          "transliteration": "kevalaiḥ",
+          "meaning": "with merely, with only",
+          "significance": "Placed before the senses, the word lowers their status: they are instruments only, not the self. Some readers also take it to mean senses that are themselves free from attachment."
+        },
+        {
+          "term": "इन्द्रियैः",
+          "transliteration": "indriyaiḥ",
+          "meaning": "with the senses",
+          "significance": "Seeing, hearing, touching and speaking are part of the offering. Nothing in the human equipment is left outside the spiritual life."
+        },
+        {
+          "term": "सङ्गं त्यक्त्वा",
+          "transliteration": "saṅgaṃ tyaktvā",
+          "meaning": "having abandoned attachment",
+          "significance": "Saṅga is the sticky holding that says ‘mine’ and ‘for me’. The letting go happens alongside the action, not as a reward after it."
+        },
+        {
+          "term": "आत्मशुद्धये",
+          "transliteration": "ātmaśuddhaye",
+          "meaning": "for the purification of the self",
+          "significance": "A dative of purpose: the work is done for the cleansing of one’s inner being, not for applause or gain. Commentators differ on whether this means purifying the mind or realising the Self."
+        }
+      ],
+      "deeperMeaning": "The lotus leaf of verse 10 is not a picture of withdrawal. Here Krishna shows what that freedom looks like from the inside: body, mind, intellect and senses are all at work. Nothing is shut down. The yogi does not leave life to become pure; the whole human instrument is taken up and used.\n\nThe list matters. Body is not treated as a prison, mind as an enemy, or intellect as a burden. Each is an organ of action, and each can be offered. The word kevalaiḥ, ‘merely’ or ‘only’, gives the senses their true rank: they are instruments, not the self. The self is not reduced to them, and they are not despised.\n\nWhat does the work? The letting go of saṅga, the clinging that turns action into ‘my achievement’ or ‘my loss’. The purpose is ātmaśuddhi, purification of the self. Commentators differ on how to read this: some understand it as cleansing the mind of ego and desire so that knowledge of the Self can dawn, others as the purification that matures into full realisation of one’s nature. Both agree the aim is inward and that action is the means. The verse does not say that activity itself stains, nor that purity is earned by a fixed quantity of work. It says that the same actions, done without grasping, clear the heart.",
+      "krishnaTeaching": "Krishna shows Arjuna how the free person acts. No faculty is rejected: the body works, the mind intends, the intellect decides, the senses meet the world. What changes is the grip. Attachment is released and the purpose shifts from collecting results to becoming inwardly clear. Renunciation, then, is not doing less but doing everything without owning it.",
+      "everydayApplication": "Think of work you do with your whole self: cooking a meal, teaching a class, repairing a bicycle, running a meeting. This verse asks what you are holding while you do it. Are you handling the vegetables or also handling your wish to be praised for the meal? The instruction is not to care less. It is to bring body, attention and judgment fully, then loosen the claim that the outcome is yours. After a task, try describing what you did without adding who should be grateful. The purification named here is gradual and unglamorous; it grows each time you choose the work itself over the recognition it might bring.",
+      "reflectionQuestions": [
+        "Which of your faculties — body, mind, intellect or senses — do you tend to leave out when you try to act with integrity?",
+        "Where do you find it hardest to work wholeheartedly without quietly asking for credit?",
+        "What would ‘purification of the self’ look like in one ordinary task you do this week?"
+      ]
+    },
+    "5.12": {
+      "context": "Verse 11 described the yogi who works with every faculty, letting go of attachment for the sake of inner purification. Krishna now sets the result of that letting go beside its opposite. The settled person releases the fruit of action and finds lasting peace; the unsettled person is driven by desire and clings to results, and that clinging becomes a knot. The next verse turns to the inward rest of the one who has let go.",
+      "wordMeanings": [
+        {
+          "term": "युक्तः",
+          "transliteration": "yuktaḥ",
+          "meaning": "the disciplined one, one joined to yoga",
+          "significance": "Yukta describes a person who has harnessed mind and senses. The contrast in the verse is not between workers and non-workers but between two inner conditions."
+        },
+        {
+          "term": "कर्मफलम्",
+          "transliteration": "karma-phalam",
+          "meaning": "the fruit of action",
+          "significance": "The result that action is expected to deliver: success, praise, profit, security. Renouncing it does not mean that results no longer occur."
+        },
+        {
+          "term": "त्यक्त्वा",
+          "transliteration": "tyaktvā",
+          "meaning": "having abandoned, having let go",
+          "significance": "The gesture is release, not destruction. The worker stops clutching an outcome he cannot fully control and offers it up."
+        },
+        {
+          "term": "शान्तिम् नैष्ठिकीम्",
+          "transliteration": "śāntim naiṣṭhikīm",
+          "meaning": "peace that is steadfast, final peace",
+          "significance": "Naiṣṭhikī comes from niṣṭhā, a firm standing. This peace is not a passing mood of relief but a settled ground that is not undone when results change."
+        },
+        {
+          "term": "अयुक्तः",
+          "transliteration": "ayuktaḥ",
+          "meaning": "the undisciplined one, the unjoined person",
+          "significance": "Ayukta is the mirror image of yukta: one whose inner energies are not gathered, so desire directs the work."
+        },
+        {
+          "term": "कामकारेण",
+          "transliteration": "kāma-kāreṇa",
+          "meaning": "under the compulsion of desire",
+          "significance": "Kāma is craving, and kāra is force or drive. Acting under its pressure feels like freedom, but the second half of the verse shows it ends in bondage."
+        },
+        {
+          "term": "निबध्यते",
+          "transliteration": "nibadhyate",
+          "meaning": "is bound, becomes entangled",
+          "significance": "The passive verb shows bondage as something that happens to the clinging person. Desire and attachment to results form the rope."
+        }
+      ],
+      "deeperMeaning": "Verse 12 is built as a plain contrast. On one side stands the yukta, the gathered person, who lets go of the fruit of action and reaches naiṣṭhikī śānti, a peace that stands firm. On the other stands the ayukta, the ungathered person, pulled by desire and stuck to results, and therefore bound.\n\nTwo mistakes are easy here. The first is to hear ‘abandoning the fruit’ as a command to be indifferent to what happens. The Gita does not tell Arjuna to stop caring whether his work succeeds. It tells him to stop being fastened to success as the price of his peace. He still acts, still plans, still tries; but the result is no longer the master he serves.\n\nThe second mistake is to imagine that peace is a reward handed to those who sacrifice enough. The verse is more direct: letting go is itself the loosening of the knot. Commentators describe the release differently — some stress giving up the personal claim to results, others stress offering the results to the Lord — but they agree that clinging is the binding factor. Desire is not condemned as such; being driven by it is the problem. The disciplined person also has preferences and wishes. They simply do not rule.",
+      "krishnaTeaching": "Krishna places two people side by side. One works and lets the result go, and that release shows itself as steady peace. The other works under the pressure of craving, gripping the outcome, and is tied by that very grip. The change Krishna asks Arjuna to see is that bondage is not imposed from outside; it grows from the way results are held.",
+      "everydayApplication": "Most of us know the feeling of waiting on a result we cannot control: an interview reply, an exam mark, a message from someone we love. The mind rehearses outcomes and quietly bargains with them. This verse separates doing your part from holding your peace hostage to the reply. It does not ask you to stop hoping; it asks you to ground your stability where the outcome cannot reach. Name what belongs to your effort and what does not, give the first your full attention, then hand over the rest. When the result arrives, notice whether you greet it as an owner or as a guest.",
+      "reflectionQuestions": [
+        "Which outcome are you currently treating as the condition for your peace?",
+        "How would you work differently on a task if the credit for it were guaranteed to remain invisible?",
+        "Where does desire push you into action before you have actually chosen, and what would a pause there look like?"
+      ]
+    },
+    "5.13": {
+      "context": "Krishna has shown that the attached person is bound (5.12) while the one who works without owning results is free. Now he pictures that freedom from within: the self-controlled one has surrendered all actions in the mind and dwells happily in the body, pictured as a city with nine gates, neither acting nor causing action. The verse opens the question of how activity and inner stillness fit together, which 5.14 answers.",
+      "wordMeanings": [
+        {
+          "term": "सर्वकर्माणि",
+          "transliteration": "sarva-karmāṇi",
+          "meaning": "all actions",
+          "significance": "Not a selection of easy or harmless deeds, but the whole field of action a person performs. What is renounced is the claim on them."
+        },
+        {
+          "term": "मनसा संन्यस्य",
+          "transliteration": "manasā saṃnyasya",
+          "meaning": "having renounced in the mind",
+          "significance": "The words matter: this is an inner surrender of doership and ownership while life goes on. The hands may still be busy."
+        },
+        {
+          "term": "आस्ते सुखम्",
+          "transliteration": "āste sukham",
+          "meaning": "dwells happily, rests in ease",
+          "significance": "Āste is to sit or remain. The happiness described is not a reward for stopping work but the ease of someone no longer carrying the weight of authorship."
+        },
+        {
+          "term": "वशी",
+          "transliteration": "vaśī",
+          "meaning": "the self-controlled one",
+          "significance": "From vaśa, control. The one at ease is also the one who governs his own impulses; freedom and self-mastery belong together in this verse."
+        },
+        {
+          "term": "नवद्वारे पुरे",
+          "transliteration": "nava-dvāre pure",
+          "meaning": "in the city of nine gates",
+          "significance": "An Upaniṣadic image of the body: two ears, two eyes, two nostrils, a mouth and two lower openings. It is a dwelling to be cared for and inhabited, not the self itself."
+        },
+        {
+          "term": "देही",
+          "transliteration": "dehī",
+          "meaning": "the embodied one, the dweller in the body",
+          "significance": "The word treats the person as the resident who lives inside the city, not as the walls and gates. This distinction makes inner freedom possible."
+        },
+        {
+          "term": "नैव कुर्वन्न कारयन्",
+          "transliteration": "naiva kurvan na kārayan",
+          "meaning": "neither doing nor causing anything to be done",
+          "significance": "A striking phrase. Traditional readers differ: some hear it as the Self’s freedom from action, others as the sage’s release from the sense that he is the author or the driver of others."
+        }
+      ],
+      "deeperMeaning": "The image of the nine-gated city comes from the Upaniṣads. The body is a walled place with nine openings — two ears, two eyes, two nostrils, a mouth and two lower passages — and the self lives within like a citizen or a king. Krishna calls the person in that city vaśī, one who has self-control, and says he dwells happily, having mentally surrendered all actions.\n\nAt first sight this looks like another way of saying he has stopped doing anything. But the chapter has just described yogis who work with body, mind, intellect and senses (5.11). The renunciation here is manasā, in the mind. It is the surrender of the feeling ‘I am the one doing this, and I make others do that’. The self remains at rest even while the city’s gates open and close all day, receiving, speaking, eating, working.\n\nTraditional commentators read the phrase ‘not doing, not causing to be done’ in different ways. Some take it as a description of the Self itself, which is never an agent and which the wise person now knows directly. Others take it as a description of the sage’s inner state: action happens through his nature, but he neither claims it as his own nor pushes others by ego. Both readings agree that the body is a home rather than a prison, and that peace comes from knowing who the real resident is.",
+      "krishnaTeaching": "Krishna describes the inward side of freedom. All actions are laid down in the mind: the claim to be their author is surrendered. The self-controlled person lives in the body as in a city of nine gates, at ease, neither doing nor making others do in the spirit of ego. The change is from being the mind’s busy manager to being the quiet resident behind its activity.",
+      "everydayApplication": "Try this on an ordinary busy day. You wake, open the gates — eyes, ears, mouth — receive messages, answer questions, feed people, make decisions. The city is full of traffic. The question is where you are sitting inside it. When you help someone, do you afterward feel like the sole engine of the outcome, or like a resident who opened a gate and used what was available? The shift is small but real. It may appear while washing dishes or chairing a meeting. The verse is not a licence to say ‘I did nothing’ and dodge responsibility. The surrender happens in the mind: act well, own your choices, and stop carrying the whole city on your shoulders.",
+      "reflectionQuestions": [
+        "Which gate of your body-city — speaking, listening, eating, looking — takes most of your attention, and why?",
+        "What changes when you do a chore as its caretaker rather than as its owner?",
+        "Where do you claim to be the only author of something that many hands and conditions actually made possible?"
+      ]
+    },
+    "5.14": {
+      "context": "Verse 13 said the free person neither acts nor causes others to act. That raises an obvious question: who then runs the world, and is God responsible for what people do? Krishna answers by tracing doership, actions and the linking of action to fruit not to the Lord but to svabhāva, one’s own nature. The next verse completes the thought by clearing the Lord of any share in good or evil deeds.",
+      "wordMeanings": [
+        {
+          "term": "कर्तृत्वम्",
+          "transliteration": "kartṛtvam",
+          "meaning": "doership, the sense of being the agent",
+          "significance": "The verse denies that the Lord creates agency in people. The feeling ‘I am the doer’ belongs to the creature’s nature, not to a divine decree."
+        },
+        {
+          "term": "कर्माणि",
+          "transliteration": "karmāṇi",
+          "meaning": "actions, deeds",
+          "significance": "Here it means the particular deeds people perform. The Lord is not said to ordain or produce them the way an author produces a play."
+        },
+        {
+          "term": "लोकस्य",
+          "transliteration": "lokasya",
+          "meaning": "of the world, of people",
+          "significance": "The genitive marks whose doership and deeds are in view: ordinary living beings. The verse concerns the human world, not the Lord’s own creative activity."
+        },
+        {
+          "term": "सृजति",
+          "transliteration": "sṛjati",
+          "meaning": "creates, ordains, brings about",
+          "significance": "The verb is strong: Krishna does not say the Lord merely permits these things but that he does not create them. Commentators work carefully to hold this together with God’s role as sustainer."
+        },
+        {
+          "term": "कर्मफलसंयोगम्",
+          "transliteration": "karma-phala-saṃyogam",
+          "meaning": "the joining of action to its fruit",
+          "significance": "Saṃyoga is linkage. The moral order that ties deeds to outcomes is not a system the Lord personally apportions case by case; it is built into nature."
+        },
+        {
+          "term": "स्वभावः",
+          "transliteration": "svabhāvaḥ",
+          "meaning": "one’s own nature",
+          "significance": "From sva, one’s own, and bhāva, being. It can mean the innate character of a person or Prakṛti, the working of nature; both senses are in play here."
+        },
+        {
+          "term": "प्रवर्तते",
+          "transliteration": "pravartate",
+          "meaning": "operates, proceeds, moves forward",
+          "significance": "The verb is middle-voiced and describes ongoing activity. Nature is already running; it does not need to be pushed by God’s will at every step."
+        }
+      ],
+      "deeperMeaning": "Verse 13 ended with a person who neither does nor causes to be done. Verse 14 asks where action comes from if not from the Lord. Krishna’s answer is that the Lord does not create doership, does not create the deeds of the world, and does not create the binding of deeds to fruits. Svabhāva, nature or one’s own character, carries all of that forward.\n\nThis is one of the Gita’s clearest statements about divine action and human responsibility. God is not pictured as a cosmic manager who chooses each person’s action and then rewards or punishes it. Such a picture would make God the author of evil and would turn worship into flattery of a powerful official. The verse refuses that picture. At the same time it does not make God absent or unconcerned; later verses and chapters speak of the Lord as witness, sustainer and friend (5.29; 9.18).\n\nCommentators differ on how svabhāva should be read here. Non-dualist interpreters usually take it as Prakṛti, the beginningless working of the three guṇas, which produces both actions and the link to their fruits. Theistic interpreters often read it as the individual’s own inherited nature, through which the person acts freely enough to be responsible; God does not force anyone. The verse does not mean that consequences are unreal or that people are puppets. It says the machinery of action belongs to nature, not to divine whim.",
+      "krishnaTeaching": "Krishna answers the question left by verse 13. If the free person neither acts nor causes action, where does action come from? Not from the Lord’s will, he says. The Lord does not create doership, deeds or the connection between deeds and results; svabhāva, nature, runs all that. Arjuna is being taught to see action as natural machinery, not as a divine scheme of favour and punishment.",
+      "everydayApplication": "When something goes wrong, it is common to hear ‘this was God’s will’ or ‘fate made me do it’. When something goes right, the opposite: ‘God blessed me above others’. This verse cuts through both moves. It does not deny the Divine, but refuses to turn the Divine into a puppeteer or a partial distributor of fortunes. Look instead for the natural chain: habits, circumstances, choices, upbringing, chance. That is not cold; it is honest. It also blocks the excuse that we cannot change because our nature is fixed. Svabhāva is real, yet the Gita tells us to lift ourselves by ourselves (6.5). The patterns that drive us can be seen, named and gradually reshaped.",
+      "reflectionQuestions": [
+        "Where do you tend to blame fate or God’s will for a pattern you could actually examine and change?",
+        "What part of your own nature has shaped a recent decision more than you noticed at the time?",
+        "How does your picture of the Divine change when the machinery of action belongs to nature rather than to divine whim?"
+      ]
+    },
+    "5.15": {
+      "context": "Verse 14 said nature, not the Lord, carries doership, action and the link to results. That raises a further question: if the Lord does not produce people’s deeds, is he indifferent to their good and evil, or does he take them on himself? This verse says the all-pervading Lord takes on no one’s sin or merit; beings wander because ignorance veils their knowledge. Verse 16 then shows how that veil is removed.",
+      "wordMeanings": [
+        {
+          "term": "नादत्ते",
+          "transliteration": "nādatte",
+          "meaning": "does not take on, does not appropriate",
+          "significance": "From ā-dā, to take to oneself. The Lord is not implicated in anyone’s deeds, nor does he collect them as his own; the word guards against picturing God as a cosmic accountant."
+        },
+        {
+          "term": "पापम्",
+          "transliteration": "pāpam",
+          "meaning": "sin, wrong deed",
+          "significance": "Here it means the harmful act and its weight. The verse says this weight does not attach to God or have to be absorbed by him."
+        },
+        {
+          "term": "सुकृतम्",
+          "transliteration": "sukṛtam",
+          "meaning": "good deed, merit",
+          "significance": "Good deeds are included too. God is not a patron to be paid with virtue or a judge to be bribed; both categories belong to the world of action."
+        },
+        {
+          "term": "विभुः",
+          "transliteration": "vibhuḥ",
+          "meaning": "the all-pervading Lord",
+          "significance": "The name emphasises presence everywhere. God is not far off, yet this nearness does not make him the author of human deeds or a partisan rewarder."
+        },
+        {
+          "term": "अज्ञानेन",
+          "transliteration": "ajñānena",
+          "meaning": "by ignorance",
+          "significance": "The instrumental case names the cause of bondage. Avidyā, beginningless not-knowing, is what covers the truth; it is not a punishment sent from above."
+        },
+        {
+          "term": "आवृतम्",
+          "transliteration": "āvṛtam",
+          "meaning": "covered, veiled",
+          "significance": "Knowledge is described as already present but hidden, like a face behind a cloth. This brings hope: the problem is obscuration, not total absence."
+        },
+        {
+          "term": "मुह्यन्ति",
+          "transliteration": "muhyanti",
+          "meaning": "are deluded, wander confused",
+          "significance": "The verb means to be bewildered so that one mistakes the unreal for the real. Ignorance is not a mere intellectual deficit but a wrong turning of the whole person."
+        }
+      ],
+      "deeperMeaning": "This verse and the one before it protect the goodness of God. Verse 14 says the Lord does not manufacture human deeds. Someone might reply that if God is all-powerful, he must at least receive the good and evil that people do. Verse 15 says no. The all-pervading Lord takes on no one’s sin and no one’s merit. He is not complicit in wrongdoing, and he is not enriched by human virtue.\n\nIf God is neither the author of deeds nor the receiver of their moral weight, why are beings bound and confused? The answer is ignorance. Knowledge is covered, and because of that covering creatures mistake the body and the changing world for what they truly are. This is a diagnosis, not an accusation. It locates the problem where it can be addressed, in the mind’s seeing, and points forward to verse 16, where knowledge removes the covering and shines like the sun.\n\nTraditional commentators understand the details differently. Some read the verse against the idea that God distributes reward and punishment arbitrarily; others emphasise that God remains the impartial support of the law of karma while the soul bears its own deeds. All agree that the verse rules out blaming the Lord for bondage and imagining that merit can buy him. It does not mean the Lord is absent or unmoved by beings; the chapter ends by calling him the friend of all (5.29). Nor should it be turned into a verdict on whoever suffers: the verse describes the human condition generally, not every particular misfortune as a person’s fault.",
+      "krishnaTeaching": "Krishna clears the Lord of two charges. He does not cause anyone’s wrongdoing or goodness, and he does not collect their moral weight. Since the all-pervading Lord takes on neither sin nor merit, human bondage cannot be blamed on him. Krishna names the real cause: ignorance covering knowledge. The listener is turned from appeasing or accusing God toward uncovering what is veiled.",
+      "everydayApplication": "People say after a tragedy, ‘God has punished us’, or after a promotion, ‘God chose me above the others’. The verse makes both statements suspect. It describes a Lord who is not a partisan bookkeeper, and names ignorance as the veil that makes beings stumble. Notice where you read outcomes as divine messages about your worth or your neighbour’s; look instead at causes, choices and conditions. Then be humble about what you do not yet see. Much harm comes from acting as if we understood when our knowledge was covered. That does not erase responsibility; it makes learning possible.",
+      "reflectionQuestions": [
+        "Where have you treated a success or setback as a message from God about your worth?",
+        "What situation in your life might look different if you assumed your knowledge of it were partly veiled?",
+        "When you face confusion, do you look first for someone to blame or for what you have not yet understood?"
+      ]
+    },
+    "5.16": {
+      "context": "Just before this verse, Krishna denied that the Lord is responsible for anyone’s good or bad deeds. The real cause of confusion, he said, is ignorance covering knowledge (5.15). Verse 16 supplies the other half: where that covering is destroyed, knowledge shines like the sun and shows what is highest. The image of light then carries into the portrait of the knower that fills the next verses.",
+      "wordMeanings": [
+        {
+          "term": "ज्ञानेन",
+          "transliteration": "jñānena",
+          "meaning": "by knowledge",
+          "significance": "The instrumental case names the means by which ignorance falls. In context this is knowledge of the Self, not merely more information about the world."
+        },
+        {
+          "term": "अज्ञानम्",
+          "transliteration": "ajñānam",
+          "meaning": "ignorance, wrong seeing",
+          "significance": "The word takes up 5.15, where knowledge was said to be covered by ignorance. It points to a fundamental misreading of reality rather than a simple lack of facts."
+        },
+        {
+          "term": "आत्मनः",
+          "transliteration": "ātmanaḥ",
+          "meaning": "of the Self",
+          "significance": "The genitive ties the knowledge to the Self. What dawns is self-knowledge. Some readers join the word to ignorance as ‘the Self’s ignorance’, but the plain sense is knowledge of one’s own Self."
+        },
+        {
+          "term": "आदित्यवत्",
+          "transliteration": "ādityavat",
+          "meaning": "like the sun",
+          "significance": "A simile of pure light. The sun does not create a landscape; it makes one visible. Knowledge is compared to it because it reveals what was already there."
+        },
+        {
+          "term": "प्रकाशयति",
+          "transliteration": "prakāśayati",
+          "meaning": "illuminates, makes manifest",
+          "significance": "A causative verb from the root meaning to shine. Knowledge does not manufacture the highest truth as a new possession; it makes it visible, the way light reveals a room."
+        },
+        {
+          "term": "तत्परम्",
+          "transliteration": "tat param",
+          "meaning": "That Supreme, the highest reality",
+          "significance": "Param means highest or beyond, and the neuter pronoun points to Brahman. The phrase names what the light of knowledge reveals."
+        }
+      ],
+      "deeperMeaning": "Just before this verse, Krishna denied that God is responsible for anyone’s good or bad deeds. The real cause of confusion, he said, is ignorance covering knowledge (5.15). Verse 16 supplies the other half: where that covering is destroyed, knowledge shines like the sun and shows what is highest.\n\nThe image is carefully chosen. Sunlight does not manufacture a landscape; it makes one visible. So self-knowledge is not presented as a fresh possession added to a person. It is the clearing of a darkness that was already hiding what was there. The verse ties this to knowledge of the Self (ātmanaḥ). Ajñāna is not a shortage of information about the world; it is a misreading of what one is. The knowledge that ends it is likewise not another fact to store, but a change in seeing at the root.\n\nTraditional readers differ on how the sun and its light relate — whether Brahman is the sun whose light is the individual’s knowledge, or whether knowledge simply removes a veil — but they agree on the practical point: darkness is not defeated by fighting it directly. The Gita later uses fire instead of light for the same work (4.37). Both images say that ignorance gives way to clarity, not to greater force.",
+      "krishnaTeaching": "Krishna tells Arjuna that ignorance is finally dispelled by knowledge of the Self, and that when it is dispelled, knowledge shines like the sun and reveals the Supreme. The listener is asked to trust that the obstacle can be removed and to seek the clarity that lets reality show itself, rather than trying to overpower confusion by sheer effort.",
+      "everydayApplication": "When fog covers a window, wiping the glass in panic does not help; the thing to do is clear the glass. The verse suggests a similar shift when a situation is murky. Instead of forcing a choice out of confusion, ask what you actually know and what you are only assuming. Talk to someone whose judgment you trust, or write the facts plainly and look at them again. A student stuck on a problem often needs a clearer grasp of the question, not more hours of agitation. Sunlight is patient and steady; sometimes understanding simply needs us to stop adding noise long enough to see.",
+      "reflectionQuestions": [
+        "Where are you trying to force a decision while the situation is still unclear?",
+        "What truth about yourself became visible only after some deep confusion had cleared?",
+        "What would letting light in look like in a problem you are facing this week?"
+      ]
+    },
+    "5.17": {
+      "context": "Verse 16 said knowledge, like the sun, reveals the supreme. Verse 17 now describes people in whom that light has done its work. Four compounds built on tad — ‘That’ — pile up in one line: their understanding, their self, their firm stand and their final aim all lean toward the same reality. The verse closes with their destination: they do not return.",
+      "wordMeanings": [
+        {
+          "term": "तद्बुद्धयः",
+          "transliteration": "tad-buddhayaḥ",
+          "meaning": "those whose understanding is fixed on That",
+          "significance": "Buddhi is discerning intelligence, and tad means ‘That’, the supreme reality just mentioned. Their thinking is shaped by one reference point rather than scattered among many."
+        },
+        {
+          "term": "तदात्मानः",
+          "transliteration": "tad-ātmānaḥ",
+          "meaning": "those whose self is That",
+          "significance": "Stronger than holding an idea: their very sense of self is gathered into That. Commentators differ on whether this means identity with Brahman or wholehearted belonging to the Lord."
+        },
+        {
+          "term": "तन्निष्ठाः",
+          "transliteration": "tad-niṣṭhāḥ",
+          "meaning": "established in That, devoted to That",
+          "significance": "Niṣṭhā is firm standing or loyalty. The word suggests stability: their commitment is no longer one interest among many."
+        },
+        {
+          "term": "तत्परायणाः",
+          "transliteration": "tat-parāyaṇāḥ",
+          "meaning": "having That as their supreme aim",
+          "significance": "Parāyaṇa names the highest aim, or the one to whom a person has gone for refuge. The four tad-compounds move from mind to self to steadiness to goal, showing a whole person gathered into one direction."
+        },
+        {
+          "term": "ज्ञाननिर्धूतकल्मषाः",
+          "transliteration": "jñāna-nirdhūta-kalmaṣāḥ",
+          "meaning": "whose impurities are shaken off by knowledge",
+          "significance": "Nirdhūta means shaken off or removed; kalmaṣa is moral stain or grime. Knowledge does not merely inform them; the Gita says it clears away what had darkened them."
+        },
+        {
+          "term": "अपुनरावृत्तिम्",
+          "transliteration": "apunarāvṛttim",
+          "meaning": "no return, freedom from coming back",
+          "significance": "The term names release from rebirth: they go where there is no return. It describes the end of cyclic existence rather than a place on a map."
+        }
+      ],
+      "deeperMeaning": "The fourfold repetition of tad gives this verse its shape. The pronoun means ‘That’, a plain pointer to the supreme reality named at the end of verse 16; the reader is expected to know what it points to. What is striking is how far the repetition reaches. The wise are not merely people who hold a correct idea. Their buddhi, their intelligence, is set on That; their ātman, their very sense of self, is gathered into That; their niṣṭhā, their steadiness, stands there; and their parāyaṇa, their chosen aim, has nothing above it. Mind, self, stability and direction come together.\n\nTraditional teachers explain this differently. Non-dual readers hear the identity of the self with Brahman in ‘those whose self is That’. Devotional readers hear wholehearted belonging to the Lord, with intellect, love and loyalty all given to one. Both readings agree on the drift: the whole person has become one-pointed.\n\nThe second half says such people go where there is no return, their impurities shaken off by knowledge. Kalmaṣa is the grime of old habits and wrong choices. Knowledge does not just tell them they are clean; it dislodges the stain. The verse describes what a wholly gathered person has become rather than a reward handed out for correct beliefs. Compare 4.9 and 4.10, where knowing the Divine and being purified by knowledge lead to the same freedom from rebirth.",
+      "krishnaTeaching": "Krishna describes the people in whom the light of knowledge has taken hold. Their intelligence, their sense of self, their firmness and their supreme aim all point to the same reality. Their impurities have been shaken off by knowledge, and they go where there is no return. The teaching is that knowledge matures into a whole direction of life, not a single correct opinion.",
+      "everydayApplication": "Think of the difference between agreeing with a value and being organized by it. Most of us hold opinions about integrity, compassion or simplicity, while our days are arranged around a dozen competing goals. The verse pictures a person with one center of gravity. That is not manufactured in an afternoon or produced by adding a resolution. It grows through small choices: the meeting where you tell the truth when a comfortable story would do, the evening you spend on what you say matters. Notice where your self, loyalty and aim are not yet pointing the same way.",
+      "reflectionQuestions": [
+        "Where do your stated priorities and your actual time point in different directions?",
+        "What does it mean to you for your sense of self to be gathered into one reality?",
+        "Which habit or remembered failure would you most like knowledge to shake off?"
+      ]
+    },
+    "5.18": {
+      "context": "From the inward state of the knower, Krishna turns to how that person sees others. The list in this verse is deliberately wide: a learned and humble brahmin, a cow, an elephant, a dog, and a person treated as an outcaste. The wise, Krishna says, see all of them with the same eye. The social distance between the first and the last is enormous; the verse says equal vision crosses it.",
+      "wordMeanings": [
+        {
+          "term": "विद्याविनयसम्पन्ने",
+          "transliteration": "vidyā-vinaya-sampanne",
+          "meaning": "endowed with learning and humility",
+          "significance": "Vidyā is knowledge and vinaya is humility or good conduct. The phrase describes the most respected social type in the list: scholarship joined to modesty, not learning alone."
+        },
+        {
+          "term": "ब्राह्मणे",
+          "transliteration": "brāhmaṇe",
+          "meaning": "in a brahmin",
+          "significance": "The first figure is the respected teacher and priest. The list begins with the person most likely to be greeted with honor."
+        },
+        {
+          "term": "गवि",
+          "transliteration": "gavi",
+          "meaning": "in a cow",
+          "significance": "The cow stood at the heart of the ritual and farming world. Its place beside the elephant and the dog shows that animals too fall within the same regard."
+        },
+        {
+          "term": "हस्तिनि",
+          "transliteration": "hastini",
+          "meaning": "in an elephant",
+          "significance": "A large, powerful animal, often associated with royalty. Size and might do not earn a different kind of seeing in the eyes of the wise."
+        },
+        {
+          "term": "शुनि",
+          "transliteration": "śuni",
+          "meaning": "in a dog",
+          "significance": "A dog was a familiar sight at the edges of village life, not a creature of status. Its inclusion widens the circle beyond the useful and the honored."
+        },
+        {
+          "term": "श्वपाके",
+          "transliteration": "śvapāke",
+          "meaning": "in an outcaste, one of lowest social standing",
+          "significance": "Literally a name for someone outside the ritual order, treated in that society as polluting. Naming this person last shows that equal vision reaches those easiest to despise."
+        },
+        {
+          "term": "समदर्शिनः",
+          "transliteration": "sama-darśinaḥ",
+          "meaning": "those who see equally, equal-seeing",
+          "significance": "Sama means equal or even, and darśin is a seer. The word does not mean everything is identical; it means their seeing is not divided by status, species or disgust."
+        }
+      ],
+      "deeperMeaning": "This is one of the Gita’s most demanding verses. It asks the wise to look with the same eyes at a scholar respected for learning and humility, at a cow, an elephant, a dog, and a person born outside the respectable social order. The list is not random. It moves from the top of the social ladder to its bottom, then across species. The claim is not that a dog and a teacher are identical in every way. It is that the same reality is present in each, and no being is beneath regard.\n\nTraditional commentators explain equal vision differently. Non-dual readers point to the one Self or Brahman present in all forms, on the basis of which the knower sees through outer differences. Devotional readers speak of the same divine presence in every being, which calls for reverence rather than contempt. All agree that the wise person is not blind: they still see learning, strength, weakness and need. What has gone is the assumption that these differences decide who deserves respect.\n\nDoes the verse mean we cannot distinguish roles or act differently in different situations? No. It describes vision, not a rule that every being be treated identically. The Gita still expects parents to care for children and rulers to protect the realm. What is ruled out is the inner flinch that measures a person’s worth by birth, body or usefulness. In a society that treated that last figure as polluting, this is radical.",
+      "krishnaTeaching": "Krishna holds up equal vision as a mark of the wise. The scholar and the outcaste, the cow and the elephant and the dog are all seen with the same regard, because the same reality is present in each. The listener is asked to let knowledge reshape how they look at others, refusing to let status, species or social distance decide who is worthy of respect.",
+      "everydayApplication": "Equal vision is easier to admire than to practice. Notice the small, automatic gradations in your day: who gets a full answer and who gets a nod; whose time is treated as valuable and whose as waitable; whose mistakes you explain generously and whose you tally. A security guard, a cleaner, a junior colleague or a stranger with an accent may receive that quiet ranking. The verse does not ask for identical feelings toward everyone. Try one act today: give the person easiest to overlook the same attention you would give someone whose approval you want.",
+      "reflectionQuestions": [
+        "Whom do you instinctively overlook or speak to more briefly, and what makes you do it?",
+        "Where do you confuse equal regard with treating every relationship in the same way?",
+        "What would change in one interaction today if you looked for the same reality in the other person?"
+      ]
+    },
+    "5.19": {
+      "context": "Verse 18 named the equal seeing of the wise. Verse 19 goes further: such people are already free. Their minds rest in equality, and because Brahman itself is faultless and equal, they are said to be established in Brahman while still in this life. The verse ties a quality of mind directly to freedom, and it repeats key words from the previous verse so the two are read together.",
+      "wordMeanings": [
+        {
+          "term": "इहैव",
+          "transliteration": "ihaiva",
+          "meaning": "here and now, in this very life",
+          "significance": "The eva sharpens it: not only after death or in another world. The verse claims that the conquest of worldly existence can begin in this body."
+        },
+        {
+          "term": "जितः",
+          "transliteration": "jitaḥ",
+          "meaning": "conquered, won over",
+          "significance": "A past participle of ji, to win. What is conquered is not a place but the pull of returning again and again to worldly entanglement."
+        },
+        {
+          "term": "सर्गः",
+          "transliteration": "sargaḥ",
+          "meaning": "worldly existence, creation, birth",
+          "significance": "From sṛj, to send forth or create. Commentators explain it as saṃsāra, the round of rebirth, or as the entanglement of worldly life. Either way, it names what binds."
+        },
+        {
+          "term": "साम्ये",
+          "transliteration": "sāmye",
+          "meaning": "in equality, in equanimity",
+          "significance": "The word picks up samadarśin from 5.18. It can mean evenness of mind and also seeing all beings equally; the verse holds both together."
+        },
+        {
+          "term": "निर्दोषम्",
+          "transliteration": "nirdoṣam",
+          "meaning": "faultless, without defect or bias",
+          "significance": "Brahman is described as free from the partiality and blemish that mark worldly judgment. Equality is not a quality Brahman has to work at; it is what Brahman is."
+        },
+        {
+          "term": "समम्",
+          "transliteration": "samam",
+          "meaning": "equal, the same toward all",
+          "significance": "This gives the reason for the conclusion. Because Brahman is the same in all, a mind settled in that sameness is already at home in it."
+        },
+        {
+          "term": "ब्रह्मणि स्थिताः",
+          "transliteration": "brahmaṇi sthitāḥ",
+          "meaning": "established in Brahman",
+          "significance": "Sthita means steady or standing. The verse ends by locating these people inside Brahman, not merely pointing toward it from a distance."
+        }
+      ],
+      "deeperMeaning": "Verse 19 joins two claims that are easy to keep apart: a mind settled in equality and freedom from the round of birth and death. Krishna says the conquest happens ihaiva, here and now, for those whose mind stands in sāmya. This is not a promise about the future. It is a statement about what equality of mind already is.\n\nThe reasoning has a clear shape. Brahman is nirdoṣa, without fault or bias, and sama, evenly present. It does not favor one being over another. Those who share that same evenness of mind — who are sāmye sthita, settled in equality — are therefore already standing in what Brahman is. The verse can say they are in Brahman without any leap, because like is resting in like.\n\nSāmya can be read as equanimity toward one’s own fortunes, or as equal regard for all beings; the previous verse pushes most readers toward the second, while the next verse develops the first. Traditional commentators also differ on sarga. Some take it as saṃsāra, the cycle of rebirth, now conquered by the equal-minded; others as worldly entanglement, the pull of a life organized around gain and loss. The verse does not mean that the equal-minded never feel anything or that outer conditions change to suit them. Freedom here is the end of being ruled by partiality, inside and out.",
+      "krishnaTeaching": "Krishna tells Arjuna that those whose minds are fixed in equality have already overcome the power of worldly existence. The ground is stated plainly: Brahman is faultless and even toward all, so a mind resting in that same equality is already established in Brahman. The teaching makes freedom present tense rather than only a future hope.",
+      "everydayApplication": "Equality sounds like a large public ideal. The verse makes it a private discipline. Watch how quickly your inner balance shifts according to whether a situation favors you: a group where you are included, a child who listens to you before a child who does not. The mind tilts toward the pleasing and away from the uncomfortable almost before thought arrives. To be settled in sāmya is to notice the tilt without being carried off by it. Try this week to keep the same tone toward the person who agrees with you and the one who does not, the task going well and the task that is stuck.",
+      "reflectionQuestions": [
+        "Where does your inner balance depend most on being treated favorably?",
+        "How would your day change if you treated the ordinary and the frustrating as equally worth your steadiness?",
+        "What does conquering here and now mean for a struggle you are facing at present?"
+      ]
+    },
+    "5.20": {
+      "context": "Verse 19 said the equal-minded are established in Brahman. Verse 20 shows how that looks when welcome and unwelcome events arrive. The person who knows Brahman is not lifted up by the pleasant or shaken by the unpleasant, but remains steady and unbewildered. The verse leads directly into 5.21, which contrasts the joy of outer contacts with a deeper joy.",
+      "wordMeanings": [
+        {
+          "term": "प्रहृष्येत्",
+          "transliteration": "prahṛṣyet",
+          "meaning": "should become elated, thrill with joy",
+          "significance": "From hṛṣ, to bristle with delight, with pra- intensifying it. The verse does not forbid joy; it warns against being carried off one’s feet by a welcome event."
+        },
+        {
+          "term": "प्रियम्",
+          "transliteration": "priyam",
+          "meaning": "the pleasant, the welcome",
+          "significance": "What is agreeable or dear. It names not only a person but any outcome one has been hoping for."
+        },
+        {
+          "term": "उद्विजेत्",
+          "transliteration": "udvijet",
+          "meaning": "should be agitated, recoil in alarm",
+          "significance": "From vij, to tremble, with ud- intensifying it. It names the opposite movement: the jolt when something unwanted arrives."
+        },
+        {
+          "term": "अप्रियम्",
+          "transliteration": "apriyam",
+          "meaning": "the unpleasant, the unwelcome",
+          "significance": "The same kind of event viewed from the other side: loss, criticism, disappointment, bad news. Both terms are relative to what the person wanted."
+        },
+        {
+          "term": "स्थिरबुद्धिः",
+          "transliteration": "sthira-buddhiḥ",
+          "meaning": "one of steady understanding",
+          "significance": "Sthira means firm or unmoving. The mind is not frozen; its balance is stable enough that changing circumstances do not dictate the inner state."
+        },
+        {
+          "term": "असम्मूढः",
+          "transliteration": "asammūḍhaḥ",
+          "meaning": "not deluded, not bewildered",
+          "significance": "From muh, to be confused. The steady person sees what an event actually is, without excitement or fear rewriting its meaning."
+        },
+        {
+          "term": "ब्रह्मवित्",
+          "transliteration": "brahmavit",
+          "meaning": "knower of Brahman",
+          "significance": "One who knows Brahman directly. The verse roots equanimity in knowledge rather than in a stiff upper lip."
+        }
+      ],
+      "deeperMeaning": "The verse describes the same person from two angles at once. From inside, there is steady understanding and freedom from delusion; from outside, that steadiness shows in how the person meets good news and bad. Priya and apriya are the things we want and the things we dread. The sage is not said to feel nothing. The words mean ‘not to be lifted up’ and ‘not to be startled or thrown down’. There is a difference between feeling a joy or a pang and being carried away by it.\n\nThis is worth stating clearly, because the verse can be misread as coldness. Krishna is not praising a face that never changes or a heart that refuses to love. The point is that the sage’s center does not rise and fall with circumstance. A parent who receives good news about a child may be glad without losing perspective; a person facing loss may grieve without being uprooted in the deepest sense of who they are. The text grounds this stability in knowledge of Brahman, not in a stiff upper lip.\n\nTraditional teachers differ in emphasis. Some treat the verse mainly as a description of the brahmavit, one who has realized Brahman. Others take it as a rule to practice: do not get swept away by pleasure or pain. Both readings meet in a single claim. Knowing changes the way a person receives the day, not by removing feeling but by setting it on a steadier foundation.",
+      "krishnaTeaching": "Krishna describes the knower of Brahman as someone whose understanding does not move with welcome or unwelcome events. Joy does not inflate such a person; trouble does not confuse or panic them. The teaching places equanimity inside knowledge of Brahman: steadiness is not hardness, but the natural bearing of someone whose center no longer depends on what arrives.",
+      "everydayApplication": "A promotion, a poor test result, a kind word, a criticism — each can have more sway over us than we like to admit. The verse invites a practical pause. When good news comes, enjoy it without deciding it proves your worth or guarantees the next headline. When bad news comes, feel the sting without turning it into a verdict on your whole life. A simple habit helps: name what has happened, then name what has not changed. Over time the person who practices this becomes harder to panic and harder to flatter, not because they care less, but because their steadiness no longer depends on the latest news.",
+      "reflectionQuestions": [
+        "What recent good news lifted you more than it needed to, and what recent bad news sank you more than it needed to?",
+        "Where do you tend to mistake emotional numbness for the steadiness this verse describes?",
+        "What would it look like to feel disappointment fully without letting it tell you who you are?"
+      ]
+    },
+    "5.21": {
+      "context": "In verse 20 Krishna described the sage who is neither elated by the pleasant nor shaken by the unpleasant. Here he says where such a person’s happiness comes from. The world offers contact pleasures, while the person whose self is not attached to them discovers a joy in the self and, joined to Brahman, enjoys something that does not decay.",
+      "wordMeanings": [
+        {
+          "term": "बाह्यस्पर्शेषु",
+          "transliteration": "bāhyasparśeṣu",
+          "meaning": "in external contacts",
+          "significance": "Sparśa literally means touch; here it stands for every meeting between the senses and outer objects. The plural suggests the whole stream of stimulation that the world keeps offering."
+        },
+        {
+          "term": "असक्तात्मा",
+          "transliteration": "asaktātmā",
+          "meaning": "one whose self is unattached",
+          "significance": "Asakta comes from sañj, to cling. The word describes someone who can enjoy what comes without hanging his weight on it; it is not a picture of hatred toward pleasure."
+        },
+        {
+          "term": "विन्दति",
+          "transliteration": "vindati",
+          "meaning": "finds, discovers",
+          "significance": "The verb suggests discovery rather than manufacture. The joy in question is not built up by effort but noticed, like something that was already present and overlooked."
+        },
+        {
+          "term": "आत्मनि",
+          "transliteration": "ātmani",
+          "meaning": "in the self, within",
+          "significance": "Traditional teachers differ on whether this means one’s own inner being or the Supreme Self present within. Either way, the verse locates the source of joy inside rather than outside."
+        },
+        {
+          "term": "ब्रह्मयोगयुक्तात्मा",
+          "transliteration": "brahmayogayuktātmā",
+          "meaning": "one joined to Brahman in yoga",
+          "significance": "Yukta means joined and disciplined. The inner happiness is not private self-absorption; the sage is united with Brahman, the ultimate reality, through a steady practice."
+        },
+        {
+          "term": "अक्षयम्",
+          "transliteration": "akṣayam",
+          "meaning": "imperishable, undecaying",
+          "significance": "The negative prefix a- joins kṣi, to decay. This joy has no expiry date, unlike the contact-born pleasures the next verse describes as having a beginning and an end."
+        }
+      ],
+      "deeperMeaning": "The verse turns from the sage’s steadiness to the source of his joy. Verse 20 said he is not thrilled by the pleasant or shaken by the unpleasant; now Krishna says where he does find happiness. The answer is not ‘nowhere’. It is in the self, ātmani. The contrast is not between pleasure and misery but between borrowed joy and owned joy.\n\nBāhya-sparśa means the contacts that come through the senses — a taste, a compliment, music, a purchase. The verse does not call them evil. It says the person whose self is unattached finds happiness in the self. The Gita’s method is usually not to remove enjoyments but to change whether we hang our weight on them. The next verse explains why: contact-born pleasures begin and end, so the wise do not rest in them.\n\nCommentators read ātmani in two ways, as the individual’s inner self or as the Supreme Self within. The verse joins the two by calling this person brahma-yoga-yukta, joined to Brahman by yoga. So inner happiness is not self-absorption; it is participation in something imperishable. The adjective akṣaya, ‘undecaying’, marks the point: what is tasted from that source does not run out when circumstances change. The verse does not promise a permanent good mood; it names a joy whose source is not on loan from the world.",
+      "krishnaTeaching": "Krishna locates lasting happiness inside, not in the ebb and flow of sensory contact. The person not glued to outer pleasures is not left empty; he finds a joy in the self and, joined to Brahman, enjoys something that does not decay. The teaching asks Arjuna to stop treating external pleasure as the measure of a good life.",
+      "everydayApplication": "Notice how quickly the lift from a new phone, a compliment or a liked photo fades back to baseline. That does not make such things bad. The verse asks what you are leaning your weight on. A practical test: keep one daily space — a walk without earphones, ten quiet minutes, a page of honest writing — where you are not being fed by anything external. Over weeks, you may find that something steadier is already there, not created by you but discovered.",
+      "reflectionQuestions": [
+        "What external contact — a purchase, a like, a taste, a compliment — do you most rely on to lift your mood?",
+        "Where have you noticed a source of quiet contentment that stays with you after circumstances change?",
+        "What would change in your choices if you trusted an inner joy more than a passing pleasure?"
+      ]
+    },
+    "5.22": {
+      "context": "Krishna now explains the detachment described in the previous verse. Why does the wise person not lean on external contacts? Because pleasures born of contact are wombs of pain, and they have a beginning and an end. Addressing Arjuna as Kaunteya, son of Kuntī, he makes a claim about the structure of sensory enjoyment itself, not merely about excessive pleasures.",
+      "wordMeanings": [
+        {
+          "term": "संस्पर्शजाः",
+          "transliteration": "saṃsparśajāḥ",
+          "meaning": "born of contact",
+          "significance": "Saṃsparśa is contact between a sense and its object; ja means born from. The pleasure is defined by its origin in a meeting, which means it depends on conditions outside itself."
+        },
+        {
+          "term": "भोगाः",
+          "transliteration": "bhogāḥ",
+          "meaning": "pleasures, enjoyments",
+          "significance": "Bhoga is experience or enjoyment, a neutral word for what is tasted through the senses. The verse critiques the kind of happiness these experiences are asked to provide, not enjoyment as such."
+        },
+        {
+          "term": "दुःखयोनयः",
+          "transliteration": "duḥkhayonayaḥ",
+          "meaning": "wombs or sources of pain",
+          "significance": "Yoni literally means womb or birthplace. Calling these pleasures pain-wombs is a strong claim: because they end, the search they set off keeps producing suffering."
+        },
+        {
+          "term": "आद्यन्तवन्तः",
+          "transliteration": "ādyantavantaḥ",
+          "meaning": "having a beginning and an end",
+          "significance": "The phrase names the shape of every contact pleasure: it starts, peaks and finishes. Anything that ends this way cannot serve as a permanent foundation for contentment."
+        },
+        {
+          "term": "रमते",
+          "transliteration": "ramate",
+          "meaning": "delights in, rests in",
+          "significance": "From ram, to stop or take delight, and also to find one’s resting place. The wise person may enjoy what comes but does not make such pleasure his place of rest."
+        },
+        {
+          "term": "बुधः",
+          "transliteration": "budhaḥ",
+          "meaning": "the wise person, one who knows",
+          "significance": "Not a killjoy or a puritan, but someone who has seen how things work. The verse sets clear sight, not aversion, as the reason for holding pleasure lightly."
+        }
+      ],
+      "deeperMeaning": "Some renderings make this verse sound like a rejection of pleasure. Read with 5.21, it is more precise. The pleasure itself is not the problem. The problem is its origin and its lifespan: it is born of contact, so it depends on something meeting something else, and it has a beginning and an end. Because it ends, a mind that builds its peace on it is thrown back into seeking. That is why the verse calls such pleasures wombs of pain.\n\nThe word yoni matters. It means womb, origin, source. The verse is not saying every pleasure is secretly miserable, or that enjoyment should be frowned upon. It says that a happiness arising from contact has the shape of a wave, and the wise person sees that shape. So the wise person does not ‘rest’ (ramate) in it; he does not make it his foundation.\n\nTraditional teachers vary in tone here. Some stress practical warning against attachment to sense goods; others hear a stronger claim that sensory pleasure is tied up with suffering within the cycle of birth and death. The Gita’s own counsel elsewhere is to be poised and even, not grim. The verse does not command disgust; it challenges a common assumption that the next contact will finally satisfy.",
+      "krishnaTeaching": "Krishna tells Arjuna why the wise person is not hooked by sensory pleasures. They do not last, and they depend on contact, so they cannot be the foundation of happiness. The teaching is not to hate pleasure but to see its limits clearly, so that it can be enjoyed without being asked to carry what only the self can carry.",
+      "everydayApplication": "Enjoy the meal, the film, the trip. The verse is not asking you to walk past the ice cream shop with a frown. It asks you to stop expecting the next hit to settle you. Notice the pattern: anticipation, pleasure, a quick fade, then the search for another. When a good experience ends, let it end cleanly. When a desire goes unsatisfied, ask what you were asking it to prove. A small honest record of what you enjoyed and how it ended may teach more than a stern resolve.",
+      "reflectionQuestions": [
+        "Which enjoyment do you keep returning to, hoping the next time will last longer than the last?",
+        "In your own experience, what is the difference between a pleasure that ends and a happiness that stays?",
+        "How might letting a good thing end cleanly change how you treat the next person or task?"
+      ]
+    },
+    "5.23": {
+      "context": "After naming the limits of contact pleasure, Krishna points to the force that drives us toward it: the surge born of desire and anger. The test, he says, is here and now, before the body is left behind. Whoever can bear that rush is already called a yogi and a happy person. The verse places liberation within this life, in the moment of impulse.",
+      "wordMeanings": [
+        {
+          "term": "इहैव",
+          "transliteration": "ihaiva",
+          "meaning": "here and now, in this very life",
+          "significance": "The emphasis refuses any postponement. Freedom is not only a post-mortem reward; it is tested in the ordinary hours of a living body."
+        },
+        {
+          "term": "सोढुम्",
+          "transliteration": "soḍhum",
+          "meaning": "to endure, withstand, bear",
+          "significance": "From sah, to hold out. The yogi is not asked to feel no desire but to bear the pressure of it without being carried away into action."
+        },
+        {
+          "term": "प्राक् शरीरविमोक्षणात्",
+          "transliteration": "prāk śarīravimokṣaṇāt",
+          "meaning": "before the release of the body",
+          "significance": "Literally before leaving the body, that is, before death. It makes the test urgent and present rather than a distant ideal for another stage of life."
+        },
+        {
+          "term": "कामक्रोधोद्भवम्",
+          "transliteration": "kāmakrodhodbhavam",
+          "meaning": "born of desire and anger",
+          "significance": "Kāma is craving and krodha is anger; the Gita often treats them as a pair. Both are surges of wanting and resisting, and both blur clear judgement."
+        },
+        {
+          "term": "वेगम्",
+          "transliteration": "vegam",
+          "meaning": "the rush, surge, momentum",
+          "significance": "Vega suggests speed and force, like the velocity of a wave. It names impulse as a physical push, not merely a thought, which is why it must be met with steadiness."
+        },
+        {
+          "term": "युक्तः",
+          "transliteration": "yuktaḥ",
+          "meaning": "a yogi, one joined and disciplined",
+          "significance": "The one who can bear the surge is already given the title of a yogi, not told to wait. The verse measures yoga by conduct under pressure."
+        }
+      ],
+      "deeperMeaning": "The verse is short and its claim is large. Sages, insists Krishna, are not measured by mystical experiences but by whether they can bear the rush of desire and anger before this body ends. The word vega matters. It suggests speed and force: the sudden impulse to buy, to snap, to eat, to win. The verse does not say the yogi has no desire or anger. It says he can endure the surge without being swept along.\n\nSoḍhum is not suppression. To withstand the wave is to let it rise and fall while choosing not to act on it. The Gita elsewhere traces how desire turns into anger: when a wish meets resistance, it hardens, and from anger come confusion and loss of memory and understanding (2.62–63). Verse 3.37 names desire and anger as the great enemies. Seeing the surge for what it is, rather than for the story it tells, is the beginning of freedom.\n\nThe phrase ihaiva, ‘here and now’, together with ‘before the release of the body’, guards against two mistakes: that this goal is purely otherworldly, and that it is too late to begin. The verse calls the one who can do this yukta and sukhī, already a yogi, already happy — not because happiness is a later prize, but because being driven by every surge is itself a burden.",
+      "krishnaTeaching": "Krishna sets a test within this life: can the surge of craving and anger be endured before the body is left behind? The one who learns that steadiness is already a yogi and already called happy. The teaching shifts the goal from escaping the world to meeting the strongest impulse in the present moment without obeying it.",
+      "everydayApplication": "The surge usually lasts seconds. It is the text you want to send at midnight, the sarcastic reply to a colleague, the second drink, the checkout button. Try naming it when it comes: ‘this is a surge.’ Wait one long breath before deciding. Some impulses are harmless, some cost a great deal; it helps to see them come and go. On hard days you will lose to the wave; that does not erase the practice. Return to the pause tomorrow. The battlefield is in your own chest.",
+      "reflectionQuestions": [
+        "What does your strongest surge usually feel like in the body, and what story does it tell you?",
+        "When have you managed to let an urge pass without acting on it, and what helped you do that?",
+        "Where do desire and anger most often team up in your life at the moment?"
+      ]
+    },
+    "5.24": {
+      "context": "Having named the test of bearing desire and anger, Krishna paints the inner portrait of the person who passes it. Three matching phrases describe him: happy within, at home within, lit within. Then the verse names his goal — the yogi who has become Brahman reaches Brahman-nirvāṇa. This is one of the chapter’s clearest statements of an inward happiness that culminates in ultimate freedom.",
+      "wordMeanings": [
+        {
+          "term": "अन्तःसुखः",
+          "transliteration": "antaḥsukhaḥ",
+          "meaning": "whose happiness is within",
+          "significance": "Antaḥ means inside. The phrase echoes 5.21’s discovery of joy in the self, showing that the inner source is a settled condition of happiness rather than a passing mood."
+        },
+        {
+          "term": "अन्तरारामः",
+          "transliteration": "antarārāmaḥ",
+          "meaning": "whose delight and resting place are within",
+          "significance": "Ārāma can mean a garden, a pleasure ground, or simply a place to rest. This person’s recreation and ease are found inside, not borrowed from constant external entertainment."
+        },
+        {
+          "term": "अन्तर्ज्योतिः",
+          "transliteration": "antarjyotiḥ",
+          "meaning": "whose light is within",
+          "significance": "Jyotiḥ is light or flame. The inner lamp burns independently of applause and approval, guiding the person from inside rather than from the crowd’s opinion."
+        },
+        {
+          "term": "ब्रह्मनिर्वाणम्",
+          "transliteration": "brahmanirvāṇam",
+          "meaning": "the serenity or liberation of Brahman",
+          "significance": "Nirvāṇa literally suggests a blowing out or cooling, the quenching of the fire of craving. It names peace in Brahman, not the annihilation of a person but the end of grasping."
+        },
+        {
+          "term": "ब्रह्मभूतः",
+          "transliteration": "brahmabhūtaḥ",
+          "meaning": "having become Brahman",
+          "significance": "Bhūta means become or turned into. Traditional schools read this differently: non-dual teachers hear identity with Brahman, while devotional schools hear becoming one with Brahman in nature and purity."
+        },
+        {
+          "term": "अधिगच्छति",
+          "transliteration": "adhigacchati",
+          "meaning": "attains, reaches",
+          "significance": "A verb of arrival, used for reaching a goal. The verse presents Brahman-nirvāṇa not as a vague feeling but as a destination that can genuinely be reached."
+        }
+      ],
+      "deeperMeaning": "Three inner things are named, each with the same prefix. The person is happy within, delighted within and lit within. These are not three separate achievements; they describe one life that draws its resources from inside. The verse supplies the positive portrait that 5.21 introduced: the joy in the self is not a vague feeling but a settled home.\n\nThe verse also contains one of the chapter’s most debated phrases: brahma-bhūtaḥ, ‘having become Brahman’, and then brahma-nirvāṇa, reaching the nirvāṇa that is Brahman. Traditional schools read this differently. Non-dual teachers take it as realising one’s identity with Brahman, so no distance remains between the knower and the known. Devotional schools read it as becoming one with Brahman in nature, purity and freedom while remaining a distinct self in relation to the Lord. Others differ again. Sāra need not pick a side; the verse stresses that the yogi’s inner joy and light are not merely private states but participation in ultimate reality.\n\nWhat the verse does not mean is that inward-looking people become self-absorbed. A verse later (5.25) describes those who reach this nirvāṇa as delighting in the welfare of all beings. The inward source does not shrink the heart; it makes the heart steady enough to include others.",
+      "krishnaTeaching": "Krishna paints the inner portrait of the yogi: happy within, at home within, lit within. Such a person is not hunting for joy in the next contact. Having become Brahman in being, he reaches the serenity that belongs to Brahman. The teaching asks Arjuna to recognise the inner source as the true centre of a free human life.",
+      "everydayApplication": "Ask a simpler question than ‘am I enlightened?’: where do I go for my resources? If every good mood depends on the inbox, the group chat or one person’s approval, then the centre is outside. Building an inner home is unglamorous: a morning page, a silent walk, a short prayer, learning to sit with a difficult feeling without immediately fixing it. The goal is not to stop caring about others but to stop depending on them for your centre. The verse describes someone who can be alone without being lonely and be with others without losing themselves.",
+      "reflectionQuestions": [
+        "Where do you usually go to feel better — an outer source or an inner one?",
+        "What would an inner home look like in your week: which hour, which place, which practice?",
+        "When have you been your own steady light in a situation where nobody else could reassure you?"
+      ]
+    },
+    "5.25": {
+      "context": "Krishna follows the inward portrait of 5.24 with a description of those who actually attain Brahman-nirvāṇa. They are sages whose stains are worn away, whose inner division is cut through, whose selves are restrained, and who delight in the welfare of all beings. The list answers a natural worry: does inward religion make a person indifferent to others? The final phrase settles the question.",
+      "wordMeanings": [
+        {
+          "term": "लभन्ते",
+          "transliteration": "labhante",
+          "meaning": "they attain, receive",
+          "significance": "From labh, to obtain. The verse presents Brahman-nirvāṇa as something received and reached through a whole way of life, not as a prize seized by force."
+        },
+        {
+          "term": "ऋषयः",
+          "transliteration": "ṛṣayaḥ",
+          "meaning": "sages, seers",
+          "significance": "Ṛṣi traditionally names those who see clearly. Here the word is widened to include any mature practitioner in whom these qualities are present."
+        },
+        {
+          "term": "क्षीणकल्मषाः",
+          "transliteration": "kṣīṇakalmaṣāḥ",
+          "meaning": "whose stains or faults are worn away",
+          "significance": "Kṣīṇa means worn down or exhausted; kalmaṣa is impurity. The image is of patient erosion over time rather than one dramatic act of purification."
+        },
+        {
+          "term": "छिन्नद्वैधाः",
+          "transliteration": "chinnadvaidhāḥ",
+          "meaning": "whose duality or doubting is cut off",
+          "significance": "Dvaidha means both doubt and being of two minds, a split. The phrase suggests both firmness of understanding and the end of seeing oneself as separate from life around one."
+        },
+        {
+          "term": "यतात्मानः",
+          "transliteration": "yatātmānaḥ",
+          "meaning": "those whose selves are restrained",
+          "significance": "Yata comes from yam, to hold in check. This is the self-governance learned in 5.23, now described as a steady trait rather than a single victory."
+        },
+        {
+          "term": "सर्वभूतहिते रताः",
+          "transliteration": "sarvabhūtahite ratāḥ",
+          "meaning": "delighting in the welfare of all beings",
+          "significance": "Hita is what is good for someone; rataḥ is finding delight. The ethical life is presented as joy, not grim obligation, and it extends to every kind of being without exception."
+        },
+        {
+          "term": "ब्रह्मनिर्वाणम्",
+          "transliteration": "brahmanirvāṇam",
+          "meaning": "Brahman-serenity, liberation in Brahman",
+          "significance": "The same goal named at the end of 5.24. Here it is tied to concrete qualities, showing that the highest freedom is recognised by how a person treats the world."
+        }
+      ],
+      "deeperMeaning": "Verse 25 answers a natural worry about inner religion: does becoming inward make a person indifferent to others? The answer is a list that ends in delight in the welfare of all beings. The one who attains brahma-nirvāṇa is not running a private happiness project. The description has four marks, and the last is explicitly outward-facing.\n\nThe first is purification: kṣīṇa-kalmaṣāḥ, whose stains are worn away, suggesting patient wearing down over time rather than one heroic moment. The second, chinna-dvaidhāḥ, is often translated ‘whose doubts are cut’, but dvaidha also means duality, being of two minds or split. Commentators take it both ways: some stress doubt and hesitation, others the illusion of separateness. The resonance includes both — the sage is no longer divided within and no longer sees the world set against himself. The third is self-mastery, yatātmānaḥ, the self-governance learned in 5.23. The fourth is sarvabhūta-hite ratāḥ, joy in the good of every creature, which recurs in 12.4 and resonates with the Lord as suhṛd, the friend of all beings, in 5.29.\n\nSo the verse holds contemplation and compassion in one breath. Nor does it mean that Brahman-nirvāṇa is earned by ticking off virtues; the qualities describe what such a sage looks like. They are also not achievements one fulfils alone: the whole chapter presents them as the fruit of a life offered and understood.",
+      "krishnaTeaching": "Krishna names the marks of those who reach Brahman-serenity: their impurities are worn down, their inner division is cut through, their selves are restrained, and they delight in the well-being of every creature. The teaching joins inner freedom to outward kindness: the sage who has found peace within is not withdrawn from the world but committed to its welfare.",
+      "everydayApplication": "Watch for the idea that ‘spiritual’ means only private peace. The verse puts a very practical mark on maturity: do you care about the good of people who cannot help you? A neighbour you do not know, a colleague who is not useful, a stranger on the bus. The list is not a set of heroic feats. Impurities wear away slowly; division is cut by repeated honesty; self-control is built one surge at a time; delight in others’ welfare grows by small acts of service. If you want to know where you stand, look at what you do for others when nobody is watching, and whether it feels like quiet joy or a tax.",
+      "reflectionQuestions": [
+        "Whose well-being do you genuinely delight in, and whose welfare feels more like duty?",
+        "What impurity or inner division has been slowly worn down or cut through in you over the last few years?",
+        "How would your day change if you treated the good of one person you usually overlook as your own good?"
+      ]
+    },
+    "5.26": {
+      "context": "Verse 5.25 described sages whose impurities have worn away and who delight in the welfare of all, reaching freedom in Brahman. Now 5.26 turns to that freedom itself, and the tense shifts. Before giving a meditation posture in 5.27–28, Krishna says this peace is not far off: it is all around the person released from desire and anger.",
+      "wordMeanings": [
+        {
+          "term": "कामक्रोधवियुक्तानाम्",
+          "transliteration": "kāmakrodhaviyuktānām",
+          "meaning": "of those freed from desire and anger",
+          "significance": "Desire and anger are the two surges 5.23 warned about. 'Viyukta' means unyoked from them, not never feeling them; they no longer drive the person."
+        },
+        {
+          "term": "यतीनाम्",
+          "transliteration": "yatīnām",
+          "meaning": "of strivers, self-restrained sages",
+          "significance": "From yat, to strive or restrain. The word can describe an ascetic, but here the emphasis falls on disciplined effort rather than a robe or a cave."
+        },
+        {
+          "term": "यतचेतसाम्",
+          "transliteration": "yatacetasām",
+          "meaning": "whose minds are controlled",
+          "significance": "Manas is the inner sense that leaps from object to object. A gathered mind gives desire fewer lanes to run in."
+        },
+        {
+          "term": "अभितः",
+          "transliteration": "abhitaḥ",
+          "meaning": "on every side, all around",
+          "significance": "This small word carries the verse's surprise. Freedom is not projected onto a future place; it is said to surround the sage already, like air around a body."
+        },
+        {
+          "term": "ब्रह्मनिर्वाणम्",
+          "transliteration": "brahmanirvāṇam",
+          "meaning": "the peace of Brahman, liberation in Brahman",
+          "significance": "Nirvāṇa suggests a quenching of burning. In the Gita it names the cooling of grasping in the ground of being. Commentators differ on whether it describes freedom while living or final release."
+        },
+        {
+          "term": "विदितात्मनाम्",
+          "transliteration": "viditātmanām",
+          "meaning": "of those who know the Self",
+          "significance": "Knowledge of the Self is the completing qualification. The freedom around them is not luck or mood; it follows from seeing who one is beneath craving."
+        }
+      ],
+      "deeperMeaning": "Verse 5.25 spoke of sages reaching freedom in Brahman. Here the picture widens with one small word: abhitaḥ, all around. For the person unyoked from craving and anger, with a gathered mind and knowledge of the Self, that freedom is not stored in another world. It is already on every side. The verse does not say the sage manufactures peace or keeps a permanent calm; it says the condition surrounds someone whose inner grip has loosened.\n\nThree marks are held together: emotion released from craving and rage, a mind under discipline, and knowledge of the Self. None alone is the whole. A quiet mind without insight may simply be tired; insight without emotional loosening stays theory. The verse also guards against a cheap reading: brahmanirvāṇa is not a blank feeling got by emptying the head. Earlier verses tied self-control to purification (5.11) and rootless action (5.3–6).\n\nTraditional teachers differ on whether nirvāṇa here means complete absorption in Brahman or settled peace in the Lord's presence. Both take abhitaḥ seriously: freedom is realized now, not only after death. The free person in this verse still lives where the body is.",
+      "krishnaTeaching": "Krishna points to a freedom already all around the person freed from craving and anger, whose mind is gathered and who knows the Self. The listener is asked to stop imagining peace as a distant reward and to recognize it as the atmosphere of a loosened inner life.",
+      "everydayApplication": "Notice a morning when nothing has gone wrong and how much of it is still spent braced: wanting the meeting to go well, resenting a sharp email. Those two pulls shrink the room until peace feels elsewhere. When they loosen even briefly, what was already around becomes available — the ordinary cup, a colleague's tired voice, the breath. The verse places freedom close to your desk, though most of us have to lose the grip again and again before we trust it is there.",
+      "reflectionQuestions": [
+        "Where in your day does the push of wanting or the heat of resentment make peace feel far away?",
+        "What changes in a familiar room or conversation when you are not trying to get anything from it?",
+        "Which do you find harder to loosen — a craving you enjoy or an anger you feel entitled to?"
+      ]
+    },
+    "5.27": {
+      "context": "Verse 5.26 described a freedom present all around the sage. Now Krishna shows the kind of steadiness that supports such a mind: in 5.27–28 he sketches a seated figure whose senses are drawn back, whose gaze rests between the brows and whose two breaths move evenly. The sentence runs across both verses; 5.27 gives the outer arrangement, and 5.28 names the inner state and its fruit.",
+      "wordMeanings": [
+        {
+          "term": "स्पर्शान्",
+          "transliteration": "sparśān",
+          "meaning": "contacts, sense impressions, touch",
+          "significance": "Sparśa is contact through the senses. Making outer contacts external means the senses stop reaching out and the mind stops following them into the world."
+        },
+        {
+          "term": "बहिर्बाह्यान्",
+          "transliteration": "bahirbāhyān",
+          "meaning": "outward, external (split as बहिः बाह्यान्)",
+          "significance": "The doubled emphasis on what is outside makes withdrawal deliberate. Attention is not merely distracted; it is being called back from the whole outward field."
+        },
+        {
+          "term": "अन्तरे भ्रुवोः",
+          "transliteration": "antare bhruvoḥ",
+          "meaning": "between the two eyebrows",
+          "significance": "Some later meditation traditions take this as a literal resting point for the eyes; others read it as a sign of gathered, inward attention. The verse gives no further technique."
+        },
+        {
+          "term": "प्राणापानौ",
+          "transliteration": "prāṇāpānau",
+          "meaning": "the in-breath and out-breath",
+          "significance": "Two vital currents, named also in 4.29, are here paired. Their evenness suggests a body no longer agitated, not a power to be forced."
+        },
+        {
+          "term": "समौ",
+          "transliteration": "samau",
+          "meaning": "equal, balanced, level",
+          "significance": "The aim is balance rather than breath-holding or strain. A level breath is offered as the outward sign of a mind that has stopped racing."
+        },
+        {
+          "term": "नासाभ्यन्तरचारिणौ",
+          "transliteration": "nāsābhyantaracāriṇau",
+          "meaning": "moving inside the nostrils",
+          "significance": "The detail keeps the practice physical and specific: attention stays with the natural breath passing through the nose, not with imagined worlds."
+        }
+      ],
+      "deeperMeaning": "Taken alone, this half-verse reads like a posture manual: withdraw contact with outer things, settle the eyes, even out the breath. Yet it belongs to the sentence completed in 5.28, and its purpose is not mechanical. The Gita offers no long breath-training here; just a verse or two inside a discussion of knowledge, action and freedom. Breath and gaze are treated as the body's way of falling into line with a mind being turned inward.\n\nThis keeps the practice honest. A level breath does not buy liberation. What 5.28 adds is the real work: restrained senses, mind and intellect, a life bent toward freedom, and the cooling of desire, fear and anger. The posture in 5.27 supports that inner turning; it does not replace it.\n\nTraditional readings diverge on how literal the physical details are. Some yoga traditions take the gaze between the eyebrows as a concrete concentration support. Other teachers read the whole description as teaching withdrawal of the senses and steadiness of attention more than anatomy. Both agree the point is to steady the mind, not to produce an unusual experience. Nor is this a command to dislike the body or flee the world; it is a seated way of gathering oneself before returning to action.",
+      "krishnaTeaching": "Krishna offers a picture of disciplined attention: senses drawn back from the outside, gaze held steady, breath even and quiet. He is not selling a technique that forces peace; he is showing the calm, gathered body and mind that 5.28 says belongs to the person bent on liberation.",
+      "everydayApplication": "Most of us will not sit with our eyes fixed between our brows, but the shape of this verse is easy to borrow. Put the phone in another room, close the laptop, and let the eyes rest for a few minutes. Follow the breath going in and out through the nose without pushing it into a rhythm. The first minutes will likely feel restless; that is normal, not failure. Drawing the senses back is difficult precisely because attention has been trained to leap outward all day. Treat this as practice for a steadier mind, not as a test you pass on the first try.",
+      "reflectionQuestions": [
+        "Which external pull — notifications, noise, unfinished conversations — is hardest for you to set outside for even five minutes?",
+        "What does your breath do when you are genuinely settled, and can you recall a recent moment when it was like that?",
+        "How do you usually treat a wandering mind during quiet practice — as a failure, or as something simply noticed and brought back?"
+      ]
+    },
+    "5.28": {
+      "context": "This verse completes the sentence begun in 5.27. The body has been gathered and the breath made even; now Krishna names the inner qualities that go with such a practice. Senses, mind and intellect are restrained; the sage is set on liberation and released from desire, fear and anger. The verdict is startling in its present tense: such a person is free always. The next verse will name the Lord as the ground of that peace.",
+      "wordMeanings": [
+        {
+          "term": "यतेन्द्रियमनोबुद्धिः",
+          "transliteration": "yatendriyamanobuddhiḥ",
+          "meaning": "whose senses, mind and intellect are restrained",
+          "significance": "Three levels are named: senses that reach out, manas that feels and imagines, buddhi that decides. Restraint covers the whole person, not just outward behaviour."
+        },
+        {
+          "term": "मुनिः",
+          "transliteration": "muniḥ",
+          "meaning": "sage, contemplative",
+          "significance": "The word is associated with silence and inner concentration, though traditions differ on its derivation. Here it names someone whose attention has been gathered, not merely someone quiet."
+        },
+        {
+          "term": "मोक्षपरायणः",
+          "transliteration": "mokṣaparāyaṇaḥ",
+          "meaning": "devoted to liberation, bent toward release",
+          "significance": "Parāyaṇa describes a person whose whole leaning is toward something. Release is the direction of this sage's life, not one project among many."
+        },
+        {
+          "term": "विगतेच्छाभयक्रोधः",
+          "transliteration": "vigatecchābhayakrodhaḥ",
+          "meaning": "free from desire, fear and anger",
+          "significance": "Fear joins wanting and rage here, though 5.26 named only two. Fear often arrives when a person stops grasping, and the verse says it too must be released."
+        },
+        {
+          "term": "सदा",
+          "transliteration": "sadā",
+          "meaning": "always, at every time",
+          "significance": "Not only during the quiet hour. Freedom is said to hold in ordinary time as well, which is why the verse can describe it as a settled state."
+        },
+        {
+          "term": "मुक्त एव",
+          "transliteration": "mukta eva",
+          "meaning": "freed indeed, already free",
+          "significance": "The emphatic particle eva makes the statement strong: this is not a future reward. The sage is described in the present as a freed person."
+        }
+      ],
+      "deeperMeaning": "The verse closes not with a technique but with a declaration. The sage whose senses, mind and intellect are steadied, whose life leans toward release and who is free of wanting, fear and anger is already free. Not will be. That present tense is deliberate. Freedom in the Gita is not only a ticket to a better birth; it names how a person stands in this life, while still breathing and acting.\n\nThe three named obstacles keep the picture from becoming too tidy. Desire and anger have stalked this discussion from the start, and fear is added here. A person may stop chasing and still flinch when a familiar support is removed; the verse says that fear too must be let go. The posture of 5.27 is one aid, but the decisive movement is inward and continuing.\n\nDoes this mean a free person feels nothing? No. It claims that such a person's wants, fears and angers no longer own him. Commentators read 'always free' as describing the realized sage's settled freedom, not as a promise that one meditation session makes anyone permanently free. The next verse, 5.29, supplies the ground: the sage knows the Lord as friend of every being. Chapter 6 opens by restating the same ideal.",
+      "krishnaTeaching": "Krishna names what freedom looks like from inside: disciplined senses, mind and intellect; a life directed toward release; and the loosening of desire, fear and anger. He then says such a person is free already, not eventually free. The teaching is that liberation is a present orientation of the whole self, supported by practice but not postponed by it.",
+      "everydayApplication": "Consider a small form of this practice: choosing not to check your phone at breakfast. Restraint lies in the hand. But soon a familiar restlessness appears — the desire to know what arrived, fear of missing something, irritation at the quiet. The verse says these three need not rule. Letting go of one pull often makes room for a smaller fear right behind it; that is not going backward. Freedom here is not white-knuckling control. It looks like being held less tightly by a craving, a fear or an anger than you were last month.",
+      "reflectionQuestions": [
+        "Which of the three — desire, fear or anger — most often makes you feel that you cannot sit still?",
+        "What would a life bent toward liberation look like in how you spend your evenings or your money?",
+        "When have you felt free without having achieved something first, and what made that possible?"
+      ]
+    },
+    "5.29": {
+      "context": "Chapter 5 ends here. After the meditation sketch of 5.27–28 and its claim of present freedom, Krishna names the ground of that peace. He describes the Lord as the receiver of sacrifices and austerities, the great Lord of all worlds, and the friend of every being. Knowing him in this threefold way, a person reaches peace. Chapter 6 then opens by continuing the discussion of renunciation and action.",
+      "wordMeanings": [
+        {
+          "term": "भोक्तारम्",
+          "transliteration": "bhoktāram",
+          "meaning": "the enjoyer, the receiver",
+          "significance": "The one who receives the fruit of sacrifice and austerity, named just after it. Nothing offered is wasted; it reaches him. Commentators vary between enjoyer and acceptor, and both senses fit."
+        },
+        {
+          "term": "यज्ञतपसाम्",
+          "transliteration": "yajñatapasām",
+          "meaning": "of sacrifices and austerities",
+          "significance": "Both are disciplined offerings. The Gita has surveyed many kinds of sacrifice in 4.25–30, and this word says their end is not an impersonal law but the Lord."
+        },
+        {
+          "term": "सर्वलोकमहेश्वरम्",
+          "transliteration": "sarvalokamaheśvaram",
+          "meaning": "the great Lord of all worlds",
+          "significance": "Not a deity of one people or one sphere. Naming the Lord sovereign of all keeps the next word, friend, from shrinking into something cozy and small."
+        },
+        {
+          "term": "सुहृदम्",
+          "transliteration": "suhṛdam",
+          "meaning": "true friend, well-wisher",
+          "significance": "Suhṛd means good-hearted: a friend who wishes well before being asked. In 4.3 Krishna calls Arjuna devotee and friend, and here that friendship widens to all beings."
+        },
+        {
+          "term": "सर्वभूतानाम्",
+          "transliteration": "sarvabhūtānām",
+          "meaning": "of all beings",
+          "significance": "Not only devotees or the virtuous. The friendship is universal in scope, though it does not mean the Lord approves of every act."
+        },
+        {
+          "term": "ज्ञात्वा",
+          "transliteration": "jñātvā",
+          "meaning": "having known, recognized",
+          "significance": "Peace comes by knowing, not merely by repeating a statement or performing a ritual. The verse asks for a shift in how reality is seen."
+        },
+        {
+          "term": "शान्तिम्",
+          "transliteration": "śāntim",
+          "meaning": "peace, inner quiet",
+          "significance": "The chapter ends on shanti. It is not the absence of trouble but the settled quiet of trust; knowing the Lord as both sovereign and friend makes bracing unnecessary."
+        }
+      ],
+      "deeperMeaning": "Later commentators often treat this final verse of chapter 5 as a summary of the whole Gita. The chapter has been leading to this description of the Lord: receiver of every offering, great Lord of all worlds, friend of all beings. Peace, its last word, comes not from perfecting a technique but from knowing him.\n\nThe two halves of the description balance each other. Sovereignty without kindness would only make a person small; kindness without sovereignty would have little power to steady fear. Here the Lord is both great and good-hearted. Rituals and long efforts do not vanish; they are received. No being, including the difficult person across the table, falls outside the Lord's friendship.\n\nTraditional schools read 'Me' differently: as the personal Lord devotees love, or as the Supreme Self behind all names; each reading finds support elsewhere in the Gita. What the verse does not say is that a friend of all beings gives everyone an easy life, or that knowing this replaces action. It says the one who knows this reaches peace, and chapter 6 will show what such a person does next.",
+      "krishnaTeaching": "Krishna identifies himself as the receiver of every sacrifice and austerity, the great Lord of all worlds and the friend of all beings. Knowing him so, a person finds peace. The teaching asks the listener to see the Lord as both sovereign and kindly, so that no effort is wasted and fear has no final ground.",
+      "everydayApplication": "When the world feels like an audience or an enemy — a job search with no replies, a family conflict that keeps returning — the verse offers a different picture to carry into the day. You are not performing for a cold system, and you are not alone at the centre of a hostile one. Practically, this might mean pausing before a hard conversation to remember that the other person also belongs to the friend of all beings. This is no promise that the conversation will go well. It does suggest acting from trust rather than from the need to defend yourself, and that difference shows in how you speak.",
+      "reflectionQuestions": [
+        "When you imagine the universe as a friend of all beings, what changes about how you carry your current worries?",
+        "Which feels more immediate to you — the Lord as great ruler or the Lord as true friend, and why?",
+        "What is one action this week that you could do simply as an offering, without needing to know how it will be received?"
+      ]
+    }
+  }
+}

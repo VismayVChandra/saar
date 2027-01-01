@@ -1,6 +1,6 @@
 {
   "total": 700,
-  "curatedCount": 256,
+  "curatedCount": 275,
   "verses": [
     {
       "id": "1.1",
@@ -3087,8 +3087,12 @@
       "transliteration": "arjuna uvāca |\nsaṃnyāsaṃ karmaṇāṃ kṛṣṇa punaryogaṃ ca śaṃsasi |\nyacchreya etayorekaṃ tanme brūhi suniścitam ||5-1||",
       "translation": "\"Arjuna said: My Lord! At one moment Thou praisest renunciation of action; at another, right action. Tell me truly, I pray, which of these is the more conducive to my highest welfare?",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "knowledge",
+        "purpose"
+      ]
     },
     {
       "id": "5.2",
@@ -3099,8 +3103,12 @@
       "transliteration": "śrībhagavānuvāca |\nsaṃnyāsaḥ karmayogaśca niḥśreyasakarāvubhau |\ntayostu karmasaṃnyāsātkarmayogo viśiṣyate ||5-2||",
       "translation": "Lord Shri Krishna replied: Renunciation of action and the path of right action both lead to the highest; of the two, right action is the better.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "purpose",
+        "attachment"
+      ]
     },
     {
       "id": "5.3",
@@ -3127,8 +3135,12 @@
       "transliteration": "sāṅkhyayogau pṛthagbālāḥ pravadanti na paṇḍitāḥ |\nekamapyāsthitaḥ samyagubhayorvindate phalam ||5-4||",
       "translation": "Only the unenlightened speak of wisdom and right action as separate, not the wise. If any man knows one, he enjoys the fruit of both.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "purpose"
+      ]
     },
     {
       "id": "5.5",
@@ -3139,8 +3151,12 @@
       "transliteration": "yatsāṅkhyaiḥ prāpyate sthānaṃ tadyogairapi gamyate |\nekaṃ sāṅkhyaṃ ca yogaṃ ca yaḥ paśyati sa paśyati ||5-5||",
       "translation": "The level which is reached by wisdom is attained through right action as well. He who perceives that the two are one, knows the truth.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.6",
@@ -3151,8 +3167,12 @@
       "transliteration": "saṃnyāsastu mahābāho duḥkhamāptumayogataḥ |\nyogayukto munirbrahma nacireṇādhigacchati ||5-6||",
       "translation": "Without concentration, O Mighty Man, renunciation is difficult. But the sage who is always meditating on the Divine, before long shall attain the Absolute.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "discipline",
+        "patience"
+      ]
     },
     {
       "id": "5.7",
@@ -3180,8 +3200,12 @@
       "transliteration": "naiva kiñcitkaromīti yukto manyeta tattvavit |\npaśyañśṛṇvanspṛśañjighrannaśnangacchansvapañśvasan ||5-8||",
       "translation": "Though the saint sees, hears, touches, smells, eats, moves, sleeps and breathes, yet he knows the Truth, and he knows that it is not he who acts.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "knowledge",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.9",
@@ -3192,8 +3216,12 @@
       "transliteration": "pralapanvisṛjangṛhṇannunmiṣannimiṣannapi |\nindriyāṇīndriyārtheṣu vartanta iti dhārayan ||5-9||",
       "translation": "Though he talks, though he gives and receives, though he opens his eyes and shuts them, he still knows that his senses are merely disporting themselves among the objects of perception.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "knowledge",
+        "attachment"
+      ]
     },
     {
       "id": "5.10",
@@ -3220,8 +3248,12 @@
       "transliteration": "kāyena manasā buddhyā kevalairindriyairapi |\nyoginaḥ karma kurvanti saṅgaṃ tyaktvātmaśuddhaye ||5-11||",
       "translation": "The sage performs his action dispassionately, using his body, mind and intellect, and even his senses, always as a means of purification.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "karma-duty",
+        "self-control",
+        "discipline"
+      ]
     },
     {
       "id": "5.12",
@@ -3232,8 +3264,12 @@
       "transliteration": "yuktaḥ karmaphalaṃ tyaktvā śāntimāpnoti naiṣṭhikīm |\nayuktaḥ kāmakāreṇa phale sakto nibadhyate ||5-12||",
       "translation": "Having abandoned the fruit of action, he wins eternal peace. Others unacquainted with spirituality, led by desire and clinging to the benefit which they think will follow their actions, become entangled in them.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "attachment",
+        "inner-peace",
+        "self-control"
+      ]
     },
     {
       "id": "5.13",
@@ -3244,8 +3280,12 @@
       "transliteration": "sarvakarmāṇi manasā saṃnyasyāste sukhaṃ vaśī |\nnavadvāre pure dehī naiva kurvanna kārayan ||5-13||",
       "translation": "Mentally renouncing all actions, the self-controlled soul enjoys bliss in this body, the city of the nine gates, neither doing anything himself nor causing anything to be done.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "inner-peace",
+        "attachment"
+      ]
     },
     {
       "id": "5.14",
@@ -3256,8 +3296,12 @@
       "transliteration": "na kartṛtvaṃ na karmāṇi lokasya sṛjati prabhuḥ |\nna karmaphalasaṃyogaṃ svabhāvastu pravartate ||5-14||",
       "translation": "The Lord of this universe has not ordained activity, or any incentive thereto, or any relation between an act and its consequences. All this is the work of Nature.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "karma-duty",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.15",
@@ -3268,8 +3312,12 @@
       "transliteration": "nādatte kasyacitpāpaṃ na caiva sukṛtaṃ vibhuḥ |\najñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ ||5-15||",
       "translation": "The Lord does not accept responsibility for any man's sin or merit. Men are deluded because in them wisdom is submerged in ignorance.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.16",
@@ -3295,8 +3343,12 @@
       "transliteration": "tadbuddhayastadātmānastanniṣṭhāstatparāyaṇāḥ |\ngacchantyapunarāvṛttiṃ jñānanirdhūtakalmaṣāḥ ||5-17||",
       "translation": "Meditating on the Divine, having faith in the Divine, concentrating on the Divine and losing themselves in the Divine, their sins dissolved in wisdom, they go whence there is no return.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "knowledge",
+        "purpose",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.18",
@@ -3339,8 +3391,12 @@
       "transliteration": "na prahṛṣyetpriyaṃ prāpya nodvijetprāpya cāpriyam |\nsthirabuddhirasammūḍho brahmavid brahmaṇi sthitaḥ ||5-20||",
       "translation": "He who knows and lives in the Absolute remains unmoved and unperturbed; he is not elated by pleasure or depressed by pain.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "inner-peace",
+        "success-failure"
+      ]
     },
     {
       "id": "5.21",
@@ -3399,8 +3455,12 @@
       "transliteration": "yo'ntaḥsukho'ntarārāmastathāntarjyotireva yaḥ |\nsa yogī brahmanirvāṇaṃ brahmabhūto'dhigacchati ||5-24||",
       "translation": "He who is happy within his Self and has found Its peace, and in whom the inner light shines, that sage attains Eternal Bliss and becomes the Spirit Itself.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "inner-peace",
+        "purpose",
+        "self-control"
+      ]
     },
     {
       "id": "5.25",
@@ -3411,8 +3471,12 @@
       "transliteration": "labhante brahmanirvāṇamṛṣayaḥ kṣīṇakalmaṣāḥ |\nchinnadvaidhā yatātmānaḥ sarvabhūtahite ratāḥ ||5-25||",
       "translation": "Sages whose sins have been washed away, whose sense of separateness has vanished, who have subdued themselves, and seek only the welfare of all, come to the Eternal Spirit.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "relationships",
+        "inner-peace",
+        "purpose"
+      ]
     },
     {
       "id": "5.26",
@@ -3423,8 +3487,12 @@
       "transliteration": "kāmakrodhaviyuktānāṃ yatīnāṃ yatacetasām |\nabhito brahmanirvāṇaṃ vartate viditātmanām ||5-26||",
       "translation": "Saints who know their Selves, who control their minds, and feel neither desire nor anger, find Eternal Bliss everywhere.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "anger",
+        "self-control",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.27",
@@ -3435,8 +3503,12 @@
       "transliteration": "sparśānkṛtvā bahirbāhyāṃścakṣuścaivāntare bhruvoḥ |\nprāṇāpānau samau kṛtvā nāsābhyantaracāriṇau ||5-27||",
       "translation": "Excluding external objects, his gaze fixed between the eyebrows, the inward and outward breathings passing equally through his nostrils;",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "discipline",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.28",
@@ -3447,8 +3519,12 @@
       "transliteration": "yatendriyamanobuddhirmunirmokṣaparāyaṇaḥ |\nvigatecchābhayakrodho yaḥ sadā mukta eva saḥ ||5-28||",
       "translation": "Governing sense, mind and intellect, intent on liberation, free from desire, fear and anger, the sage is forever free.",
       "sourceId": "purohit",
-      "curated": false,
-      "themes": []
+      "curated": true,
+      "themes": [
+        "self-control",
+        "fear-anxiety",
+        "inner-peace"
+      ]
     },
     {
       "id": "5.29",
