@@ -5,7 +5,7 @@
 Sāra (सार, *essence*) is a free, ad-free, installable web app for reading the Bhagavad Gita and finding
 verses that speak to a situation you are facing. It contains all **700 verses** of the traditional
 recension across 18 chapters, written guidance that is **fully deterministic** (no AI, no LLM, no backend),
-108 verses with original short reflections, **42 verses with full study explanations** (658 are still
+108 verses with original short reflections, **197 verses with full study explanations** (503 are still
 awaiting one), a Verse of the Day, a random-verse draw, and twelve themes to explore.
 
 It is deliberately not a chatbot, not a feed, and not an account-based service. Everything it knows about
@@ -101,7 +101,9 @@ npm run preview    # serve the production build (http://localhost:4173)
 │  │  ├─ editorial/curations-en.json                  # 108 original short reflections + practices
 │  │  ├─ editorial/chapter-intros.json                # 18 original chapter introductions
 │  │  ├─ editorial/deep-manifest.json                 # Generated index of verses with full explanations
-│  │  ├─ editorial/deep-en/chapter-02.json            # Full explanations: 2.47, 2.48 (lazy chunk)
+│  │  ├─ editorial/deep-en/chapter-02.json            # Full explanations: 2.1–2.72 (lazy chunk)
+│  │  ├─ editorial/deep-en/chapter-03.json            # Full explanations: 3.1–3.43 (lazy chunk)
+│  │  ├─ editorial/deep-en/chapter-04.json            # Full explanations: 4.1–4.42 (lazy chunk)
 │  │  ├─ editorial/deep-en/chapter-12.json            # Full explanations: 12.1–12.20 (lazy chunk)
 │  │  ├─ editorial/deep-en/chapter-15.json            # Full explanations: 15.1–15.20 (lazy chunk)
 │  │  ├─ themes.json                                  # 12 themes + weighted keyword dictionaries
@@ -254,7 +256,7 @@ Full attribution and licence details are in [`SOURCES.md`](./SOURCES.md) and on 
 | English translation | **Shri Purohit Swami**, *The Geeta: The Gospel of the Lord Shri Krishna* (1935) | Public domain | 693 verses. A devotional rendering, not a word-for-word gloss. |
 | English translation (fallback) | **K. T. Telang**, *The Bhagavadgîtâ* (Sacred Books of the East, Vol. 8, 1882) | Public domain | Only verses 4.33, 6.38, 8.1, 10.15, 12.3, 12.18, 18.45, which Purohit does not render separately. Spelling of names lightly normalised. |
 | Chapter intros, theme essays, keyword dictionaries, 108 modern reflections & practices | Original editorial writing for Sāra | MIT | Labelled “Modern reflection”, “Sāra editorial · not scripture” and “Living it today”. Not scripture, not translations. |
-| 42 full explanations (Level 3) | Original editorial writing for Sāra | MIT | Stored separately in `editorial/deep-en/`; labelled “Sāra editorial · not scripture” and “not a traditional commentary”. Not scripture, not translations. |
+| Full explanations (Level 3), 197 verses | Original editorial writing for Sāra | MIT | Stored separately in `editorial/deep-en/`; labelled “Sāra editorial · not scripture” and “not a traditional commentary”. Not scripture, not translations. |
 
 **The text is the traditional 700-verse recension.** Chapter verse counts are
 `47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 34, 27, 20, 24, 28, 78`. Chapter 13 is counted as
@@ -265,9 +267,9 @@ chapter and is not part of the 700.
 
 - **Short reflections:** 108 of 700 verses. Every other verse is shown in full (Sanskrit, IAST, translation)
   with an honest note that no reflection has been written for it yet.
-- **Full explanations:** **42 of 700 verses** (6.0%) — the complete **Chapter 12** (20 verses), the complete
-  **Chapter 15** (20 verses), and the two iconic verses **2.47 and 2.48**. **658 verses (94.0%) are awaiting**
-  a full explanation and show the clear “not yet available” note.
+- **Full explanations:** **197 of 700 verses** (28.1%) — the complete **Chapter 2** (72 verses), **Chapter 3**
+  (43 verses), **Chapter 4** (42 verses), **Chapter 12** (20 verses), and **Chapter 15** (20 verses). **503 verses (71.9%) are awaiting**
+  a full explanation and show the clear "not yet available" note.
 - The interface and editorial content are English-only; the schema keeps translations and explanations keyed
   by locale so other languages can be added, but no other locale ships today.
 
@@ -310,7 +312,7 @@ Keyword and theme edits (`src/data/themes.json`) do **not** require re-importing
   prose across verses is rejected; and `deep-manifest.json` must exactly match the deep files.
 
 Current status: **✓ Dataset is valid. 0 errors, 0 warning(s).** — 700 verses, 108 curated verses, 12 themes,
-807 keywords, 42 full explanations, 658 awaiting.
+807 keywords, 197 full explanations, 503 awaiting.
 
 ## Privacy
 

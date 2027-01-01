@@ -65,7 +65,7 @@ application code:
   (12 themes). The keyword weights drive the deterministic guidance matcher and are published so anyone can
   inspect or challenge how matching works.
 - **Full explanations (Level 3)** — `src/data/editorial/deep-en/chapter-02.json`,
-  `chapter-12.json` and `chapter-15.json` (42 verses). Each is an original six-part study note: context of
+  `chapter-03.json`, `chapter-04.json`, `chapter-12.json` and `chapter-15.json` (197 verses). Each is an original six-part study note: context of
   the verse, word-by-word meanings, deeper philosophical meaning, what Krishna is teaching, application in
   modern life, and reflection questions. They are stored separately from the short reflections and from the
   verse text; they never duplicate the Sanskrit or the published translation. See “Full explanations:
@@ -95,11 +95,10 @@ and translation) with a plain statement that no reflection has been written for 
 - **Source of the verse text:** the Sanskrit, IAST and English translation referred to by an explanation are
   the ones already shipped in `src/data/chapters/` (see sections 1 and 2 above), with their existing
   attribution. Explanations add no new Sanskrit text and no new translation.
-- **Current coverage (computed from the files, not typed by hand):** **42 of 700 verses** have a complete
-  full explanation — all 20 verses of Chapter 12, all 20 verses of Chapter 15, and verses 2.47 and 2.48.
-  **658 verses await one**; they keep their quick meaning and short reflection (where written) and show a
-  clear “Full explanation not yet available” note rather than placeholder sections. Chapter 2 is partly
-  covered (2 of 72).
+- **Current coverage (computed from the files, not typed by hand):** **197 of 700 verses** have a complete
+  full explanation — all 72 verses of Chapter 2, all 43 verses of Chapter 3, all 42 verses of Chapter 4,
+  all 20 verses of Chapter 12, and all 20 verses of Chapter 15. **503 verses await one**; they keep their quick meaning and short reflection
+  (where written) and show a clear "Full explanation not yet available" note rather than placeholder sections.
 - **How coverage stays honest:** `npm run coverage` reads the actual files and regenerates
   `src/data/editorial/deep-manifest.json`; `npm run validate:data` fails if the manifest drifts or if any
   entry is missing required fields. `/about#coverage` and every missing-explanation note derive their numbers
